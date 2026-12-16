@@ -4,6 +4,24 @@ import path from "node:path";
 import crypto from "node:crypto";
 import type { Quiz, QuizSummary } from "../shared/types.js";
 import { SAMPLE_QUIZZES } from "../shared/sampleQuizzes.js";
+import { quizShapeError } from "../shared/validateQuiz.js";
+
+/** Owner of the built-in quizzes. It is public knowledge, so no request may act as this owner. */
+const SYSTEM_OWNER = "system";
+
+function ownsQuiz(rowToken: string, requestToken: string): boolean {
+  return Boolean(requestToken) && requestToken !== SYSTEM_OWNER && rowToken === requestToken;
+}
+
+/** Rows saved before validation existed may hold bad data; one must not break the whole list. */
+function parseList<T>(json: string, keep: (item: unknown) => boolean): T[] {
+  try {
+    const value: unknown = JSON.parse(json || "[]");
+    return Array.isArray(value) ? (value.filter(keep) as T[]) : [];
+  } catch {
+    return [];
+  }
+}
 
 type QuizRow = {
   id: string;
@@ -94,7 +112,7 @@ export class QuizDatabase {
           q.coverImage ?? null,
           q.isPublic ? 1 : 0,
           q.authorName,
-          "system",
+          SYSTEM_OWNER,
           q.createdAt,
           q.updatedAt,
           q.playCount,
@@ -225,14 +243,17 @@ export class QuizDatabase {
       title: row.title,
       description: row.description,
       category: row.category,
-      tags: JSON.parse(row.tags_json || "[]"),
+      tags: parseList<string>(row.tags_json, (t) => typeof t === "string"),
       coverImage: row.cover_image ?? undefined,
       isPublic: row.is_public === 1,
       authorName: row.author_name,
       createdAt: row.created_at,
       updatedAt: row.updated_at,
       playCount: row.play_count,
-      questions: JSON.parse(row.questions_json || "[]"),
+      questions: parseList<Quiz["questions"][number]>(
+        row.questions_json,
+        (q) => typeof q === "object" && q !== null
+      ),
     };
   }
 
@@ -255,7 +276,7 @@ export class QuizDatabase {
 
     const results: QuizSummary[] = [];
     for (const row of rows) {
-      const isOwner = Boolean(creatorToken && row.creator_token === creatorToken);
+      const isOwner = ownsQuiz(row.creator_token, creatorToken);
       if (row.is_public !== 1 && !isOwner && !isAdmin) continue;
 
       const quiz = this.rowToQuiz(row);
@@ -294,13 +315,15 @@ export class QuizDatabase {
   }
 
   saveQuiz(quiz: Quiz, creatorToken: string): Quiz {
+    const shapeError = quizShapeError(quiz);
+    if (shapeError) throw new Error(shapeError);
     const now = Date.now();
     const existing = quiz.id
       ? (this.db.prepare("SELECT * FROM quizzes WHERE id = ?").get(quiz.id) as unknown as QuizRow | undefined)
       : undefined;
 
     if (existing) {
-      if (existing.creator_token && existing.creator_token !== creatorToken) {
+      if (existing.creator_token && !ownsQuiz(existing.creator_token, creatorToken)) {
         throw new Error("Only the quiz creator can edit this quiz. Duplicate it to make your own copy.");
       }
       this.db
@@ -342,7 +365,7 @@ export class QuizDatabase {
         quiz.coverImage ?? null,
         quiz.isPublic ? 1 : 0,
         quiz.authorName.trim() || "Anonymous",
-        creatorToken,
+        creatorToken || crypto.randomUUID(), // never leave a new quiz editable by anyone
         now,
         now,
         0,
@@ -361,7 +384,7 @@ export class QuizDatabase {
       if (!isAdmin) {
         throw new Error("Only the platform admin can delete saved trivia games.");
       }
-    } else if (!isAdmin && existing.creator_token !== creatorToken) {
+    } else if (!isAdmin && !ownsQuiz(existing.creator_token, creatorToken)) {
       throw new Error("Only the quiz creator or platform admin can delete this quiz.");
     }
     this.db.prepare("DELETE FROM quizzes WHERE id = ?").run(id);

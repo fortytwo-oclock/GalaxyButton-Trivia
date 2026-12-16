@@ -90,6 +90,7 @@ Find your computer's LAN IP (e.g., `192.168.1.50`), open `http://192.168.1.50:30
 |---|---|---|
 | `PORT` | `3000` | HTTP + WebSocket port |
 | `HOST` | `127.0.0.1` | Bind address (`0.0.0.0` for Docker or LAN Wi-Fi) |
+| `TRUST_PROXY` | *(blank)* | Visitor IP used for rate limits. Blank trusts `X-Forwarded-For` only from a local/private-network proxy; `cloudflare` uses `CF-Connecting-IP` (only if Cloudflare is the sole way in); `none` ignores headers |
 | `DB_PATH` | `./data/galaxybutton.db` | SQLite database file path |
 | `GEMINI_API_KEY` | *(optional)* | Free/paid Gemini API key for AI generation & Fact-Check |
 | `GEMINI_MODEL` | `gemini-4-hydrogen` | Gemini model ID |

@@ -226,21 +226,20 @@ export class GameRoom {
 
     ws.on("message", (data) => {
       this.lastActivityAt = Date.now();
-      let msg: ClientMessage;
+      // A malformed message (bad JSON, "null", wrong field types) must not crash the server
       try {
-        msg = JSON.parse(String(data)) as ClientMessage;
+        const msg = JSON.parse(String(data)) as ClientMessage;
+        if (msg.type === "ping") {
+          this.sendTo(ws, { type: "pong", serverTime: Date.now() });
+          return;
+        }
+        if (meta.role === "host") {
+          this.handleHostMessage(msg);
+        } else if (meta.playerId) {
+          this.handlePlayerMessage(meta.playerId, msg, ws);
+        }
       } catch {
-        this.sendTo(ws, { type: "error", message: "Invalid JSON message" });
-        return;
-      }
-      if (msg.type === "ping") {
-        this.sendTo(ws, { type: "pong", serverTime: Date.now() });
-        return;
-      }
-      if (meta.role === "host") {
-        this.handleHostMessage(msg);
-      } else if (meta.playerId) {
-        this.handlePlayerMessage(meta.playerId, msg, ws);
+        this.sendTo(ws, { type: "error", message: "Invalid message" });
       }
     });
 
@@ -372,16 +371,17 @@ export class GameRoom {
 
     const now = Date.now();
     const elapsedMs = Math.max(0, now - this.phaseStartedAt);
-    const grade = gradeAnswer(
-      question,
-      { optionIds: msg.optionIds, text: msg.text },
-      elapsedMs,
-      player.streak
-    );
+    // Stored answers are read again when the question ends, so keep only well-formed values
+    const submission = {
+      optionIds: Array.isArray(msg.optionIds)
+        ? msg.optionIds.filter((id) => typeof id === "string")
+        : undefined,
+      text: typeof msg.text === "string" ? msg.text : undefined,
+    };
+    const grade = gradeAnswer(question, submission, elapsedMs, player.streak);
 
     this.answers.set(playerId, {
-      optionIds: msg.optionIds,
-      text: msg.text,
+      ...submission,
       answeredAt: now,
       ...grade,
     });

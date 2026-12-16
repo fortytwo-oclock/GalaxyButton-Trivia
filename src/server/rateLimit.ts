@@ -34,12 +34,34 @@ export function containsProfanity(input: string): boolean {
   return BLOCKED_WORDS.some((w) => normalized.includes(w));
 }
 
+/** Loopback or private-network address, i.e. where a local reverse proxy or tunnel connects from. */
+function isLocalAddress(address: string): boolean {
+  const ip = address.replace(/^::ffff:/, "");
+  return /^(127\.|10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.)/.test(ip) || /^(::1$|f[cd][0-9a-f]{2}:)/i.test(ip);
+}
+
+/**
+ * The address used for rate limiting. Forwarding headers can be typed in by anyone,
+ * so they are only believed when something we trust added them:
+ *  - TRUST_PROXY=cloudflare: use CF-Connecting-IP (only if Cloudflare is the sole way in)
+ *  - TRUST_PROXY=none: ignore all headers
+ *  - default: if the connection comes from a local proxy, use the last X-Forwarded-For
+ *    entry, which is the one that proxy appended
+ */
 export function getClientIp(req: IncomingMessage): string {
-  const cfIp = req.headers["cf-connecting-ip"];
-  if (typeof cfIp === "string" && cfIp.trim()) return cfIp.trim();
+  const peer = req.socket.remoteAddress || "unknown";
+  const mode = process.env.TRUST_PROXY?.trim().toLowerCase();
+  if (mode === "none") return peer;
+  if (mode === "cloudflare") {
+    const cfIp = req.headers["cf-connecting-ip"];
+    if (typeof cfIp === "string" && cfIp.trim()) return cfIp.trim();
+  }
   const xff = req.headers["x-forwarded-for"];
-  if (typeof xff === "string" && xff.trim()) return xff.split(",")[0].trim();
-  return req.socket.remoteAddress || "unknown";
+  if (typeof xff === "string" && isLocalAddress(peer)) {
+    const last = xff.split(",").pop()?.trim();
+    if (last) return last;
+  }
+  return peer;
 }
 
 export class RateLimiter {

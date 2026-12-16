@@ -15,6 +15,7 @@ import {
 import { getClientIp, RateLimiter, verifyTurnstileToken } from "./rateLimit.js";
 import type { Question, Quiz, RoomSettings } from "../shared/types.js";
 import type { PartyMode } from "../shared/partyTypes.js";
+import { quizShapeError } from "../shared/validateQuiz.js";
 
 const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.HOST || "127.0.0.1";
@@ -160,8 +161,22 @@ function serveStatic(reqPath: string, res: ServerResponse): void {
   fs.createReadStream(filePath).pipe(res);
 }
 
+/** Uses a fixed base: the client's Host header is untrusted and can make URL parsing throw. */
+function parseRequestUrl(req: IncomingMessage): URL | null {
+  try {
+    return new URL(req.url || "/", "http://localhost");
+  } catch {
+    return null;
+  }
+}
+
 const server = http.createServer(async (req, res) => {
-  const url = new URL(req.url || "/", `http://${req.headers.host || "localhost"}`);
+  const url = parseRequestUrl(req);
+  if (!url) {
+    res.writeHead(400, { "Content-Type": "text/plain" });
+    res.end("Bad request");
+    return;
+  }
   const { pathname } = url;
   const method = req.method || "GET";
   const clientIp = getClientIp(req);
@@ -368,6 +383,9 @@ const server = http.createServer(async (req, res) => {
       if (!quiz || !quiz.questions?.length) {
         return sendJson(res, 404, { error: "Quiz not found or has no questions." });
       }
+      // A quiz sent in the request body has never been through saveQuiz
+      const shapeError = body.quiz ? quizShapeError(body.quiz) : null;
+      if (shapeError) return sendJson(res, 400, { error: shapeError });
       const room = rooms.createRoom(quiz, body.settings);
       if (body.quizId) db.incrementPlayCount(body.quizId);
       db.recordEvent("room_created", "trivia", clientIp);
@@ -457,9 +475,9 @@ const server = http.createServer(async (req, res) => {
 const wss = new WebSocketServer({ noServer: true });
 
 server.on("upgrade", (req, socket, head) => {
-  const url = new URL(req.url || "/", `http://${req.headers.host || "localhost"}`);
-  const wsMatch = url.pathname.match(/^\/api\/rooms\/(\d{6})\/ws$/);
-  if (!wsMatch) {
+  const url = parseRequestUrl(req);
+  const wsMatch = url?.pathname.match(/^\/api\/rooms\/(\d{6})\/ws$/);
+  if (!url || !wsMatch) {
     socket.destroy();
     return;
   }
@@ -483,6 +501,8 @@ server.on("upgrade", (req, socket, head) => {
   }
 
   wss.handleUpgrade(req, socket, head, (ws) => {
+    // Without a listener, a protocol error (bad or oversized frame) is thrown and kills the process
+    ws.on("error", () => ws.terminate());
     const ok = room.attachSocket(ws, role, token, playerId);
     if (!ok) {
       ws.close(4003, "Invalid credentials");

@@ -210,18 +210,18 @@ export class PartyRoom {
 
     ws.on("message", (data) => {
       this.lastActivityAt = Date.now();
-      let msg: PartyClientMessage;
+      // A malformed message (bad JSON, "null", wrong field types) must not crash the server
       try {
-        msg = JSON.parse(String(data)) as PartyClientMessage;
+        const msg = JSON.parse(String(data)) as PartyClientMessage;
+        if (msg.type === "ping") {
+          this.sendTo(ws, { type: "pong", serverTime: Date.now() });
+          return;
+        }
+        if (meta.role === "host") this.handleHostMessage(msg);
+        else if (meta.playerId) this.handlePlayerMessage(meta.playerId, msg, ws);
       } catch {
-        return;
+        // ignore the message
       }
-      if (msg.type === "ping") {
-        this.sendTo(ws, { type: "pong", serverTime: Date.now() });
-        return;
-      }
-      if (meta.role === "host") this.handleHostMessage(msg);
-      else if (meta.playerId) this.handlePlayerMessage(meta.playerId, msg, ws);
     });
 
     ws.on("close", () => {
