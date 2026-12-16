@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Which country is credited with starting the modern Christmas tree tradition?,Egypt,Brazil,Germany,Japan,3,20,1,Decorated indoor trees became popular in 16th-century Germany.
+true_false,"In Australia, Christmas falls during summer.",True,False,,,1,15,1,December is summer in the Southern Hemisphere.
+quiz,"In Japan, what food is famously associated with Christmas Eve dinner?",Sushi burritos,Roast goose,Lasagna,Fried chicken,4,20,1,A 1970s KFC campaign made fried chicken a Christmas favorite.
+multi_select,Select ALL the reindeer named in 'A Visit from St. Nicholas':,Comet,Dasher,Rudolph,Vixen,"1,2,4",25,1,"Rudolph arrived later, in a 1939 story."
+type_answer,"How many candles does a Hanukkah menorah hold, counting the helper candle?",,,,,9|nine|Nine,25,1,Eight nights plus the shamash.
+quiz,DOUBLE POINTS: Diwali is often known by what nickname?,Day of the Dead,Harvest Moon Feast,Festival of Lights,Festival of Colors,3,25,2,Holi is the one known as the Festival of Colors.
+true_false,The Day of the Dead (Dia de los Muertos) is a tradition strongly associated with Mexico.,True,False,,,1,15,1,Families honor loved ones in early November.
+poll,Which holiday treat wins?,Sugar cookies,Fruitcake,Gingerbread,Candy canes,,15,0,"Fruitcake fans, we see you."
+quiz,Lunar New Year 2027 begins the year of which animal?,Monkey,Goat,Horse,Dragon,2,20,1,2026 is the Year of the Horse; 2027 is the Year of the Goat.
+type_answer,BONUS ROUND: Riddle: I hang by the fire and fill up overnight. What am I?,,,,,stocking|Stocking|a stocking|A Stocking|christmas stocking|Christmas Stocking,30,2,Hung by the chimney with care.

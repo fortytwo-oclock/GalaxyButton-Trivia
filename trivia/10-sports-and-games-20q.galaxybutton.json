@@ -1,0 +1,553 @@
+{
+  "id": "gb-trivia-10-sports-and-games-20q",
+  "title": "Sports & Games",
+  "description": "Fields, courts, boards and consoles.",
+  "category": "Sports",
+  "tags": [
+    "Sports",
+    "Games",
+    "Competition"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-10-q1",
+      "type": "quiz",
+      "prompt": "How many players per team are on the field in a soccer match?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "11",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "9",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "That includes the goalkeeper.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q2",
+      "type": "true_false",
+      "prompt": "The Olympic flag has five rings.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "They represent the inhabited continents.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q3",
+      "type": "type_answer",
+      "prompt": "In chess, which piece can only move diagonally?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Each stays on one color all game.",
+      "acceptedAnswers": [
+        "bishop",
+        "Bishop",
+        "the bishop",
+        "The Bishop"
+      ]
+    },
+    {
+      "id": "gb-10-q4",
+      "type": "quiz",
+      "prompt": "In which sport would you perform a slam dunk?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Volleyball",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Water polo",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Basketball",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Tennis",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The rim is 10 feet high.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL sports that use a racket:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Squash",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Badminton",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Golf",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Tennis",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Golf uses clubs.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q6",
+      "type": "quiz",
+      "prompt": "What is the maximum score in a single game of ten-pin bowling?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "250",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "300",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "500",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "200",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Twelve strikes in a row.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q7",
+      "type": "true_false",
+      "prompt": "In golf, the highest score wins.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Fewest strokes wins in stroke play.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q8",
+      "type": "poll",
+      "prompt": "Game night pick?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Board game",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Card game",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Video game",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Trivia, obviously",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "We know the right answer.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q9",
+      "type": "quiz",
+      "prompt": "Which video game character is famous as a plumber?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sonic",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Mario",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Link",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Kirby",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He debuted in Donkey Kong.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q10",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: How long is an official marathon?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "42.195 km",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "40 km",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "26 km",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "50 km",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "About 26.2 miles.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q11",
+      "type": "type_answer",
+      "prompt": "How many squares are on a chessboard (the small ones only)?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "8 by 8.",
+      "acceptedAnswers": [
+        "64",
+        "sixty-four",
+        "Sixty-Four",
+        "sixty four",
+        "Sixty Four"
+      ]
+    },
+    {
+      "id": "gb-10-q12",
+      "type": "multi_select",
+      "prompt": "Select ALL suits in a standard deck of cards:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Clubs",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Stars",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Spades",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Hearts",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The fourth suit is diamonds.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q13",
+      "type": "quiz",
+      "prompt": "Which country won the first FIFA World Cup in 1930?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Brazil",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Uruguay",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Italy",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Argentina",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Uruguay also hosted.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q14",
+      "type": "true_false",
+      "prompt": "A touchdown in American football is worth 6 points.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The extra point or two-point try comes after.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q15",
+      "type": "quiz",
+      "prompt": "In tennis, what is a score of zero called?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Duck",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Nil",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Love",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Blank",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "15-love, for example.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which block-stacking puzzle game was created by Alexey Pajitnov?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Puyo Puyo",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Columns",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Tetris",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Dr. Mario",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Created in the Soviet Union in 1984.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q17",
+      "type": "true_false",
+      "prompt": "The dots on opposite sides of a standard die add up to 7.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "1 and 6, 2 and 5, 3 and 4.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q18",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: In which sport can you score a 'hole in one'?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "One swing, one hole.",
+      "acceptedAnswers": [
+        "golf",
+        "Golf",
+        "mini golf",
+        "Mini Golf",
+        "minigolf",
+        "Minigolf"
+      ]
+    },
+    {
+      "id": "gb-10-q19",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: How many points is the letter Q worth in English Scrabble?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "10",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Q and Z are both worth 10.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-10-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL events in a triathlon:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Rowing",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Running",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Swimming",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cycling",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Swim, bike, run.",
+      "acceptedAnswers": []
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What is the main ingredient in guacamole?,Zucchini,Cucumber,Avocado,Green peas,3,20,1,Mashed avocado is the base.
+true_false,"Botanically speaking, a banana is a berry.",True,False,,,1,15,1,It develops from a single flower ovary and has seeds inside.
+quiz,Which country is the origin of the Margherita pizza?,Greece,Spain,France,Italy,4,20,1,It is a classic from Naples.
+multi_select,Select ALL foods made from milk:,Tofu,Yogurt,Ghee,Paneer,"2,3,4",25,1,Tofu is made from soybeans.
+type_answer,What grain is traditionally used to make sake?,,,,,rice|Rice,25,1,Sake is brewed from fermented rice.
+quiz,DOUBLE POINTS: Which spice comes from the stigmas of a crocus flower?,Paprika,Turmeric,Saffron,Cinnamon,3,25,2,Each flower gives only three threads.
+true_false,White chocolate contains cocoa solids.,True,False,,,2,15,1,"It is made with cocoa butter, not cocoa solids."
+poll,Pineapple on pizza?,Absolutely,Never,Only with ham,I will eat anything,,15,0,The debate continues.
+quiz,Hummus is made mainly from which legume?,Lentils,Peanuts,Black beans,Chickpeas,4,20,1,"Chickpeas blended with tahini, lemon and garlic."
+multi_select,BONUS ROUND: Which of these are actually nuts in the strict botanical sense?,Almond,Hazelnut,Chestnut,Peanut,"2,3",30,2,Peanuts are legumes and almonds are seeds of a drupe.

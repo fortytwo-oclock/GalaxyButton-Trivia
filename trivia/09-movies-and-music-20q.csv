@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Which movie features a clownfish searching for his son?,Luca,Finding Nemo,Shark Tale,The Little Mermaid,2,20,1,Marlin crosses the ocean for Nemo.
+true_false,A standard piano has 88 keys.,True,False,,,1,15,1,52 white and 36 black.
+type_answer,"In The Lion King, what is the name of Simba's father?",,,,,mufasa|Mufasa,25,1,Long live the king.
+quiz,Which band recorded the album 'Abbey Road'?,Queen,The Rolling Stones,The Who,The Beatles,4,20,1,Released in 1969.
+multi_select,Select ALL string instruments:,Flute,Violin,Harp,Cello,"2,3,4",25,1,The flute is a woodwind.
+quiz,Who directed 'Jurassic Park' (1993)?,James Cameron,Steven Spielberg,Ridley Scott,George Lucas,2,20,1,Based on Michael Crichton's novel.
+true_false,"In the original Star Wars trilogy, Yoda first appears in the first film released.",True,False,,,2,15,1,Yoda debuts in The Empire Strikes Back.
+poll,Best movie genre for a snowy night?,Holiday,Horror,Comedy,Adventure,,15,0,Cocoa goes with all four.
+quiz,How many lines are on a standard musical staff?,5,4,7,6,1,20,1,Notes sit on the lines and spaces.
+quiz,DOUBLE POINTS: Which was the first feature-length animated film from Disney?,Bambi,Snow White and the Seven Dwarfs,Fantasia,Pinocchio,2,25,2,Released in 1937.
+type_answer,What is the name of the toy cowboy in Toy Story?,,,,,woody|Woody|sheriff woody|Sheriff Woody,25,1,There's a snake in my boot.
+multi_select,Select ALL movies made by Pixar:,Coco,Up,Shrek,Ratatouille,"1,2,4",25,1,Shrek is from DreamWorks.
+quiz,Which composer kept writing music after losing his hearing?,Bach,Vivaldi,Beethoven,Mozart,3,20,1,His Ninth Symphony came when he was deaf.
+true_false,The movie 'Titanic' won 11 Academy Awards.,True,False,,,1,15,1,It tied the record set by Ben-Hur.
+quiz,Which fictional metal is Captain America's shield mostly known for?,Mithril,Kryptonite,Vibranium,Adamantium,3,20,1,Vibranium comes from Wakanda.
+quiz,DOUBLE POINTS: Which singer is known as the 'King of Pop'?,Elvis Presley,Michael Jackson,Freddie Mercury,Prince,2,25,2,Elvis is the King of Rock and Roll.
+poll,Karaoke night: what are you singing?,A power ballad,A 90s hit,A show tune,I am just watching,,15,0,The mic is yours.
+type_answer,BONUS ROUND: What is the name of the wizarding school in Harry Potter?,,,,,hogwarts|Hogwarts,30,2,School of Witchcraft and Wizardry.
+quiz,"BONUS ROUND: In 'The Wizard of Oz' film, what color are Dorothy's slippers?",Gold,Emerald green,Silver,Ruby red,4,25,2,They were silver in the book.
+multi_select,BONUS ROUND: Select ALL members of Queen's classic lineup:,Phil Collins,Brian May,Freddie Mercury,Roger Taylor,"2,3,4",30,2,John Deacon was the fourth member.

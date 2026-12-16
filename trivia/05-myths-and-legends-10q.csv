@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who is the king of the gods in Greek mythology?,Ares,Apollo,Hades,Zeus,4,20,1,Zeus rules from Mount Olympus.
+true_false,Thor's hammer is named Mjolnir.,True,False,,,1,15,1,It is the famous weapon of the Norse thunder god.
+quiz,Which creature has the head of a bull and the body of a man?,Satyr,Minotaur,Griffin,Centaur,2,20,1,It lived in the Labyrinth of Crete.
+multi_select,Select ALL Egyptian deities:,Isis,Anubis,Ra,Odin,"1,2,3",25,1,Odin is Norse.
+type_answer,What mythical bird is reborn from its own ashes?,,,,,phoenix|Phoenix|a phoenix|A Phoenix|the phoenix|The Phoenix,25,1,A symbol of renewal.
+quiz,"DOUBLE POINTS: In Greek myth, who flew too close to the sun?",Orpheus,Daedalus,Perseus,Icarus,4,25,2,The wax on his wings melted.
+true_false,Medusa could turn people to gold with her gaze.,True,False,,,2,15,1,Her gaze turned people to stone. Gold was King Midas.
+poll,Which mythical creature would you keep?,Dragon,Unicorn,Phoenix,Kraken,,15,0,Check your lease first.
+quiz,What is the name of King Arthur's legendary sword?,Excalibur,Durandal,Sting,Gram,1,20,1,Sting belongs to Tolkien's hobbits.
+quiz,BONUS ROUND: Which hero completed the Twelve Labors?,Heracles,Achilles,Theseus,Jason,1,25,2,The Romans called him Hercules.

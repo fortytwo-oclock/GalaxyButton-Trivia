@@ -1,0 +1,290 @@
+{
+  "id": "gb-trivia-04-tech-and-internet-10q",
+  "title": "Tech & Internet",
+  "description": "Computers, code and the web.",
+  "category": "Technology",
+  "tags": [
+    "Tech",
+    "Internet",
+    "Open Source"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-04-q1",
+      "type": "quiz",
+      "prompt": "What does CPU stand for?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Central Processing Unit",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Core Power Unit",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Computer Personal Unit",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Central Program Utility",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It carries out program instructions.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q2",
+      "type": "true_false",
+      "prompt": "A byte is made of 8 bits.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "That is the modern standard.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q3",
+      "type": "type_answer",
+      "prompt": "What does the 'www' in a web address stand for?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Invented by Tim Berners-Lee.",
+      "acceptedAnswers": [
+        "world wide web",
+        "World Wide Web"
+      ]
+    },
+    {
+      "id": "gb-04-q4",
+      "type": "multi_select",
+      "prompt": "Select ALL programming languages:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "HTML",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Python",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Rust",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Kotlin",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "HTML is a markup language.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q5",
+      "type": "quiz",
+      "prompt": "Which company created the iPhone?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "BlackBerry",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Apple",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Samsung",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Nokia",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It was unveiled in 2007.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is the decimal value of the binary number 1010?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "10",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "8 + 0 + 2 + 0 = 10.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q7",
+      "type": "true_false",
+      "prompt": "The first computer 'bug' logbook entry involved a real moth.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A moth was taped into the Harvard Mark II log in 1947.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q8",
+      "type": "poll",
+      "prompt": "Which side are you on?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dark mode",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Light mode",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Auto",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Whatever is default",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Your eyes, your rules.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q9",
+      "type": "quiz",
+      "prompt": "Which port number is the default for HTTPS?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "443",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "21",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "80",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "25",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Port 80 is plain HTTP.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-04-q10",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL well-known open source projects:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Firefox",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Linux",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Microsoft Word",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Blender",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Their source code is public.",
+      "acceptedAnswers": []
+    }
+  ]
+}

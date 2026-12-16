@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who was the first President of the United States?,George Washington,John Adams,Thomas Jefferson,Benjamin Franklin,1,20,1,He took office in 1789.
+true_false,The Great Pyramid of Giza was built as a tomb.,True,False,,,1,15,1,It was built for the pharaoh Khufu.
+type_answer,In what year did the Titanic sink?,,,,,1912,25,1,It struck an iceberg in April 1912.
+quiz,In what year did the Berlin Wall fall?,1961,1991,1989,1979,3,20,1,It went up in 1961.
+multi_select,Select ALL ancient civilizations of the Americas:,Sumerian,Inca,Maya,Aztec,"2,3,4",25,1,Sumer was in Mesopotamia.
+quiz,Who was the first person to walk on the Moon?,Yuri Gagarin,John Glenn,Neil Armstrong,Buzz Aldrin,3,20,1,"Apollo 11, July 1969."
+true_false,Napoleon was unusually short for a man of his time.,True,False,,,2,15,1,He was about average height for the era.
+poll,Which era would you visit?,Ancient Egypt,Medieval Europe,The 1920s,The 1980s,,15,0,Remember to pack snacks.
+quiz,Which document did King John seal in 1215?,Magna Carta,Domesday Book,Treaty of Versailles,Bill of Rights,1,20,1,It limited royal power.
+quiz,DOUBLE POINTS: Which empire was ruled by Genghis Khan?,Roman Empire,Ottoman Empire,Persian Empire,Mongol Empire,4,25,2,It became the largest contiguous land empire.
+true_false,Oxford University is older than the Aztec capital Tenochtitlan.,True,False,,,1,15,1,Teaching at Oxford dates to about 1096; Tenochtitlan was founded around 1325.
+type_answer,Which ship carried the Pilgrims to America in 1620?,,,,,mayflower|Mayflower|the mayflower|The Mayflower,25,1,It landed in present-day Massachusetts.
+quiz,Who painted the Mona Lisa?,Leonardo da Vinci,Michelangelo,Donatello,Raphael,1,20,1,It hangs in the Louvre.
+multi_select,Select ALL events that happened in the 20th century:,French Revolution,First powered airplane flight,End of World War II,Moon landing,"2,3,4",25,1,The French Revolution began in 1789.
+quiz,The ancient city of Pompeii was buried by which volcano?,Vesuvius,Etna,Stromboli,Krakatoa,1,20,1,The eruption was in 79 AD.
+true_false,DOUBLE POINTS: Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.,True,False,,,1,20,2,"The pyramid was about 2,500 years before; the landing about 2,000 years after."
+quiz,Who is credited with introducing the movable-type printing press to Europe?,Johannes Gutenberg,Galileo Galilei,Isaac Newton,Martin Luther,1,20,1,Around 1440 in Germany.
+quiz,BONUS ROUND: Which queen ruled Britain for most of the 19th century?,Mary II,Anne,Elizabeth I,Victoria,4,25,2,She reigned from 1837 to 1901.
+type_answer,"BONUS ROUND: Which wall, begun by a Roman emperor, crosses northern England?",,,,,hadrian's wall|hadrians wall|Hadrians Wall|hadrian|Hadrian,30,2,Construction began around 122 AD.
+multi_select,BONUS ROUND: Select ALL of the Seven Wonders of the Ancient World:,Hanging Gardens of Babylon,Lighthouse of Alexandria,Colosseum,Colossus of Rhodes,"1,2,4",30,2,The Colosseum is not on the ancient list.

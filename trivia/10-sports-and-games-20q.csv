@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,How many players per team are on the field in a soccer match?,11,9,10,12,1,20,1,That includes the goalkeeper.
+true_false,The Olympic flag has five rings.,True,False,,,1,15,1,They represent the inhabited continents.
+type_answer,"In chess, which piece can only move diagonally?",,,,,bishop|Bishop|the bishop|The Bishop,25,1,Each stays on one color all game.
+quiz,In which sport would you perform a slam dunk?,Volleyball,Water polo,Basketball,Tennis,3,20,1,The rim is 10 feet high.
+multi_select,Select ALL sports that use a racket:,Squash,Badminton,Golf,Tennis,"1,2,4",25,1,Golf uses clubs.
+quiz,What is the maximum score in a single game of ten-pin bowling?,250,300,500,200,2,20,1,Twelve strikes in a row.
+true_false,"In golf, the highest score wins.",True,False,,,2,15,1,Fewest strokes wins in stroke play.
+poll,Game night pick?,Board game,Card game,Video game,"Trivia, obviously",,15,0,We know the right answer.
+quiz,Which video game character is famous as a plumber?,Sonic,Mario,Link,Kirby,2,20,1,He debuted in Donkey Kong.
+quiz,DOUBLE POINTS: How long is an official marathon?,42.195 km,40 km,26 km,50 km,1,25,2,About 26.2 miles.
+type_answer,How many squares are on a chessboard (the small ones only)?,,,,,64|sixty-four|Sixty-Four|sixty four|Sixty Four,25,1,8 by 8.
+multi_select,Select ALL suits in a standard deck of cards:,Clubs,Stars,Spades,Hearts,"1,3,4",25,1,The fourth suit is diamonds.
+quiz,Which country won the first FIFA World Cup in 1930?,Brazil,Uruguay,Italy,Argentina,2,20,1,Uruguay also hosted.
+true_false,A touchdown in American football is worth 6 points.,True,False,,,1,15,1,The extra point or two-point try comes after.
+quiz,"In tennis, what is a score of zero called?",Duck,Nil,Love,Blank,3,20,1,"15-love, for example."
+quiz,DOUBLE POINTS: Which block-stacking puzzle game was created by Alexey Pajitnov?,Puyo Puyo,Columns,Tetris,Dr. Mario,3,25,2,Created in the Soviet Union in 1984.
+true_false,The dots on opposite sides of a standard die add up to 7.,True,False,,,1,15,1,"1 and 6, 2 and 5, 3 and 4."
+type_answer,BONUS ROUND: In which sport can you score a 'hole in one'?,,,,,golf|Golf|mini golf|Mini Golf|minigolf|Minigolf,30,2,"One swing, one hole."
+quiz,BONUS ROUND: How many points is the letter Q worth in English Scrabble?,5,10,8,12,2,25,2,Q and Z are both worth 10.
+multi_select,BONUS ROUND: Select ALL events in a triathlon:,Rowing,Running,Swimming,Cycling,"2,3,4",30,2,"Swim, bike, run."

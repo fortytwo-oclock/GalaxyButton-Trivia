@@ -1,0 +1,290 @@
+{
+  "id": "gb-trivia-02-food-and-drink-10q",
+  "title": "Food & Drink Feast",
+  "description": "Ingredients, origins and tasty surprises.",
+  "category": "Food & Drink",
+  "tags": [
+    "Food",
+    "Drink",
+    "Cooking"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-02-q1",
+      "type": "quiz",
+      "prompt": "What is the main ingredient in guacamole?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Zucchini",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Cucumber",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Avocado",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Green peas",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mashed avocado is the base.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q2",
+      "type": "true_false",
+      "prompt": "Botanically speaking, a banana is a berry.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It develops from a single flower ovary and has seeds inside.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q3",
+      "type": "quiz",
+      "prompt": "Which country is the origin of the Margherita pizza?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Greece",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Spain",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "France",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Italy",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It is a classic from Naples.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q4",
+      "type": "multi_select",
+      "prompt": "Select ALL foods made from milk:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tofu",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Yogurt",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Ghee",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Paneer",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Tofu is made from soybeans.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q5",
+      "type": "type_answer",
+      "prompt": "What grain is traditionally used to make sake?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Sake is brewed from fermented rice.",
+      "acceptedAnswers": [
+        "rice",
+        "Rice"
+      ]
+    },
+    {
+      "id": "gb-02-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which spice comes from the stigmas of a crocus flower?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Paprika",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Turmeric",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Saffron",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cinnamon",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Each flower gives only three threads.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q7",
+      "type": "true_false",
+      "prompt": "White chocolate contains cocoa solids.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It is made with cocoa butter, not cocoa solids.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q8",
+      "type": "poll",
+      "prompt": "Pineapple on pizza?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Absolutely",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Never",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Only with ham",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "I will eat anything",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The debate continues.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q9",
+      "type": "quiz",
+      "prompt": "Hummus is made mainly from which legume?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lentils",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Peanuts",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Black beans",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Chickpeas",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Chickpeas blended with tahini, lemon and garlic.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-02-q10",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Which of these are actually nuts in the strict botanical sense?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Almond",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Hazelnut",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Chestnut",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Peanut",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Peanuts are legumes and almonds are seeds of a drupe.",
+      "acceptedAnswers": []
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "gb-trivia-01-holidays-around-the-world-10q",
+  "title": "Holidays Around the World",
+  "description": "Traditions, treats and festive trivia from around the globe.",
+  "category": "Holiday",
+  "tags": [
+    "Holidays",
+    "Christmas",
+    "Traditions"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-01-q1",
+      "type": "quiz",
+      "prompt": "Which country is credited with starting the modern Christmas tree tradition?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Egypt",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Brazil",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Germany",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Japan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Decorated indoor trees became popular in 16th-century Germany.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q2",
+      "type": "true_false",
+      "prompt": "In Australia, Christmas falls during summer.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "December is summer in the Southern Hemisphere.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q3",
+      "type": "quiz",
+      "prompt": "In Japan, what food is famously associated with Christmas Eve dinner?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sushi burritos",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Roast goose",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Lasagna",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Fried chicken",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A 1970s KFC campaign made fried chicken a Christmas favorite.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q4",
+      "type": "multi_select",
+      "prompt": "Select ALL the reindeer named in 'A Visit from St. Nicholas':",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Comet",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Dasher",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Rudolph",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Vixen",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Rudolph arrived later, in a 1939 story.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q5",
+      "type": "type_answer",
+      "prompt": "How many candles does a Hanukkah menorah hold, counting the helper candle?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Eight nights plus the shamash.",
+      "acceptedAnswers": [
+        "9",
+        "nine",
+        "Nine"
+      ]
+    },
+    {
+      "id": "gb-01-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Diwali is often known by what nickname?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Day of the Dead",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Harvest Moon Feast",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Festival of Lights",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Festival of Colors",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Holi is the one known as the Festival of Colors.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q7",
+      "type": "true_false",
+      "prompt": "The Day of the Dead (Dia de los Muertos) is a tradition strongly associated with Mexico.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Families honor loved ones in early November.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q8",
+      "type": "poll",
+      "prompt": "Which holiday treat wins?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sugar cookies",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Fruitcake",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Gingerbread",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Candy canes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Fruitcake fans, we see you.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q9",
+      "type": "quiz",
+      "prompt": "Lunar New Year 2027 begins the year of which animal?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Monkey",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Goat",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Horse",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Dragon",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "2026 is the Year of the Horse; 2027 is the Year of the Goat.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-01-q10",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: I hang by the fire and fill up overnight. What am I?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Hung by the chimney with care.",
+      "acceptedAnswers": [
+        "stocking",
+        "Stocking",
+        "a stocking",
+        "A Stocking",
+        "christmas stocking",
+        "Christmas Stocking"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "gb-trivia-03-animal-kingdom-10q",
+  "title": "Animal Kingdom",
+  "description": "Wild facts about creatures big and small.",
+  "category": "Animals",
+  "tags": [
+    "Animals",
+    "Nature",
+    "Wildlife"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-03-q1",
+      "type": "quiz",
+      "prompt": "What is the largest animal known to live on Earth today?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Giraffe",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "African elephant",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Whale shark",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Blue whale",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Blue whales can reach about 30 meters.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q2",
+      "type": "true_false",
+      "prompt": "Bats are mammals.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "They are the only mammals capable of true powered flight.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q3",
+      "type": "quiz",
+      "prompt": "What is a group of crows called?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "A pod",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "A pride",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "A murder",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "A parliament",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A parliament is owls.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q4",
+      "type": "type_answer",
+      "prompt": "How many hearts does an octopus have?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Two serve the gills and one serves the body.",
+      "acceptedAnswers": [
+        "3",
+        "three",
+        "Three"
+      ]
+    },
+    {
+      "id": "gb-03-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL the marsupials:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Koala",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Platypus",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Kangaroo",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Wombat",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The platypus is a monotreme: a mammal that lays eggs.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which is the fastest land animal over short distances?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Pronghorn",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Greyhound",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Lion",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Cheetah",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Cheetahs can top 90 km/h.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q7",
+      "type": "true_false",
+      "prompt": "Goldfish have a memory of only three seconds.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Studies show they can remember things for months.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q8",
+      "type": "poll",
+      "prompt": "Best animal sidekick?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dog",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Cat",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Parrot",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Capybara",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Capybara supporters are very calm about it.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q9",
+      "type": "quiz",
+      "prompt": "What color is a polar bear's skin?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Black",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "White",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Pink",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Gray",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Their fur looks white but the skin is dark.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-03-q10",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: I wear a mask, wash my food and raid your trash. Who am I?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Nature's tiny bandit.",
+      "acceptedAnswers": [
+        "raccoon",
+        "Raccoon",
+        "a raccoon",
+        "A Raccoon",
+        "racoon",
+        "Racoon"
+      ]
+    }
+  ]
+}

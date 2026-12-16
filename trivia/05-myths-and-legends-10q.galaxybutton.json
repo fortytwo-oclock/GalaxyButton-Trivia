@@ -1,0 +1,294 @@
+{
+  "id": "gb-trivia-05-myths-and-legends-10q",
+  "title": "Myths & Legends",
+  "description": "Gods, monsters and heroes.",
+  "category": "Mythology",
+  "tags": [
+    "Mythology",
+    "Legends",
+    "Folklore"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-05-q1",
+      "type": "quiz",
+      "prompt": "Who is the king of the gods in Greek mythology?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ares",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Apollo",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Hades",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Zeus",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Zeus rules from Mount Olympus.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q2",
+      "type": "true_false",
+      "prompt": "Thor's hammer is named Mjolnir.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is the famous weapon of the Norse thunder god.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q3",
+      "type": "quiz",
+      "prompt": "Which creature has the head of a bull and the body of a man?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Satyr",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Minotaur",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Griffin",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Centaur",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It lived in the Labyrinth of Crete.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q4",
+      "type": "multi_select",
+      "prompt": "Select ALL Egyptian deities:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Isis",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Anubis",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Ra",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Odin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Odin is Norse.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q5",
+      "type": "type_answer",
+      "prompt": "What mythical bird is reborn from its own ashes?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "A symbol of renewal.",
+      "acceptedAnswers": [
+        "phoenix",
+        "Phoenix",
+        "a phoenix",
+        "A Phoenix",
+        "the phoenix",
+        "The Phoenix"
+      ]
+    },
+    {
+      "id": "gb-05-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: In Greek myth, who flew too close to the sun?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Orpheus",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Daedalus",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Perseus",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Icarus",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The wax on his wings melted.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q7",
+      "type": "true_false",
+      "prompt": "Medusa could turn people to gold with her gaze.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Her gaze turned people to stone. Gold was King Midas.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q8",
+      "type": "poll",
+      "prompt": "Which mythical creature would you keep?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dragon",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Unicorn",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Phoenix",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Kraken",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Check your lease first.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q9",
+      "type": "quiz",
+      "prompt": "What is the name of King Arthur's legendary sword?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Excalibur",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Durandal",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Sting",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Gram",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sting belongs to Tolkien's hobbits.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-05-q10",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which hero completed the Twelve Labors?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Heracles",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Achilles",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Theseus",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Jason",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Romans called him Hercules.",
+      "acceptedAnswers": []
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "id": "gb-trivia-06-world-geography-20q",
+  "title": "Around the World Geography",
+  "description": "Capitals, rivers, mountains and borders.",
+  "category": "Geography",
+  "tags": [
+    "Geography",
+    "Countries",
+    "Capitals"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-06-q1",
+      "type": "quiz",
+      "prompt": "What is the capital of Australia?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Melbourne",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Sydney",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Perth",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Canberra",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Canberra was a compromise between Sydney and Melbourne.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q2",
+      "type": "true_false",
+      "prompt": "Africa is the largest continent by area.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Asia is the largest.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q3",
+      "type": "quiz",
+      "prompt": "Which river flows through Paris?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Thames",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Seine",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Danube",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Rhine",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Seine splits the city into Left and Right Banks.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q4",
+      "type": "type_answer",
+      "prompt": "What is the capital of Japan?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Tokyo was formerly called Edo.",
+      "acceptedAnswers": [
+        "tokyo",
+        "Tokyo"
+      ]
+    },
+    {
+      "id": "gb-06-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL countries in South America:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Panama",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Chile",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Uruguay",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Peru",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Panama is generally counted in Central America.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q6",
+      "type": "quiz",
+      "prompt": "Mount Kilimanjaro is in which country?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tanzania",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Ethiopia",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Kenya",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Uganda",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is Africa's highest peak.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q7",
+      "type": "true_false",
+      "prompt": "Canada has more lake area than any other country.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lakes cover a huge share of Canada.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q8",
+      "type": "poll",
+      "prompt": "Dream vacation?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Beach",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Mountains",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Big city",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Road trip",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Pack accordingly.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q9",
+      "type": "quiz",
+      "prompt": "Which is the smallest country in the world by area?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Liechtenstein",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Monaco",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Vatican City",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "San Marino",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is less than half a square kilometer.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q10",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which country has a flag that is not a rectangle or square?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Bhutan",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Qatar",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Nepal",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Switzerland",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nepal's flag is two stacked pennants.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q11",
+      "type": "quiz",
+      "prompt": "The Great Barrier Reef lies off which country?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mexico",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Philippines",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Australia",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "South Africa",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is off Queensland.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q12",
+      "type": "multi_select",
+      "prompt": "Select ALL landlocked countries:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Switzerland",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Portugal",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Bolivia",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Mongolia",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Portugal has a long Atlantic coast.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q13",
+      "type": "true_false",
+      "prompt": "The Sahara is the largest desert on Earth of any kind.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Antarctica is the largest desert.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q14",
+      "type": "type_answer",
+      "prompt": "Which country is shaped like a boot?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Its toe points toward Sicily.",
+      "acceptedAnswers": [
+        "italy",
+        "Italy"
+      ]
+    },
+    {
+      "id": "gb-06-q15",
+      "type": "quiz",
+      "prompt": "What is the capital of Canada?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ottawa",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Vancouver",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Toronto",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Montreal",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Ottawa is in Ontario, near the Quebec border.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which is the deepest ocean trench?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Java Trench",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Tonga Trench",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Puerto Rico Trench",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mariana Trench",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It reaches nearly 11,000 meters.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q17",
+      "type": "true_false",
+      "prompt": "Alaska is both the westernmost and easternmost US state by longitude.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Aleutian Islands cross the 180th meridian.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q18",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the capital of New Zealand?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Not Auckland!",
+      "acceptedAnswers": [
+        "wellington",
+        "Wellington"
+      ]
+    },
+    {
+      "id": "gb-06-q19",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL countries the equator passes through:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ecuador",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Kenya",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Indonesia",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Egypt",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Egypt is well north of the equator.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-06-q20",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which city sits on two continents, Europe and Asia?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Istanbul",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Athens",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Dubai",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Cairo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Bosporus strait divides it.",
+      "acceptedAnswers": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Which planet is the largest in our solar system?,Neptune,Jupiter,Earth,Saturn,2,20,1,"More than 1,000 Earths could fit inside."
+true_false,The Sun is a star.,True,False,,,1,15,1,It is a yellow dwarf.
+type_answer,What is the chemical symbol for gold?,,,,,Au|au,25,1,From the Latin 'aurum'.
+quiz,What gas do plants absorb from the air for photosynthesis?,Nitrogen,Hydrogen,Oxygen,Carbon dioxide,4,20,1,They release oxygen.
+multi_select,Select ALL the gas giants and ice giants:,Uranus,Neptune,Mars,Saturn,"1,2,4",25,1,Mars is a rocky planet.
+quiz,How many bones are in a typical adult human body?,226,306,186,206,4,20,1,Babies have more; many fuse as they grow.
+true_false,Sound can travel through the vacuum of space.,True,False,,,2,15,1,Sound needs a medium.
+poll,Would you go to Mars?,Sign me up,Only round trip,Orbit only,Earth is fine,,15,0,Snacks not guaranteed.
+quiz,What is the powerhouse of the cell?,Ribosome,Nucleus,Golgi body,Mitochondria,4,20,1,Mitochondria make ATP.
+quiz,DOUBLE POINTS: Which planet has the hottest surface?,Venus,Jupiter,Mars,Mercury,1,25,2,Its thick CO2 atmosphere traps heat.
+type_answer,What force keeps planets in orbit around the Sun?,,,,,gravity|Gravity,25,1,Gravity pulls toward the Sun.
+true_false,A day on Venus is longer than its year.,True,False,,,1,15,1,It rotates once in about 243 Earth days and orbits in about 225.
+quiz,What is the hardest naturally occurring substance on this list?,Diamond,Quartz,Steel,Topaz,1,20,1,Diamond is 10 on the Mohs scale.
+multi_select,Select ALL noble gases:,Neon,Argon,Helium,Nitrogen,"1,2,3",25,1,Nitrogen is not in the noble gas group.
+quiz,What is the most abundant gas in Earth's atmosphere?,Nitrogen,Argon,Oxygen,Carbon dioxide,1,20,1,About 78 percent.
+type_answer,DOUBLE POINTS: What is the name of the galaxy we live in?,,,,,milky way|Milky Way|the milky way|The Milky Way,30,2,A barred spiral galaxy.
+quiz,Who developed the theory of general relativity?,Niels Bohr,Albert Einstein,Isaac Newton,Stephen Hawking,2,20,1,Published in 1915.
+true_false,BONUS ROUND: Saturn is less dense on average than water.,True,False,,,1,20,2,Its average density is about 0.69 g per cubic cm.
+quiz,BONUS ROUND: About how long does light from the Sun take to reach Earth?,1 hour,1 day,8 minutes,8 seconds,3,25,2,Roughly 8 minutes 20 seconds.
+type_answer,BONUS ROUND: What is the pH of pure water at room temperature (25 C)?,,,,,7|seven|Seven|7.0,30,2,Neutral on the pH scale.

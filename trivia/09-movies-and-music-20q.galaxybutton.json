@@ -1,0 +1,556 @@
+{
+  "id": "gb-trivia-09-movies-and-music-20q",
+  "title": "Movies & Music",
+  "description": "Films, songs and the people behind them.",
+  "category": "Entertainment",
+  "tags": [
+    "Movies",
+    "Music",
+    "Pop Culture"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-09-q1",
+      "type": "quiz",
+      "prompt": "Which movie features a clownfish searching for his son?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Luca",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Finding Nemo",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Shark Tale",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "The Little Mermaid",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Marlin crosses the ocean for Nemo.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q2",
+      "type": "true_false",
+      "prompt": "A standard piano has 88 keys.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "52 white and 36 black.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q3",
+      "type": "type_answer",
+      "prompt": "In The Lion King, what is the name of Simba's father?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Long live the king.",
+      "acceptedAnswers": [
+        "mufasa",
+        "Mufasa"
+      ]
+    },
+    {
+      "id": "gb-09-q4",
+      "type": "quiz",
+      "prompt": "Which band recorded the album 'Abbey Road'?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Queen",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Rolling Stones",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "The Who",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "The Beatles",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Released in 1969.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL string instruments:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Flute",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Violin",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Harp",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cello",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The flute is a woodwind.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q6",
+      "type": "quiz",
+      "prompt": "Who directed 'Jurassic Park' (1993)?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "James Cameron",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Steven Spielberg",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Ridley Scott",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "George Lucas",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Based on Michael Crichton's novel.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q7",
+      "type": "true_false",
+      "prompt": "In the original Star Wars trilogy, Yoda first appears in the first film released.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Yoda debuts in The Empire Strikes Back.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q8",
+      "type": "poll",
+      "prompt": "Best movie genre for a snowy night?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Holiday",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Horror",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Comedy",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Adventure",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Cocoa goes with all four.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q9",
+      "type": "quiz",
+      "prompt": "How many lines are on a standard musical staff?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "5",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "7",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "6",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Notes sit on the lines and spaces.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q10",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which was the first feature-length animated film from Disney?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Bambi",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Snow White and the Seven Dwarfs",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Fantasia",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Pinocchio",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Released in 1937.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q11",
+      "type": "type_answer",
+      "prompt": "What is the name of the toy cowboy in Toy Story?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "There's a snake in my boot.",
+      "acceptedAnswers": [
+        "woody",
+        "Woody",
+        "sheriff woody",
+        "Sheriff Woody"
+      ]
+    },
+    {
+      "id": "gb-09-q12",
+      "type": "multi_select",
+      "prompt": "Select ALL movies made by Pixar:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Coco",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Up",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Shrek",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ratatouille",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Shrek is from DreamWorks.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q13",
+      "type": "quiz",
+      "prompt": "Which composer kept writing music after losing his hearing?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Bach",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Vivaldi",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Beethoven",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Mozart",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "His Ninth Symphony came when he was deaf.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q14",
+      "type": "true_false",
+      "prompt": "The movie 'Titanic' won 11 Academy Awards.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It tied the record set by Ben-Hur.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q15",
+      "type": "quiz",
+      "prompt": "Which fictional metal is Captain America's shield mostly known for?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mithril",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Kryptonite",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Vibranium",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Adamantium",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Vibranium comes from Wakanda.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which singer is known as the 'King of Pop'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Elvis Presley",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Michael Jackson",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Freddie Mercury",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Prince",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Elvis is the King of Rock and Roll.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q17",
+      "type": "poll",
+      "prompt": "Karaoke night: what are you singing?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "A power ballad",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "A 90s hit",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "A show tune",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "I am just watching",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The mic is yours.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q18",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the name of the wizarding school in Harry Potter?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "School of Witchcraft and Wizardry.",
+      "acceptedAnswers": [
+        "hogwarts",
+        "Hogwarts"
+      ]
+    },
+    {
+      "id": "gb-09-q19",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: In 'The Wizard of Oz' film, what color are Dorothy's slippers?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Gold",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Emerald green",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Silver",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ruby red",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "They were silver in the book.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-09-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL members of Queen's classic lineup:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Phil Collins",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Brian May",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Freddie Mercury",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Roger Taylor",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "John Deacon was the fourth member.",
+      "acceptedAnswers": []
+    }
+  ]
+}

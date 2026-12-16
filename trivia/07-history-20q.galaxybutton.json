@@ -1,0 +1,548 @@
+{
+  "id": "gb-trivia-07-history-20q",
+  "title": "Journey Through History",
+  "description": "People and events from the ancient world to the 20th century.",
+  "category": "History",
+  "tags": [
+    "History",
+    "World",
+    "Ancient"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-07-q1",
+      "type": "quiz",
+      "prompt": "Who was the first President of the United States?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "George Washington",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "John Adams",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Thomas Jefferson",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Benjamin Franklin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He took office in 1789.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q2",
+      "type": "true_false",
+      "prompt": "The Great Pyramid of Giza was built as a tomb.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It was built for the pharaoh Khufu.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q3",
+      "type": "type_answer",
+      "prompt": "In what year did the Titanic sink?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It struck an iceberg in April 1912.",
+      "acceptedAnswers": [
+        "1912"
+      ]
+    },
+    {
+      "id": "gb-07-q4",
+      "type": "quiz",
+      "prompt": "In what year did the Berlin Wall fall?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "1961",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "1991",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "1989",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "1979",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It went up in 1961.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL ancient civilizations of the Americas:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sumerian",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Inca",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Maya",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Aztec",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sumer was in Mesopotamia.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q6",
+      "type": "quiz",
+      "prompt": "Who was the first person to walk on the Moon?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Yuri Gagarin",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "John Glenn",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Neil Armstrong",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Buzz Aldrin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Apollo 11, July 1969.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q7",
+      "type": "true_false",
+      "prompt": "Napoleon was unusually short for a man of his time.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "He was about average height for the era.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q8",
+      "type": "poll",
+      "prompt": "Which era would you visit?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ancient Egypt",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Medieval Europe",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "The 1920s",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "The 1980s",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Remember to pack snacks.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q9",
+      "type": "quiz",
+      "prompt": "Which document did King John seal in 1215?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Magna Carta",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Domesday Book",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Treaty of Versailles",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Bill of Rights",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It limited royal power.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q10",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which empire was ruled by Genghis Khan?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Roman Empire",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Ottoman Empire",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Persian Empire",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mongol Empire",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It became the largest contiguous land empire.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q11",
+      "type": "true_false",
+      "prompt": "Oxford University is older than the Aztec capital Tenochtitlan.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Teaching at Oxford dates to about 1096; Tenochtitlan was founded around 1325.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q12",
+      "type": "type_answer",
+      "prompt": "Which ship carried the Pilgrims to America in 1620?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It landed in present-day Massachusetts.",
+      "acceptedAnswers": [
+        "mayflower",
+        "Mayflower",
+        "the mayflower",
+        "The Mayflower"
+      ]
+    },
+    {
+      "id": "gb-07-q13",
+      "type": "quiz",
+      "prompt": "Who painted the Mona Lisa?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Leonardo da Vinci",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Michelangelo",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Donatello",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Raphael",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It hangs in the Louvre.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q14",
+      "type": "multi_select",
+      "prompt": "Select ALL events that happened in the 20th century:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "French Revolution",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "First powered airplane flight",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "End of World War II",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Moon landing",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The French Revolution began in 1789.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q15",
+      "type": "quiz",
+      "prompt": "The ancient city of Pompeii was buried by which volcano?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Vesuvius",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Etna",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Stromboli",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Krakatoa",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The eruption was in 79 AD.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q16",
+      "type": "true_false",
+      "prompt": "DOUBLE POINTS: Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The pyramid was about 2,500 years before; the landing about 2,000 years after.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q17",
+      "type": "quiz",
+      "prompt": "Who is credited with introducing the movable-type printing press to Europe?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Johannes Gutenberg",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Galileo Galilei",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Isaac Newton",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Martin Luther",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Around 1440 in Germany.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which queen ruled Britain for most of the 19th century?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mary II",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Anne",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Elizabeth I",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Victoria",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "She reigned from 1837 to 1901.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-07-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Which wall, begun by a Roman emperor, crosses northern England?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Construction began around 122 AD.",
+      "acceptedAnswers": [
+        "hadrian's wall",
+        "hadrians wall",
+        "Hadrians Wall",
+        "hadrian",
+        "Hadrian"
+      ]
+    },
+    {
+      "id": "gb-07-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL of the Seven Wonders of the Ancient World:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hanging Gardens of Babylon",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Lighthouse of Alexandria",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Colosseum",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Colossus of Rhodes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Colosseum is not on the ancient list.",
+      "acceptedAnswers": []
+    }
+  ]
+}

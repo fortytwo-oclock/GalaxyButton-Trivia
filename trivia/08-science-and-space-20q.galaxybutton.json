@@ -1,0 +1,530 @@
+{
+  "id": "gb-trivia-08-science-and-space-20q",
+  "title": "Science & Space",
+  "description": "From cells to galaxies.",
+  "category": "Science",
+  "tags": [
+    "Science",
+    "Space",
+    "Physics"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797455721198,
+  "updatedAt": 1797455721198,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-08-q1",
+      "type": "quiz",
+      "prompt": "Which planet is the largest in our solar system?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Neptune",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Jupiter",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Earth",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Saturn",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "More than 1,000 Earths could fit inside.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q2",
+      "type": "true_false",
+      "prompt": "The Sun is a star.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is a yellow dwarf.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q3",
+      "type": "type_answer",
+      "prompt": "What is the chemical symbol for gold?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "From the Latin 'aurum'.",
+      "acceptedAnswers": [
+        "Au",
+        "au"
+      ]
+    },
+    {
+      "id": "gb-08-q4",
+      "type": "quiz",
+      "prompt": "What gas do plants absorb from the air for photosynthesis?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Hydrogen",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Carbon dioxide",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "They release oxygen.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL the gas giants and ice giants:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Uranus",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Neptune",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Saturn",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mars is a rocky planet.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q6",
+      "type": "quiz",
+      "prompt": "How many bones are in a typical adult human body?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "226",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "306",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "186",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "206",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Babies have more; many fuse as they grow.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q7",
+      "type": "true_false",
+      "prompt": "Sound can travel through the vacuum of space.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sound needs a medium.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q8",
+      "type": "poll",
+      "prompt": "Would you go to Mars?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sign me up",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Only round trip",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Orbit only",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Earth is fine",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Snacks not guaranteed.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q9",
+      "type": "quiz",
+      "prompt": "What is the powerhouse of the cell?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ribosome",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Nucleus",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Golgi body",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mitochondria",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mitochondria make ATP.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q10",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which planet has the hottest surface?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Venus",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Jupiter",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mercury",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Its thick CO2 atmosphere traps heat.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q11",
+      "type": "type_answer",
+      "prompt": "What force keeps planets in orbit around the Sun?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Gravity pulls toward the Sun.",
+      "acceptedAnswers": [
+        "gravity",
+        "Gravity"
+      ]
+    },
+    {
+      "id": "gb-08-q12",
+      "type": "true_false",
+      "prompt": "A day on Venus is longer than its year.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It rotates once in about 243 Earth days and orbits in about 225.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q13",
+      "type": "quiz",
+      "prompt": "What is the hardest naturally occurring substance on this list?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Diamond",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Quartz",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Steel",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Topaz",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Diamond is 10 on the Mohs scale.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q14",
+      "type": "multi_select",
+      "prompt": "Select ALL noble gases:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Neon",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Argon",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Helium",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Nitrogen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Nitrogen is not in the noble gas group.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q15",
+      "type": "quiz",
+      "prompt": "What is the most abundant gas in Earth's atmosphere?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Nitrogen",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Argon",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Oxygen",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Carbon dioxide",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "About 78 percent.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q16",
+      "type": "type_answer",
+      "prompt": "DOUBLE POINTS: What is the name of the galaxy we live in?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "A barred spiral galaxy.",
+      "acceptedAnswers": [
+        "milky way",
+        "Milky Way",
+        "the milky way",
+        "The Milky Way"
+      ]
+    },
+    {
+      "id": "gb-08-q17",
+      "type": "quiz",
+      "prompt": "Who developed the theory of general relativity?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Niels Bohr",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Albert Einstein",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Isaac Newton",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Stephen Hawking",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Published in 1915.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q18",
+      "type": "true_false",
+      "prompt": "BONUS ROUND: Saturn is less dense on average than water.",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Its average density is about 0.69 g per cubic cm.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q19",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: About how long does light from the Sun take to reach Earth?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "1 hour",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "1 day",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "8 minutes",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "8 seconds",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Roughly 8 minutes 20 seconds.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-08-q20",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the pH of pure water at room temperature (25 C)?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Neutral on the pH scale.",
+      "acceptedAnswers": [
+        "7",
+        "seven",
+        "Seven",
+        "7.0"
+      ]
+    }
+  ]
+}

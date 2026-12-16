@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What does CPU stand for?,Central Processing Unit,Core Power Unit,Computer Personal Unit,Central Program Utility,1,20,1,It carries out program instructions.
+true_false,A byte is made of 8 bits.,True,False,,,1,15,1,That is the modern standard.
+type_answer,What does the 'www' in a web address stand for?,,,,,world wide web|World Wide Web,25,1,Invented by Tim Berners-Lee.
+multi_select,Select ALL programming languages:,HTML,Python,Rust,Kotlin,"2,3,4",25,1,HTML is a markup language.
+quiz,Which company created the iPhone?,BlackBerry,Apple,Samsung,Nokia,2,20,1,It was unveiled in 2007.
+quiz,DOUBLE POINTS: What is the decimal value of the binary number 1010?,5,8,12,10,4,25,2,8 + 0 + 2 + 0 = 10.
+true_false,The first computer 'bug' logbook entry involved a real moth.,True,False,,,1,15,1,A moth was taped into the Harvard Mark II log in 1947.
+poll,Which side are you on?,Dark mode,Light mode,Auto,Whatever is default,,15,0,"Your eyes, your rules."
+quiz,Which port number is the default for HTTPS?,443,21,80,25,1,20,1,Port 80 is plain HTTP.
+multi_select,BONUS ROUND: Select ALL well-known open source projects:,Firefox,Linux,Microsoft Word,Blender,"1,2,4",30,2,Their source code is public.
