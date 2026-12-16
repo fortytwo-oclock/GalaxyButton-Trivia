@@ -45,7 +45,7 @@ interface AnswerRecord {
 
 interface SocketMeta {
   ws: WebSocket;
-  role: "host" | "player";
+  role: "host" | "player" | "screen";
   playerId?: string;
 }
 
@@ -204,7 +204,7 @@ export class GameRoom {
     return { playerId, playerToken, name: finalName, avatar, teamId };
   }
 
-  attachSocket(ws: WebSocket, role: "host" | "player", token: string, playerId?: string): boolean {
+  attachSocket(ws: WebSocket, role: "host" | "player" | "screen", token: string, playerId?: string): boolean {
     this.lastActivityAt = Date.now();
     if (role === "host") {
       if (token !== this.hostToken) return false;
@@ -212,6 +212,9 @@ export class GameRoom {
       const player = this.players.get(playerId);
       if (!player || player.token !== token) return false;
       player.connected = true;
+    } else if (role === "screen") {
+      // Read-only big-screen / Chromecast display: no secret token required, cannot mutate state
+      playerId = undefined;
     } else {
       return false;
     }

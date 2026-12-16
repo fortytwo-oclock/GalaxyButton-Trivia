@@ -210,6 +210,7 @@ const server = http.createServer(async (req, res) => {
           : process.env.OLLAMA_BASE_URL
             ? "ollama"
             : "none",
+        castAppId: process.env.CAST_APP_ID?.trim() || null,
       });
     }
 
@@ -494,7 +495,7 @@ server.on("upgrade", (req, socket, head) => {
   const role = url.searchParams.get("role");
   const token = url.searchParams.get("token") || "";
   const playerId = url.searchParams.get("playerId") || undefined;
-  if (role !== "host" && role !== "player") {
+  if (role !== "host" && role !== "player" && role !== "screen") {
     socket.write("HTTP/1.1 400 Bad Request\r\n\r\n");
     socket.destroy();
     return;

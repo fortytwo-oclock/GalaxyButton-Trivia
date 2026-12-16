@@ -3,7 +3,7 @@ import type { PartyClientMessage, PartyServerMessage, PartyStateSnapshot } from 
 
 interface UsePartySocketOptions {
   pin: string;
-  role: "host" | "player";
+  role: "host" | "player" | "screen";
   token: string;
   playerId?: string;
   onKicked?: (reason: string) => void;

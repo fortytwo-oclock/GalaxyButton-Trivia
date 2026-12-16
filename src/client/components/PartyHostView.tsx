@@ -22,23 +22,33 @@ import { useCountdown } from "../lib/useRoomSocket";
 import { sound } from "../lib/sound";
 import { ConfettiCanvas } from "./ConfettiCanvas";
 import type { ThemeMode } from "../lib/useTheme";
+import { CastButton } from "./CastButton";
 
 interface PartyHostViewProps {
   pin: string;
   hostToken: string;
+  displayMode?: "host" | "tv";
   theme: ThemeMode;
   onToggleTheme: () => void;
   onExit: () => void;
 }
 
-export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: PartyHostViewProps) {
+export function PartyHostView({
+  pin,
+  hostToken,
+  displayMode = "host",
+  theme,
+  onToggleTheme,
+  onExit,
+}: PartyHostViewProps) {
+  const isTv = displayMode === "tv";
   const [reactions, setReactions] = useState<
     Array<{ id: string; emoji: string; playerName: string; leftPct: number }>
   >([]);
   const { state, connected, error, send, clockOffsetMs } = usePartySocket({
     pin,
-    role: "host",
-    token: hostToken,
+    role: isTv ? "screen" : "host",
+    token: isTv ? "" : hostToken,
     onReaction: (r) => {
       const leftPct = 10 + Math.floor(Math.random() * 76);
       setReactions((prev) => [...prev.slice(-18), { ...r, leftPct }]);
@@ -138,28 +148,31 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
           )}
         </div>
 
-        <div className="flex items-center gap-1.5">
-          <Button size="sm" variant="secondary" isIconOnly onPress={onToggleTheme} aria-label="Toggle theme">
-            {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
-          </Button>
-          <Button size="sm" variant="secondary" onPress={toggleMute}>
-            {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
-            {muted ? "Muted" : "Sound"}
-          </Button>
-          {state.phase === "lobby" && (
-            <Button
-              size="sm"
-              variant={state.locked ? "danger-soft" : "secondary"}
-              onPress={() => send({ type: "host_toggle_lock", locked: !state.locked })}
-            >
-              {state.locked ? <Lock size={16} /> : <Unlock size={16} />}
-              {state.locked ? "Locked" : "Open"}
+        {!isTv && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            <CastButton pin={pin} kind="party" />
+            <Button size="sm" variant="secondary" isIconOnly onPress={onToggleTheme} aria-label="Toggle theme">
+              {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
             </Button>
-          )}
-          <Button size="sm" variant="ghost" onPress={onExit}>
-            <Home size={16} /> Exit
-          </Button>
-        </div>
+            <Button size="sm" variant="secondary" onPress={toggleMute}>
+              {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+              {muted ? "Muted" : "Sound"}
+            </Button>
+            {state.phase === "lobby" && (
+              <Button
+                size="sm"
+                variant={state.locked ? "danger-soft" : "secondary"}
+                onPress={() => send({ type: "host_toggle_lock", locked: !state.locked })}
+              >
+                {state.locked ? <Lock size={16} /> : <Unlock size={16} />}
+                {state.locked ? "Locked" : "Open"}
+              </Button>
+            )}
+            <Button size="sm" variant="ghost" onPress={onExit}>
+              <Home size={16} /> Exit
+            </Button>
+          </div>
+        )}
       </div>
 
       {/* LOBBY */}
@@ -174,25 +187,27 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                 <div className="text-5xl sm:text-7xl font-black tracking-[0.14em] text-[var(--accent)]">
                   {pin.slice(0, 3)} {pin.slice(3)}
                 </div>
-                <div className="flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
-                  <Button
-                    size="lg"
-                    variant="primary"
-                    isDisabled={state.players.length < 2}
-                    onPress={() => send({ type: "host_start" })}
-                    className="font-black"
-                  >
-                    <Play size={20} /> Start Party ({state.players.length} Players — need 2+)
-                  </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    onPress={() => navigator.clipboard?.writeText(joinUrl)}
-                    className="font-bold"
-                  >
-                    <Copy size={17} /> Copy Join Link
-                  </Button>
-                </div>
+                {!isTv && (
+                  <div className="flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
+                    <Button
+                      size="lg"
+                      variant="primary"
+                      isDisabled={state.players.length < 2}
+                      onPress={() => send({ type: "host_start" })}
+                      className="font-black"
+                    >
+                      <Play size={20} /> Start Party ({state.players.length} Players — need 2+)
+                    </Button>
+                    <Button
+                      size="lg"
+                      variant="outline"
+                      onPress={() => navigator.clipboard?.writeText(joinUrl)}
+                      className="font-bold"
+                    >
+                      <Copy size={17} /> Copy Join Link
+                    </Button>
+                  </div>
+                )}
               </div>
 
               {qrDataUrl && (
@@ -224,13 +239,15 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                     >
                       <span>{p.avatar}</span>
                       <span>{p.name}</span>
-                      <button
-                        type="button"
-                        onClick={() => send({ type: "host_kick_player", playerId: p.id })}
-                        className="p-0.5 rounded-full hover:bg-black/15 cursor-pointer bg-transparent border-0"
-                      >
-                        <X size={13} />
-                      </button>
+                      {!isTv && (
+                        <button
+                          type="button"
+                          onClick={() => send({ type: "host_kick_player", playerId: p.id })}
+                          className="p-0.5 rounded-full hover:bg-black/15 cursor-pointer bg-transparent border-0"
+                        >
+                          <X size={13} />
+                        </button>
+                      )}
                     </Chip>
                   ))}
                 </div>
@@ -258,13 +275,15 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                   {state.mode === "sketch_signal" && "Draw your secret prompt on your phone! 🎨"}
                 </h1>
               </div>
-              <Button
-                variant="secondary"
-                onPress={() => send({ type: "host_skip_timer" })}
-                className="mx-auto sm:mx-0"
-              >
-                <SkipForward size={16} /> Skip
-              </Button>
+              {!isTv && (
+                <Button
+                  variant="secondary"
+                  onPress={() => send({ type: "host_skip_timer" })}
+                  className="mx-auto sm:mx-0"
+                >
+                  <SkipForward size={16} /> Skip
+                </Button>
+              )}
             </div>
 
             <div className="flex flex-wrap justify-center gap-2">
@@ -303,13 +322,15 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                   What did {state.stageArtistName} draw? Type a fake title!
                 </h2>
               </div>
-              <Button
-                variant="secondary"
-                onPress={() => send({ type: "host_skip_timer" })}
-                className="mx-auto sm:mx-0"
-              >
-                <SkipForward size={16} /> Skip
-              </Button>
+              {!isTv && (
+                <Button
+                  variant="secondary"
+                  onPress={() => send({ type: "host_skip_timer" })}
+                  className="mx-auto sm:mx-0"
+                >
+                  <SkipForward size={16} /> Skip
+                </Button>
+              )}
             </div>
             {state.stageImage && (
               <img
@@ -342,13 +363,15 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                   <h2 className="text-xl sm:text-3xl font-black">{state.stagePrompt}</h2>
                 )}
               </div>
-              <Button
-                variant="secondary"
-                onPress={() => send({ type: "host_skip_timer" })}
-                className="mx-auto sm:mx-0"
-              >
-                <SkipForward size={16} /> Reveal
-              </Button>
+              {!isTv && (
+                <Button
+                  variant="secondary"
+                  onPress={() => send({ type: "host_skip_timer" })}
+                  className="mx-auto sm:mx-0"
+                >
+                  <SkipForward size={16} /> Reveal
+                </Button>
+              )}
             </div>
 
             {state.stageImage && (
@@ -388,14 +411,16 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                   {state.stagePrompt || `Drawing by ${state.stageArtistName}`}
                 </h2>
               </div>
-              <Button
-                size="lg"
-                variant="primary"
-                onPress={() => send({ type: "host_next" })}
-                className="font-bold"
-              >
-                Continue <ArrowRight size={20} />
-              </Button>
+              {!isTv && (
+                <Button
+                  size="lg"
+                  variant="primary"
+                  onPress={() => send({ type: "host_next" })}
+                  className="font-bold"
+                >
+                  Continue <ArrowRight size={20} />
+                </Button>
+              )}
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -457,15 +482,17 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
               <h2 className="text-2xl font-black flex items-center gap-2">
                 <Trophy size={24} className="text-amber-500" /> Round {state.round} Scoreboard
               </h2>
-              <Button
-                size="lg"
-                variant="primary"
-                onPress={() => send({ type: "host_next" })}
-                className="font-bold"
-              >
-                {state.round < state.totalRounds ? `Start Round ${state.round + 1}` : "Final Podium"}{" "}
-                <ArrowRight size={20} />
-              </Button>
+              {!isTv && (
+                <Button
+                  size="lg"
+                  variant="primary"
+                  onPress={() => send({ type: "host_next" })}
+                  className="font-bold"
+                >
+                  {state.round < state.totalRounds ? `Start Round ${state.round + 1}` : "Final Podium"}{" "}
+                  <ArrowRight size={20} />
+                </Button>
+              )}
             </div>
             <div className="space-y-2 max-w-2xl mx-auto w-full">
               {state.leaderboard.map((e) => (
@@ -515,19 +542,21 @@ export function PartyHostView({ pin, hostToken, theme, onToggleTheme, onExit }: 
                 );
               })}
             </div>
-            <div className="flex flex-wrap justify-center gap-3 pt-2">
-              <Button size="lg" variant="primary" onPress={onExit} className="font-bold">
-                Back to Galaxy Button
-              </Button>
-              <a
-                href="https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 h-12 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-600 dark:text-amber-300 font-bold no-underline transition-colors"
-              >
-                ☕ Had fun? Support Galaxy Button
-              </a>
-            </div>
+            {!isTv && (
+              <div className="flex flex-wrap justify-center gap-3 pt-2">
+                <Button size="lg" variant="primary" onPress={onExit} className="font-bold">
+                  Back to Galaxy Button
+                </Button>
+                <a
+                  href="https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 h-12 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-600 dark:text-amber-300 font-bold no-underline transition-colors"
+                >
+                  ☕ Had fun? Support Galaxy Button
+                </a>
+              </div>
+            )}
           </Card.Content>
         </Card>
       )}

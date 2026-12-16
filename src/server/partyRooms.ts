@@ -36,7 +36,7 @@ interface InternalPartyPlayer extends PartyPlayer {
 
 interface SocketMeta {
   ws: WebSocket;
-  role: "host" | "player";
+  role: "host" | "player" | "screen";
   playerId?: string;
 }
 
@@ -191,7 +191,7 @@ export class PartyRoom {
     return { kind: "party" as const, mode: this.mode, playerId, playerToken, name: finalName, avatar };
   }
 
-  attachSocket(ws: WebSocket, role: "host" | "player", token: string, playerId?: string): boolean {
+  attachSocket(ws: WebSocket, role: "host" | "player" | "screen", token: string, playerId?: string): boolean {
     this.lastActivityAt = Date.now();
     if (role === "host") {
       if (token !== this.hostToken) return false;
@@ -199,6 +199,9 @@ export class PartyRoom {
       const p = this.players.get(playerId);
       if (!p || p.token !== token) return false;
       p.connected = true;
+    } else if (role === "screen") {
+      // Read-only big-screen / Chromecast display: no secret token required, cannot mutate state
+      playerId = undefined;
     } else {
       return false;
     }

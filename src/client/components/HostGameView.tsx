@@ -23,6 +23,7 @@ import { sound } from "../lib/sound";
 import { ConfettiCanvas } from "./ConfettiCanvas";
 import { COSMIC_TEAMS } from "../../shared/types";
 import type { ThemeMode } from "../lib/useTheme";
+import { CastButton } from "./CastButton";
 
 const SHAPES = ["▲", "◆", "●", "■"];
 const TILE_COLORS = ["var(--tile-red)", "var(--tile-blue)", "var(--tile-yellow)", "var(--tile-green)"];
@@ -30,20 +31,29 @@ const TILE_COLORS = ["var(--tile-red)", "var(--tile-blue)", "var(--tile-yellow)"
 interface HostGameViewProps {
   pin: string;
   hostToken: string;
+  displayMode?: "host" | "tv";
   theme: ThemeMode;
   onToggleTheme: () => void;
   onExit: () => void;
 }
 
-export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: HostGameViewProps) {
+export function HostGameView({
+  pin,
+  hostToken,
+  displayMode = "host",
+  theme,
+  onToggleTheme,
+  onExit,
+}: HostGameViewProps) {
+  const isTv = displayMode === "tv";
   const [reactions, setReactions] = useState<
     Array<{ id: string; emoji: string; playerName: string; leftPct: number }>
   >([]);
 
   const { state, connected, error, send, clockOffsetMs } = useRoomSocket({
     pin,
-    role: "host",
-    token: hostToken,
+    role: isTv ? "screen" : "host",
+    token: isTv ? "" : hostToken,
     onReaction: (r) => {
       const leftPct = 10 + Math.floor(Math.random() * 76);
       setReactions((prev) => [...prev.slice(-18), { ...r, leftPct }]);
@@ -159,28 +169,31 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
           )}
         </div>
 
-        <div className="flex items-center gap-1.5">
-          <Button size="sm" variant="secondary" isIconOnly onPress={onToggleTheme} aria-label="Toggle theme">
-            {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
-          </Button>
-          <Button size="sm" variant="secondary" onPress={toggleMute}>
-            {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
-            {muted ? "Muted" : "Sound"}
-          </Button>
-          {state.phase === "lobby" && (
-            <Button
-              size="sm"
-              variant={state.settings.locked ? "danger-soft" : "secondary"}
-              onPress={() => send({ type: "host_toggle_lock", locked: !state.settings.locked })}
-            >
-              {state.settings.locked ? <Lock size={16} /> : <Unlock size={16} />}
-              {state.settings.locked ? "Locked" : "Open"}
+        {!isTv && (
+          <div className="flex flex-wrap items-center gap-1.5">
+            <CastButton pin={pin} kind="trivia" />
+            <Button size="sm" variant="secondary" isIconOnly onPress={onToggleTheme} aria-label="Toggle theme">
+              {theme === "dark" ? <Sun size={16} /> : <Moon size={16} />}
             </Button>
-          )}
-          <Button size="sm" variant="ghost" onPress={onExit}>
-            <Home size={16} /> Exit
-          </Button>
-        </div>
+            <Button size="sm" variant="secondary" onPress={toggleMute}>
+              {muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
+              {muted ? "Muted" : "Sound"}
+            </Button>
+            {state.phase === "lobby" && (
+              <Button
+                size="sm"
+                variant={state.settings.locked ? "danger-soft" : "secondary"}
+                onPress={() => send({ type: "host_toggle_lock", locked: !state.settings.locked })}
+              >
+                {state.settings.locked ? <Lock size={16} /> : <Unlock size={16} />}
+                {state.settings.locked ? "Locked" : "Open"}
+              </Button>
+            )}
+            <Button size="sm" variant="ghost" onPress={onExit}>
+              <Home size={16} /> Exit
+            </Button>
+          </div>
+        )}
       </div>
 
       {/* LOBBY */}
@@ -195,26 +208,28 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
                 <div className="text-5xl sm:text-7xl font-black tracking-[0.14em] text-[var(--accent)]">
                   {pin.slice(0, 3)} {pin.slice(3)}
                 </div>
-                <div className="flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
-                  <Button
-                    size="lg"
-                    variant="primary"
-                    isDisabled={state.players.length === 0}
-                    onPress={() => send({ type: "host_start_game" })}
-                    className="font-black"
-                  >
-                    <Play size={20} /> Start Game ({state.players.length}{" "}
-                    {state.players.length === 1 ? "Player" : "Players"})
-                  </Button>
-                  <Button
-                    size="lg"
-                    variant="outline"
-                    onPress={() => navigator.clipboard?.writeText(joinUrl)}
-                    className="font-bold"
-                  >
-                    <Copy size={17} /> Copy Join Link
-                  </Button>
-                </div>
+                {!isTv && (
+                  <div className="flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
+                    <Button
+                      size="lg"
+                      variant="primary"
+                      isDisabled={state.players.length === 0}
+                      onPress={() => send({ type: "host_start_game" })}
+                      className="font-black"
+                    >
+                      <Play size={20} /> Start Game ({state.players.length}{" "}
+                      {state.players.length === 1 ? "Player" : "Players"})
+                    </Button>
+                    <Button
+                      size="lg"
+                      variant="outline"
+                      onPress={() => navigator.clipboard?.writeText(joinUrl)}
+                      className="font-bold"
+                    >
+                      <Copy size={17} /> Copy Join Link
+                    </Button>
+                  </div>
+                )}
               </div>
 
               {qrDataUrl && (
@@ -252,14 +267,16 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
                     >
                       <span>{p.avatar}</span>
                       <span>{p.name}</span>
-                      <button
-                        type="button"
-                        onClick={() => send({ type: "host_kick_player", playerId: p.id })}
-                        className="p-0.5 rounded-full hover:bg-black/15 cursor-pointer bg-transparent border-0"
-                        title={`Remove ${p.name}`}
-                      >
-                        <X size={13} />
-                      </button>
+                      {!isTv && (
+                        <button
+                          type="button"
+                          onClick={() => send({ type: "host_kick_player", playerId: p.id })}
+                          className="p-0.5 rounded-full hover:bg-black/15 cursor-pointer bg-transparent border-0"
+                          title={`Remove ${p.name}`}
+                        >
+                          <X size={13} />
+                        </button>
+                      )}
                     </Chip>
                   ))}
                 </div>
@@ -324,14 +341,16 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
                   <div className="text-xs font-bold text-[var(--muted)]">
                     of {Math.max(1, connectedCount)} answered
                   </div>
-                  <Button
-                    size="sm"
-                    variant="secondary"
-                    className="mt-2"
-                    onPress={() => send({ type: "host_skip_timer" })}
-                  >
-                    <SkipForward size={14} /> Skip
-                  </Button>
+                  {!isTv && (
+                    <Button
+                      size="sm"
+                      variant="secondary"
+                      className="mt-2"
+                      onPress={() => send({ type: "host_skip_timer" })}
+                    >
+                      <SkipForward size={14} /> Skip
+                    </Button>
+                  )}
                 </div>
               </div>
 
@@ -375,14 +394,16 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
                 </Chip>
                 <h2 className="text-xl sm:text-2xl font-black">{q.prompt}</h2>
               </div>
-              <Button
-                size="lg"
-                variant="primary"
-                onPress={() => send({ type: "host_next" })}
-                className="font-bold"
-              >
-                {q.index + 1 >= q.total ? "Final Podium" : "Leaderboard"} <ArrowRight size={20} />
-              </Button>
+              {!isTv && (
+                <Button
+                  size="lg"
+                  variant="primary"
+                  onPress={() => send({ type: "host_next" })}
+                  className="font-bold"
+                >
+                  {q.index + 1 >= q.total ? "Final Podium" : "Leaderboard"} <ArrowRight size={20} />
+                </Button>
+              )}
             </div>
 
             {q.type === "type_answer" ? (
@@ -454,14 +475,16 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
               <h2 className="text-2xl font-black flex items-center gap-2">
                 <Trophy size={24} className="text-amber-500" /> Scoreboard
               </h2>
-              <Button
-                size="lg"
-                variant="primary"
-                onPress={() => send({ type: "host_next" })}
-                className="font-bold"
-              >
-                Next Question <ArrowRight size={20} />
-              </Button>
+              {!isTv && (
+                <Button
+                  size="lg"
+                  variant="primary"
+                  onPress={() => send({ type: "host_next" })}
+                  className="font-bold"
+                >
+                  Next Question <ArrowRight size={20} />
+                </Button>
+              )}
             </div>
 
             {state.settings.teamMode && state.teamLeaderboard.length > 0 && (
@@ -569,19 +592,21 @@ export function HostGameView({ pin, hostToken, theme, onToggleTheme, onExit }: H
               })}
             </div>
 
-            <div className="pt-2 flex flex-wrap justify-center gap-3">
-              <Button size="lg" variant="primary" onPress={onExit} className="font-bold">
-                Back to Galaxy Button
-              </Button>
-              <a
-                href="https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-5 h-12 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-600 dark:text-amber-300 font-bold no-underline transition-colors"
-              >
-                ☕ Had fun? Support Galaxy Button
-              </a>
-            </div>
+            {!isTv && (
+              <div className="pt-2 flex flex-wrap justify-center gap-3">
+                <Button size="lg" variant="primary" onPress={onExit} className="font-bold">
+                  Back to Galaxy Button
+                </Button>
+                <a
+                  href="https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-5 h-12 rounded-full bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-600 dark:text-amber-300 font-bold no-underline transition-colors"
+                >
+                  ☕ Had fun? Support Galaxy Button
+                </a>
+              </div>
+            )}
           </Card.Content>
         </Card>
       )}

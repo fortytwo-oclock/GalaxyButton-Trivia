@@ -15,6 +15,8 @@ import { PartyPlayerView } from "./components/PartyPlayerView";
 import { QuizEditor } from "./components/QuizEditor";
 import { AIGeneratorPage } from "./components/AIGeneratorPage";
 import { AdminPage } from "./components/AdminPage";
+import { TvScreenView } from "./components/TvScreenView";
+import { CastReceiverPage } from "./components/CastReceiverPage";
 
 type Route =
   | { view: "home" }
@@ -25,7 +27,9 @@ type Route =
   | { view: "party_play"; pin: string; playerId: string; playerToken: string; name: string; avatar: string }
   | { view: "editor"; quizId?: string; draftQuiz?: Quiz; notice?: string }
   | { view: "ai" }
-  | { view: "admin" };
+  | { view: "admin" }
+  | { view: "tv"; pin?: string }
+  | { view: "cast_receiver" };
 
 function parseInitialRoute(): Route {
   const path = window.location.pathname;
@@ -79,6 +83,10 @@ function parseInitialRoute(): Route {
   if (path === "/editor") return { view: "editor" };
   if (path === "/ai") return { view: "ai" };
   if (path === "/admin") return { view: "admin" };
+  if (path === "/cast-receiver" || path === "/cast-receiver/") return { view: "cast_receiver" };
+  const tvMatch = path.match(/^\/tv\/(\d{6})\/?$/);
+  if (tvMatch) return { view: "tv", pin: tvMatch[1] };
+  if (path === "/tv" || path === "/tv/") return { view: "tv" };
 
   return { view: "home" };
 }
@@ -136,7 +144,9 @@ export function App() {
     route.view === "host" ||
     route.view === "play" ||
     route.view === "party_host" ||
-    route.view === "party_play";
+    route.view === "party_play" ||
+    route.view === "tv" ||
+    route.view === "cast_receiver";
 
   return (
     <div className="min-h-dvh flex flex-col pb-[env(safe-area-inset-bottom)]">
@@ -286,6 +296,19 @@ export function App() {
 
         {route.view === "admin" && (
           <AdminPage onBack={() => navigate({ view: "home" }, "/")} />
+        )}
+
+        {route.view === "tv" && (
+          <TvScreenView
+            initialPin={route.pin}
+            theme={theme}
+            onToggleTheme={toggleTheme}
+            onExit={() => navigate({ view: "home" }, "/")}
+          />
+        )}
+
+        {route.view === "cast_receiver" && (
+          <CastReceiverPage theme={theme} onToggleTheme={toggleTheme} />
         )}
       </main>
 

@@ -3,7 +3,7 @@ import type { ClientMessage, GameStateSnapshot, ServerMessage } from "../../shar
 
 interface UseRoomSocketOptions {
   pin: string;
-  role: "host" | "player";
+  role: "host" | "player" | "screen";
   token: string;
   playerId?: string;
   onKicked?: (reason: string) => void;
