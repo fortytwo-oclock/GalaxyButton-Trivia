@@ -495,24 +495,14 @@ export function HomePage({
                     <Play size={16} /> {hostingId === quiz.id ? "Starting..." : "Host Live"}
                   </Button>
                   {quiz.isOwner ? (
-                    <>
-                      <Button
-                        isIconOnly
-                        variant="secondary"
-                        aria-label="Edit quiz"
-                        onPress={() => onEditQuiz(quiz.id)}
-                      >
-                        <Edit3 size={16} />
-                      </Button>
-                      <Button
-                        isIconOnly
-                        variant="danger-soft"
-                        aria-label="Delete quiz"
-                        onPress={() => handleDelete(quiz.id, quiz.title)}
-                      >
-                        <Trash2 size={16} />
-                      </Button>
-                    </>
+                    <Button
+                      isIconOnly
+                      variant="secondary"
+                      aria-label="Edit quiz"
+                      onPress={() => onEditQuiz(quiz.id)}
+                    >
+                      <Edit3 size={16} />
+                    </Button>
                   ) : (
                     <Button
                       isIconOnly
@@ -521,6 +511,16 @@ export function HomePage({
                       onPress={() => handleDuplicate(quiz.id)}
                     >
                       <Copy size={16} />
+                    </Button>
+                  )}
+                  {quiz.canDelete && (
+                    <Button
+                      isIconOnly
+                      variant="danger-soft"
+                      aria-label="Delete quiz"
+                      onPress={() => handleDelete(quiz.id, quiz.title)}
+                    >
+                      <Trash2 size={16} />
                     </Button>
                   )}
                   <Button

@@ -97,10 +97,16 @@ Find your computer's LAN IP (e.g., `192.168.1.50`), open `http://192.168.1.50:30
 | `OLLAMA_API_KEY` | *(optional)* | Bearer token if your Ollama proxy requires auth |
 | `OLLAMA_MODEL` | `qwen3:14b` | Ollama model name |
 | `TURNSTILE_SECRET_KEY` | *(optional)* | Cloudflare Turnstile secret for AI rate protection |
+| `ADMIN_ONLY_DELETE` | `true` | When `true`, only the Platform Admin can delete saved quizzes |
+| `ADMIN_USERNAME` | `admin` | Initial admin username (optional) |
+| `ADMIN_PASSWORD` | `galaxyadmin` | Initial admin password (if left unset, first login at `/admin` requires changing it) |
 
-## Anonymous Usage Stats
+## Platform Admin & Usage Stats
 
-Check `GET /api/stats` to monitor weekly active users, recurring hosts (2+ distinct days in 30 days), rooms hosted by mode, and total players joined — stored locally in SQLite with hashed anonymous identifiers (no cookies or personal data).
+Visit `/admin` to sign in as Platform Admin, view weekly & recurring usage analytics, and moderate/delete saved trivia games.
+- **First-time login:** Default credentials are `admin` / `galaxyadmin` — you will be forced to set a new password (8+ characters) before accessing admin controls.
+- **Delete protection:** Enabled by default (`ADMIN_ONLY_DELETE=true`) so guests can create and host quizzes freely without being able to delete saved games. Set `ADMIN_ONLY_DELETE=false` in `.env` if you want creators to delete their own quizzes.
+- **JSON stats endpoint:** `GET /api/stats` returns anonymous weekly active users, recurring hosts (2+ distinct days in 30 days), rooms hosted by mode, and total players joined (hashed IPs only, no cookies or personal data).
 
 ## Support the Project
 

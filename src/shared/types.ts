@@ -38,7 +38,15 @@ export type QuizSummary = Omit<Quiz, "questions" | "creatorToken"> & {
   questionCount: number;
   questionTypes: QuestionType[];
   isOwner?: boolean;
+  canDelete?: boolean;
 };
+
+export interface AdminStatus {
+  authenticated: boolean;
+  username?: string;
+  mustChangePassword?: boolean;
+  adminOnlyDelete: boolean;
+}
 
 export interface FactCheckItem {
   questionId: string;

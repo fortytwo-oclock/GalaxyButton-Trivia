@@ -58,7 +58,23 @@ export class QuizDatabase {
 
       CREATE INDEX IF NOT EXISTS idx_usage_events_created ON usage_events(created_at);
       CREATE INDEX IF NOT EXISTS idx_usage_events_type ON usage_events(event_type);
+
+      CREATE TABLE IF NOT EXISTS admin_users (
+        id INTEGER PRIMARY KEY CHECK (id = 1),
+        username TEXT NOT NULL,
+        password_hash TEXT NOT NULL,
+        must_change_password INTEGER NOT NULL DEFAULT 1,
+        updated_at INTEGER NOT NULL
+      );
+
+      CREATE TABLE IF NOT EXISTS admin_sessions (
+        token_hash TEXT PRIMARY KEY,
+        created_at INTEGER NOT NULL,
+        expires_at INTEGER NOT NULL
+      );
     `);
+
+    this.ensureDefaultAdmin();
 
     const countRow = this.db.prepare("SELECT COUNT(*) as cnt FROM quizzes").get() as { cnt: number };
     if (countRow.cnt === 0) {
@@ -88,6 +104,121 @@ export class QuizDatabase {
     }
   }
 
+  private hashPassword(password: string, saltHex?: string): string {
+    const salt = saltHex ?? crypto.randomBytes(16).toString("hex");
+    const derived = crypto.scryptSync(password, salt, 64).toString("hex");
+    return `${salt}:${derived}`;
+  }
+
+  private verifyPassword(password: string, stored: string): boolean {
+    const [salt, keyHex] = stored.split(":");
+    if (!salt || !keyHex) return false;
+    const derived = crypto.scryptSync(password, salt, 64);
+    const expected = Buffer.from(keyHex, "hex");
+    if (derived.length !== expected.length) return false;
+    return crypto.timingSafeEqual(derived, expected);
+  }
+
+  private ensureDefaultAdmin(): void {
+    const existing = this.db
+      .prepare("SELECT id FROM admin_users WHERE id = 1")
+      .get() as { id: number } | undefined;
+    if (existing) return;
+
+    const envUser = process.env.ADMIN_USERNAME?.trim();
+    const envPass = process.env.ADMIN_PASSWORD?.trim();
+    const username = envUser || "admin";
+    const password = envPass || process.env.ADMIN_DEFAULT_PASSWORD?.trim() || "galaxyadmin";
+    const mustChange = envPass ? 0 : 1;
+
+    this.db
+      .prepare(
+        "INSERT INTO admin_users (id, username, password_hash, must_change_password, updated_at) VALUES (1, ?, ?, ?, ?)"
+      )
+      .run(username, this.hashPassword(password), mustChange, Date.now());
+  }
+
+  authenticateAdmin(
+    username: string,
+    password: string
+  ): { token: string; username: string; mustChangePassword: boolean } | null {
+    const row = this.db
+      .prepare("SELECT username, password_hash, must_change_password FROM admin_users WHERE id = 1")
+      .get() as { username: string; password_hash: string; must_change_password: number } | undefined;
+    if (!row) return null;
+    if (row.username.toLowerCase() !== username.trim().toLowerCase()) return null;
+    if (!this.verifyPassword(password, row.password_hash)) return null;
+
+    const token = crypto.randomBytes(32).toString("base64url");
+    const tokenHash = crypto.createHash("sha256").update(token).digest("hex");
+    const now = Date.now();
+    const expiresAt = now + 7 * 24 * 60 * 60 * 1000;
+
+    this.db
+      .prepare("DELETE FROM admin_sessions WHERE expires_at < ?")
+      .run(now);
+    this.db
+      .prepare("INSERT INTO admin_sessions (token_hash, created_at, expires_at) VALUES (?, ?, ?)")
+      .run(tokenHash, now, expiresAt);
+
+    return {
+      token,
+      username: row.username,
+      mustChangePassword: row.must_change_password === 1,
+    };
+  }
+
+  getAdminSession(
+    token: string | undefined
+  ): { username: string; mustChangePassword: boolean } | null {
+    if (!token) return null;
+    const tokenHash = crypto.createHash("sha256").update(token).digest("hex");
+    const now = Date.now();
+    const sess = this.db
+      .prepare("SELECT expires_at FROM admin_sessions WHERE token_hash = ?")
+      .get(tokenHash) as { expires_at: number } | undefined;
+    if (!sess || sess.expires_at < now) return null;
+
+    const admin = this.db
+      .prepare("SELECT username, must_change_password FROM admin_users WHERE id = 1")
+      .get() as { username: string; must_change_password: number } | undefined;
+    if (!admin) return null;
+    return {
+      username: admin.username,
+      mustChangePassword: admin.must_change_password === 1,
+    };
+  }
+
+  revokeAdminSession(token: string | undefined): void {
+    if (!token) return;
+    const tokenHash = crypto.createHash("sha256").update(token).digest("hex");
+    this.db.prepare("DELETE FROM admin_sessions WHERE token_hash = ?").run(tokenHash);
+  }
+
+  updateAdminCredentials(
+    currentPassword: string,
+    newPassword: string,
+    newUsername?: string
+  ): { username: string } {
+    const row = this.db
+      .prepare("SELECT username, password_hash FROM admin_users WHERE id = 1")
+      .get() as { username: string; password_hash: string } | undefined;
+    if (!row) throw new Error("Admin user not initialized.");
+    if (!this.verifyPassword(currentPassword, row.password_hash)) {
+      throw new Error("Current password is incorrect.");
+    }
+    if (newPassword.length < 8) {
+      throw new Error("New password must be at least 8 characters.");
+    }
+    const finalUsername = newUsername?.trim() ? newUsername.trim().slice(0, 32) : row.username;
+    this.db
+      .prepare(
+        "UPDATE admin_users SET username = ?, password_hash = ?, must_change_password = 0, updated_at = ? WHERE id = 1"
+      )
+      .run(finalUsername, this.hashPassword(newPassword), Date.now());
+    return { username: finalUsername };
+  }
+
   private rowToQuiz(row: QuizRow): Quiz {
     return {
       id: row.id,
@@ -105,7 +236,13 @@ export class QuizDatabase {
     };
   }
 
-  listQuizzes(opts?: { search?: string; category?: string; creatorToken?: string }): QuizSummary[] {
+  listQuizzes(opts?: {
+    search?: string;
+    category?: string;
+    creatorToken?: string;
+    isAdmin?: boolean;
+    adminOnlyDelete?: boolean;
+  }): QuizSummary[] {
     const rows = this.db
       .prepare("SELECT * FROM quizzes ORDER BY updated_at DESC")
       .all() as unknown as QuizRow[];
@@ -113,11 +250,13 @@ export class QuizDatabase {
     const search = opts?.search?.trim().toLowerCase() ?? "";
     const category = opts?.category?.trim().toLowerCase() ?? "";
     const creatorToken = opts?.creatorToken ?? "";
+    const isAdmin = Boolean(opts?.isAdmin);
+    const adminOnlyDelete = opts?.adminOnlyDelete ?? true;
 
     const results: QuizSummary[] = [];
     for (const row of rows) {
       const isOwner = Boolean(creatorToken && row.creator_token === creatorToken);
-      if (row.is_public !== 1 && !isOwner) continue;
+      if (row.is_public !== 1 && !isOwner && !isAdmin) continue;
 
       const quiz = this.rowToQuiz(row);
       if (category && category !== "all" && quiz.category.toLowerCase() !== category) continue;
@@ -141,6 +280,7 @@ export class QuizDatabase {
         questionCount: quiz.questions.length,
         questionTypes: Array.from(new Set(quiz.questions.map((q) => q.type))),
         isOwner,
+        canDelete: isAdmin || (!adminOnlyDelete && isOwner),
       });
     }
     return results;
@@ -212,13 +352,17 @@ export class QuizDatabase {
     return { ...quiz, id, createdAt: now, updatedAt: now, playCount: 0 };
   }
 
-  deleteQuiz(id: string, creatorToken: string): boolean {
+  deleteQuiz(id: string, creatorToken: string, isAdmin = false, adminOnlyDelete = true): boolean {
     const existing = this.db
       .prepare("SELECT creator_token FROM quizzes WHERE id = ?")
       .get(id) as { creator_token: string } | undefined;
     if (!existing) return false;
-    if (existing.creator_token !== creatorToken) {
-      throw new Error("Only the quiz creator can delete this quiz.");
+    if (adminOnlyDelete) {
+      if (!isAdmin) {
+        throw new Error("Only the platform admin can delete saved trivia games.");
+      }
+    } else if (!isAdmin && existing.creator_token !== creatorToken) {
+      throw new Error("Only the quiz creator or platform admin can delete this quiz.");
     }
     this.db.prepare("DELETE FROM quizzes WHERE id = ?").run(id);
     return true;

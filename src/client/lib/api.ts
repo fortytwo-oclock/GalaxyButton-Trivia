@@ -1,4 +1,12 @@
-import type { FactCheckItem, Question, QuestionType, Quiz, QuizSummary, RoomSettings } from "../../shared/types";
+import type {
+  AdminStatus,
+  FactCheckItem,
+  Question,
+  QuestionType,
+  Quiz,
+  QuizSummary,
+  RoomSettings,
+} from "../../shared/types";
 import type { PartyMode } from "../../shared/partyTypes";
 
 const CREATOR_TOKEN_KEY = "quizspark_creator_token";
@@ -73,6 +81,51 @@ export async function factCheckQuiz(
     method: "POST",
     body: JSON.stringify({ questions }),
   });
+}
+
+export async function getAdminStatus(): Promise<AdminStatus> {
+  return apiFetch("/api/admin/me");
+}
+
+export async function adminLogin(username: string, password: string): Promise<AdminStatus> {
+  return apiFetch("/api/admin/login", {
+    method: "POST",
+    body: JSON.stringify({ username, password }),
+  });
+}
+
+export async function adminLogout(): Promise<void> {
+  await apiFetch("/api/admin/logout", { method: "POST" });
+}
+
+export async function adminChangePassword(input: {
+  currentPassword: string;
+  newPassword: string;
+  newUsername?: string;
+}): Promise<AdminStatus> {
+  return apiFetch("/api/admin/change-password", {
+    method: "POST",
+    body: JSON.stringify(input),
+  });
+}
+
+export interface UsageStatsResponse {
+  activeRooms: number;
+  totalQuizzes: number;
+  allTime: {
+    roomsCreated: number;
+    playersJoined: number;
+    aiQuizzesGenerated: number;
+    factChecksRun: number;
+  };
+  last24h: { roomsCreated: number; playersJoined: number; uniqueUsers: number };
+  last7d: { roomsCreated: number; playersJoined: number; uniqueUsers: number };
+  last30d: { uniqueUsers: number; recurringUsers: number };
+  modeBreakdown: Array<{ mode: string; count: number }>;
+}
+
+export async function getUsageStats(): Promise<UsageStatsResponse> {
+  return apiFetch("/api/stats");
 }
 
 export async function createRoom(

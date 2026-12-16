@@ -20,6 +20,36 @@ const PORT = Number(process.env.PORT || 3000);
 const HOST = process.env.HOST || "127.0.0.1";
 const DB_PATH = process.env.DB_PATH || path.resolve(process.cwd(), "data", "galaxybutton.db");
 const CLIENT_DIR = process.env.CLIENT_DIR || path.resolve(process.cwd(), "dist", "client");
+const ADMIN_ONLY_DELETE = process.env.ADMIN_ONLY_DELETE !== "false";
+const ADMIN_COOKIE = "gb_admin_session";
+
+function parseCookies(req: IncomingMessage): Record<string, string> {
+  const header = req.headers.cookie;
+  if (!header) return {};
+  const map: Record<string, string> = {};
+  for (const part of header.split(";")) {
+    const idx = part.indexOf("=");
+    if (idx > 0) {
+      map[part.slice(0, idx).trim()] = decodeURIComponent(part.slice(idx + 1).trim());
+    }
+  }
+  return map;
+}
+
+function buildCookieHeader(token: string, req: IncomingMessage, maxAgeSec: number): string {
+  const isHttps =
+    req.headers["x-forwarded-proto"] === "https" ||
+    Boolean((req.socket as { encrypted?: boolean }).encrypted);
+  const parts = [
+    `${ADMIN_COOKIE}=${encodeURIComponent(token)}`,
+    "Path=/",
+    "HttpOnly",
+    "SameSite=Lax",
+    `Max-Age=${maxAgeSec}`,
+  ];
+  if (isHttps) parts.push("Secure");
+  return parts.join("; ");
+}
 
 const db = new QuizDatabase(DB_PATH);
 const rooms = new RoomManager();
@@ -168,6 +198,67 @@ const server = http.createServer(async (req, res) => {
       });
     }
 
+    const cookies = parseCookies(req);
+    const adminSession = db.getAdminSession(cookies[ADMIN_COOKIE]);
+    const isVerifiedAdmin = Boolean(adminSession && !adminSession.mustChangePassword);
+
+    // Admin auth endpoints
+    if (pathname === "/api/admin/me" && method === "GET") {
+      return sendJson(res, 200, {
+        authenticated: Boolean(adminSession),
+        username: adminSession?.username,
+        mustChangePassword: adminSession?.mustChangePassword,
+        adminOnlyDelete: ADMIN_ONLY_DELETE,
+      });
+    }
+
+    if (pathname === "/api/admin/login" && method === "POST") {
+      const rl = limiter.check(`admin_login:${clientIp}`, 15, 15 * 60 * 1000);
+      if (!rl.allowed) {
+        return sendJson(res, 429, { error: "Too many login attempts. Try again in a few minutes." });
+      }
+      const body = await readJsonBody<{ username?: string; password?: string }>(req);
+      const auth = db.authenticateAdmin(body.username ?? "", body.password ?? "");
+      if (!auth) {
+        return sendJson(res, 401, { error: "Invalid admin username or password." });
+      }
+      res.setHeader("Set-Cookie", buildCookieHeader(auth.token, req, 7 * 24 * 60 * 60));
+      return sendJson(res, 200, {
+        authenticated: true,
+        username: auth.username,
+        mustChangePassword: auth.mustChangePassword,
+        adminOnlyDelete: ADMIN_ONLY_DELETE,
+      });
+    }
+
+    if (pathname === "/api/admin/logout" && method === "POST") {
+      db.revokeAdminSession(cookies[ADMIN_COOKIE]);
+      res.setHeader("Set-Cookie", buildCookieHeader("", req, 0));
+      return sendJson(res, 200, { ok: true });
+    }
+
+    if (pathname === "/api/admin/change-password" && method === "POST") {
+      if (!adminSession) {
+        return sendJson(res, 401, { error: "Admin login required." });
+      }
+      const body = await readJsonBody<{
+        currentPassword?: string;
+        newPassword?: string;
+        newUsername?: string;
+      }>(req);
+      const updated = db.updateAdminCredentials(
+        body.currentPassword ?? "",
+        body.newPassword ?? "",
+        body.newUsername
+      );
+      return sendJson(res, 200, {
+        authenticated: true,
+        username: updated.username,
+        mustChangePassword: false,
+        adminOnlyDelete: ADMIN_ONLY_DELETE,
+      });
+    }
+
     if (pathname === "/api/stats" && method === "GET") {
       return sendJson(res, 200, {
         activeRooms: rooms.activeRoomCount() + partyRooms.activeRoomCount(),
@@ -179,7 +270,13 @@ const server = http.createServer(async (req, res) => {
       const search = url.searchParams.get("search") ?? undefined;
       const category = url.searchParams.get("category") ?? undefined;
       const creatorToken = String(req.headers["x-creator-token"] || "");
-      const quizzes = db.listQuizzes({ search, category, creatorToken });
+      const quizzes = db.listQuizzes({
+        search,
+        category,
+        creatorToken,
+        isAdmin: isVerifiedAdmin,
+        adminOnlyDelete: ADMIN_ONLY_DELETE,
+      });
       return sendJson(res, 200, { quizzes });
     }
 
@@ -213,9 +310,14 @@ const server = http.createServer(async (req, res) => {
       }
       if (method === "DELETE") {
         const creatorToken = String(req.headers["x-creator-token"] || "");
-        const deleted = db.deleteQuiz(quizId, creatorToken);
-        if (!deleted) return sendJson(res, 404, { error: "Quiz not found" });
-        return sendJson(res, 200, { deleted: true });
+        try {
+          const deleted = db.deleteQuiz(quizId, creatorToken, isVerifiedAdmin, ADMIN_ONLY_DELETE);
+          if (!deleted) return sendJson(res, 404, { error: "Quiz not found" });
+          return sendJson(res, 200, { deleted: true });
+        } catch (err) {
+          const msg = err instanceof Error ? err.message : "Forbidden";
+          return sendJson(res, 403, { error: msg });
+        }
       }
     }
 

@@ -13,6 +13,7 @@ import { PartyHostView } from "./components/PartyHostView";
 import { PartyPlayerView } from "./components/PartyPlayerView";
 import { QuizEditor } from "./components/QuizEditor";
 import { AIGeneratorPage } from "./components/AIGeneratorPage";
+import { AdminPage } from "./components/AdminPage";
 
 type Route =
   | { view: "home" }
@@ -22,7 +23,8 @@ type Route =
   | { view: "party_host"; pin: string; hostToken: string }
   | { view: "party_play"; pin: string; playerId: string; playerToken: string; name: string; avatar: string }
   | { view: "editor"; quizId?: string; draftQuiz?: Quiz; notice?: string }
-  | { view: "ai" };
+  | { view: "ai" }
+  | { view: "admin" };
 
 function parseInitialRoute(): Route {
   const path = window.location.pathname;
@@ -75,6 +77,7 @@ function parseInitialRoute(): Route {
   if (editorMatch) return { view: "editor", quizId: decodeURIComponent(editorMatch[1]) };
   if (path === "/editor") return { view: "editor" };
   if (path === "/ai") return { view: "ai" };
+  if (path === "/admin") return { view: "admin" };
 
   return { view: "home" };
 }
@@ -279,6 +282,10 @@ export function App() {
             onBack={() => navigate({ view: "home" }, "/")}
           />
         )}
+
+        {route.view === "admin" && (
+          <AdminPage onBack={() => navigate({ view: "home" }, "/")} />
+        )}
       </main>
 
       {!hideTopbar && (
@@ -290,6 +297,13 @@ export function App() {
               <span>Open-source live trivia &amp; party games</span>
             </div>
             <div className="flex items-center gap-3">
+              <button
+                type="button"
+                onClick={() => navigate({ view: "admin" }, "/admin")}
+                className="text-xs font-semibold text-[var(--muted)] hover:text-[var(--foreground)] bg-transparent border-0 cursor-pointer"
+              >
+                Admin
+              </button>
               <a
                 href={DONATE_URL}
                 target="_blank"
