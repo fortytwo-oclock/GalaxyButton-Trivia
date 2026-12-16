@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who wrote 'Romeo and Juliet'?,Mark Twain,William Shakespeare,Charles Dickens,Jane Austen,2,20,1,Written in the 1590s.
+true_false,Dr. Seuss wrote 'The Cat in the Hat'.,True,False,,,1,15,1,Published in 1957.
+type_answer,What is the name of the pig in 'Charlotte's Web'?,,,,,wilbur,25,1,Some pig.
+quiz,Who wrote 'The Adventures of Tom Sawyer'?,John Steinbeck,Louisa May Alcott,Jack London,Mark Twain,4,20,1,Mark Twain was a pen name.
+multi_select,Select ALL novels by Jane Austen:,Jane Eyre,Emma,Persuasion,Wuthering Heights,"2,3",25,1,Those two are by the Bronte sisters.
+quiz,Which detective lives at 221B Baker Street?,Sam Spade,Hercule Poirot,Philip Marlowe,Sherlock Holmes,4,20,1,Created by Arthur Conan Doyle.
+true_false,'Frankenstein' is the name of the monster in Mary Shelley's novel.,True,False,,,2,15,1,Victor Frankenstein is the creator.
+type_answer,Which boy refuses to grow up and lives in Neverland?,,,,,peter pan,25,1,Second star to the right.
+poll,How do you read?,Paper books,E-reader,Audiobooks,Movie version counts,,15,0,It all counts here.
+quiz,Who wrote 'The Hobbit'?,J.R.R. Tolkien,C.S. Lewis,Roald Dahl,George R.R. Martin,1,20,1,Published in 1937.
+quiz,DOUBLE POINTS: Which book begins with 'Call me Ishmael'?,Treasure Island,The Old Man and the Sea,Robinson Crusoe,Moby-Dick,4,25,2,By Herman Melville.
+type_answer,Which girl follows a white rabbit into Wonderland?,,,,,alice,25,1,Down the rabbit hole.
+multi_select,Select ALL books by Roald Dahl:,The Witches,The BFG,Matilda,Coraline,"1,2,3",25,1,Coraline is by Neil Gaiman.
+true_false,George Orwell wrote '1984'.,True,False,,,1,15,1,Published in 1949.
+quiz,"In 'The Lion, the Witch and the Wardrobe', what is the lion's name?",Simba,Caspian,Aslan,Leo,3,20,1,From Narnia.
+quiz,Who wrote 'Pride and Prejudice'?,George Eliot,Virginia Woolf,Emily Bronte,Jane Austen,4,20,1,Published in 1813.
+type_answer,DOUBLE POINTS: Who wrote the 'Harry Potter' series? (last name),,,,,rowling|j.k. rowling|jk rowling,30,2,The first book came out in 1997.
+quiz,BONUS ROUND: Which author wrote 'To Kill a Mockingbird'?,Toni Morrison,Flannery O'Connor,Truman Capote,Harper Lee,4,25,2,It won the Pulitzer Prize.
+type_answer,"BONUS ROUND: In 'Treasure Island', what is the name of the one-legged pirate?",,,,,long john silver|john silver|silver,30,2,He keeps a parrot.
+multi_select,BONUS ROUND: Select ALL of the Three Musketeers:,D'Artagnan,Athos,Porthos,Aramis,"2,3,4",30,2,D'Artagnan joins them but is not one of the original three.

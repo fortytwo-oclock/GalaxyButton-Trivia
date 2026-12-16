@@ -1,0 +1,525 @@
+{
+  "id": "gb-trivia-20-wild-weather-and-nature-20q",
+  "title": "Wild Weather & Nature",
+  "description": "Storms, seasons and the great outdoors.",
+  "category": "Nature",
+  "tags": [
+    "Weather",
+    "Nature",
+    "Earth"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-20-q1",
+      "type": "quiz",
+      "prompt": "What instrument measures air pressure?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Anemometer",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Thermometer",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Barometer",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Hygrometer",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Falling pressure often means a storm.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q2",
+      "type": "true_false",
+      "prompt": "Lightning can strike the same place twice.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Tall buildings are hit many times a year.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q3",
+      "type": "type_answer",
+      "prompt": "At what temperature in Celsius does pure water freeze at sea level?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "That is 32 degrees Fahrenheit.",
+      "acceptedAnswers": [
+        "0",
+        "zero"
+      ]
+    },
+    {
+      "id": "gb-20-q4",
+      "type": "quiz",
+      "prompt": "Which scale rates tornado damage in the US?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Beaufort",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Saffir-Simpson",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Richter",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Enhanced Fujita",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Ratings run from EF0 to EF5.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL types of clouds:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Cirrus",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Cumulus",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Stratus",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Magma",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Magma is molten rock underground.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q6",
+      "type": "quiz",
+      "prompt": "What is the world's tallest type of tree?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Giant sequoia",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Douglas fir",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Oak",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Coast redwood",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Some exceed 115 meters.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q7",
+      "type": "true_false",
+      "prompt": "No two seasons occur at once anywhere on Earth.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Northern and Southern Hemispheres have opposite seasons.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q8",
+      "type": "type_answer",
+      "prompt": "What do you call a scientist who studies weather?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Not to be confused with meteors.",
+      "acceptedAnswers": [
+        "meteorologist",
+        "a meteorologist"
+      ]
+    },
+    {
+      "id": "gb-20-q9",
+      "type": "poll",
+      "prompt": "Favorite season?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Spring",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Summer",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Fall",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Winter",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Michigan offers all four, sometimes in a day.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q10",
+      "type": "quiz",
+      "prompt": "A hurricane in the northwest Pacific is usually called a what?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Blizzard",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Tornado",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Monsoon",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Typhoon",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Same kind of storm, different name.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q11",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which gas do trees release during photosynthesis?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Oxygen",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Helium",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Nitrogen",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Methane",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Thank a tree.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q12",
+      "type": "true_false",
+      "prompt": "Mount Everest is the highest peak above sea level.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "About 8,849 meters.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q13",
+      "type": "multi_select",
+      "prompt": "Select ALL deciduous trees:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Birch",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Maple",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Oak",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Spruce",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Spruce keeps its needles all year.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q14",
+      "type": "type_answer",
+      "prompt": "What colorful arc appears when sunlight passes through raindrops?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Look opposite the sun.",
+      "acceptedAnswers": [
+        "rainbow",
+        "a rainbow"
+      ]
+    },
+    {
+      "id": "gb-20-q15",
+      "type": "quiz",
+      "prompt": "What causes ocean tides mainly?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Earthquakes",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Ocean currents",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wind",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "The Moon's gravity",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Sun contributes too.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which layer of the atmosphere do we live in?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Stratosphere",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Mesosphere",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Troposphere",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Thermosphere",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Most weather happens here.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q17",
+      "type": "true_false",
+      "prompt": "Snowflakes typically have six sides.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It comes from how water molecules bond.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which wind scale runs from 0 to 12?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Kelvin",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Mercalli",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Fujita",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Beaufort",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Developed for sailors.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-20-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is molten rock called once it reaches the surface?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Below ground it is magma.",
+      "acceptedAnswers": [
+        "lava"
+      ]
+    },
+    {
+      "id": "gb-20-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL natural disasters that begin underground or on the seafloor:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hail",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Volcanic eruption",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Earthquake",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Blizzard",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Blizzards and hail are weather.",
+      "acceptedAnswers": []
+    }
+  ]
+}

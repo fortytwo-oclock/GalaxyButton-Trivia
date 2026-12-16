@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+type_answer,Riddle: What gets wetter the more it dries?,,,,,towel|a towel,25,1,Think bathroom.
+quiz,A farmer has 17 sheep and all but 9 run away. How many are left?,8,17,9,0,3,20,1,All BUT nine ran away.
+true_false,A pound of feathers weighs the same as a pound of bricks.,True,False,,,1,15,1,A pound is a pound.
+type_answer,Riddle: What has hands but cannot clap?,,,,,clock|a clock|watch|a watch,25,1,Tick tock.
+multi_select,Select ALL the months that have at least 28 days:,October,January,February,June,"1,2,3,4",25,1,Every month has at least 28 days.
+quiz,"DOUBLE POINTS: What comes next: 1, 1, 2, 3, 5, 8, ?",16,13,11,12,2,25,2,Each number is the sum of the two before it.
+type_answer,Unscramble this planet: TRAHE,,,,,earth,25,1,Home sweet home.
+poll,How are your riddle skills?,Genius,Pretty good,Lucky guesser,I blame the timer,,15,0,No judgment.
+quiz,"If you overtake the person in second place, what place are you in?",First,Third,Second,Last,3,20,1,"You took their spot, not first."
+type_answer,"BONUS ROUND: Riddle: The more you take, the more you leave behind. What are they?",,,,,footsteps|steps|footprints,30,2,Look behind you.

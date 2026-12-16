@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who is credited with patenting the telephone in 1876?,Thomas Edison,Samuel Morse,Nikola Tesla,Alexander Graham Bell,4,20,1,Elisha Gray filed a related notice the same day.
+true_false,Velcro was inspired by burrs sticking to a dog and clothing.,True,False,,,1,15,1,George de Mestral took a closer look.
+quiz,Which invention came from a melted candy bar in an engineer's pocket?,Blender,Microwave oven,Refrigerator,Toaster,2,20,1,Percy Spencer noticed it while working with radar.
+type_answer,What sticky yellow notes were born from a weak adhesive?,,,,,post-it|post-it notes|post it notes|postit|sticky notes,25,1,Developed at 3M.
+multi_select,Select ALL inventions linked to Thomas Edison's lab:,Practical light bulb,Airplane,Telephone,Phonograph,"1,4",25,1,His team also worked on motion pictures.
+quiz,DOUBLE POINTS: Who invented the World Wide Web?,Vint Cerf,Steve Jobs,Tim Berners-Lee,Bill Gates,3,25,2,Proposed at CERN in 1989.
+true_false,Paper was invented in ancient China.,True,False,,,1,15,1,Cai Lun is credited with improving it around 105 AD.
+poll,Which invention could you least live without?,Internet,Refrigerator,Indoor plumbing,Coffee maker,,15,0,Choose carefully.
+quiz,What did Alexander Fleming discover in 1928?,Penicillin,Aspirin,Insulin,Vaccines,1,20,1,A mold contaminated one of his dishes.
+type_answer,"BONUS ROUND: Riddle: I have keys but open no locks, and space but no rooms. What am I?",,,,,keyboard|a keyboard|computer keyboard,30,2,You may be using one now.

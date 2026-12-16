@@ -1,0 +1,289 @@
+{
+  "id": "gb-trivia-12-the-great-lakes-state-10q",
+  "title": "The Great Lakes State",
+  "description": "How well do you know Michigan?",
+  "category": "Geography",
+  "tags": [
+    "Michigan",
+    "Great Lakes"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-12-q1",
+      "type": "quiz",
+      "prompt": "What is the capital of Michigan?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ann Arbor",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Detroit",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Grand Rapids",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Lansing",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Lansing became the capital in 1847.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q2",
+      "type": "true_false",
+      "prompt": "Michigan's Lower Peninsula is often described as shaped like a mitten.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Locals point at their hand to show where they live.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q3",
+      "type": "quiz",
+      "prompt": "Which city is known as the Motor City?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Flint",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Detroit",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Toledo",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Kalamazoo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Home of the Big Three automakers' roots.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q4",
+      "type": "multi_select",
+      "prompt": "Select ALL of the Great Lakes:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Erie",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Great Salt Lake",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Lake Champlain",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ontario",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The five are Huron, Ontario, Michigan, Erie and Superior.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q5",
+      "type": "type_answer",
+      "prompt": "Which Great Lake is the largest by surface area?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It holds more water than the others combined.",
+      "acceptedAnswers": [
+        "superior",
+        "lake superior"
+      ]
+    },
+    {
+      "id": "gb-12-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which record label made Detroit famous for soul music?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Stax",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Def Jam",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Sun Records",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Motown",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Founded by Berry Gordy.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q7",
+      "type": "true_false",
+      "prompt": "Private cars are generally banned on Mackinac Island.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "People get around by foot, bike and horse.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q8",
+      "type": "poll",
+      "prompt": "Best Michigan summer activity?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Beach day",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Camping",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Lighthouse tour",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cherry picking",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Bring sunscreen for all of them.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q9",
+      "type": "quiz",
+      "prompt": "Traverse City is famous for which fruit?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Cranberries",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Cherries",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Peaches",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Oranges",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It hosts the National Cherry Festival.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-12-q10",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Sleeping Bear Dunes sit along which lake?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lake Michigan",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Lake Huron",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Lake Superior",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Lake Erie",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "On the northwest Lower Peninsula.",
+      "acceptedAnswers": []
+    }
+  ]
+}

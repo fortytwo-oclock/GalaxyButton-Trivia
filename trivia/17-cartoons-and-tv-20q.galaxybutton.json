@@ -1,0 +1,522 @@
+{
+  "id": "gb-trivia-17-cartoons-and-tv-20q",
+  "title": "Cartoons & TV",
+  "description": "Saturday mornings and prime time.",
+  "category": "Entertainment",
+  "tags": [
+    "TV",
+    "Cartoons"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-17-q1",
+      "type": "quiz",
+      "prompt": "In which town do The Simpsons live?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Springfield",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Bikini Bottom",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Quahog",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "South Park",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Springfield, state unspecified.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q2",
+      "type": "true_false",
+      "prompt": "SpongeBob SquarePants lives in a pineapple.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Under the sea.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q3",
+      "type": "type_answer",
+      "prompt": "What is the name of Mickey Mouse's pet dog?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Goofy is a friend, not a pet.",
+      "acceptedAnswers": [
+        "pluto"
+      ]
+    },
+    {
+      "id": "gb-17-q4",
+      "type": "quiz",
+      "prompt": "What kind of animal is Scooby-Doo?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Beagle",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Bulldog",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Poodle",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Great Dane",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Ruh-roh.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL of the Teenage Mutant Ninja Turtles:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Splinter",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Leonardo",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Picasso",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Donatello",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The others are Raphael and Michelangelo.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q6",
+      "type": "quiz",
+      "prompt": "What is the coffee shop in 'Friends' called?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Max",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Monk's Cafe",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Luke's Diner",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Central Perk",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Could it be any more famous?",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q7",
+      "type": "true_false",
+      "prompt": "'Sesame Street' first aired in the 1960s.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It premiered in 1969.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q8",
+      "type": "type_answer",
+      "prompt": "What color are the Smurfs?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Three apples high and blue.",
+      "acceptedAnswers": [
+        "blue"
+      ]
+    },
+    {
+      "id": "gb-17-q9",
+      "type": "poll",
+      "prompt": "Binge style?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Whole season at once",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "One a night",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Weekly like the old days",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Rewatch my comfort show",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "All valid.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q10",
+      "type": "quiz",
+      "prompt": "Who lives next door to SpongeBob and plays clarinet?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Squidward",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Patrick",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Plankton",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mr. Krabs",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He would like some quiet.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q11",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which show features the Dunder Mifflin paper company?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Office",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Superstore",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "30 Rock",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Parks and Recreation",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Set in Scranton.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q12",
+      "type": "true_false",
+      "prompt": "Tom is the mouse in 'Tom and Jerry'.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Tom is the cat and Jerry is the mouse.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q13",
+      "type": "multi_select",
+      "prompt": "Select ALL characters from Winnie the Pooh:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tigger",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Eeyore",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Baloo",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Piglet",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Baloo is from The Jungle Book.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q14",
+      "type": "type_answer",
+      "prompt": "What is the name of the snowman in 'Frozen'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "He likes warm hugs.",
+      "acceptedAnswers": [
+        "olaf"
+      ]
+    },
+    {
+      "id": "gb-17-q15",
+      "type": "quiz",
+      "prompt": "Which family has a dog named Brian?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Hills",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Griffins",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "The Smiths",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "The Belchers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "From Family Guy.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which captain commands the Enterprise in 'Star Trek: The Next Generation'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sisko",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Picard",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Janeway",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Kirk",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Make it so.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q17",
+      "type": "type_answer",
+      "prompt": "In 'Sesame Street', what food does Cookie Monster love?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Me want.",
+      "acceptedAnswers": [
+        "cookies",
+        "cookie"
+      ]
+    },
+    {
+      "id": "gb-17-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What is the name of Fred Flintstone's best friend?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Bamm-Bamm",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Barney Rubble",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Dino",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "George Slate",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Neighbors in Bedrock.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q19",
+      "type": "true_false",
+      "prompt": "BONUS ROUND: Bart Simpson has two sisters.",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lisa and Maggie.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-17-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL of the Powerpuff Girls:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Buttercup",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Blossom",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Bubbles",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Bluebell",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sugar, spice and everything nice.",
+      "acceptedAnswers": []
+    }
+  ]
+}

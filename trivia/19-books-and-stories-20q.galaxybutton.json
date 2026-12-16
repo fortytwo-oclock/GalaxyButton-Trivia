@@ -1,0 +1,516 @@
+{
+  "id": "gb-trivia-19-books-and-stories-20q",
+  "title": "Books & Stories",
+  "description": "Authors, characters and famous lines.",
+  "category": "Literature",
+  "tags": [
+    "Books",
+    "Literature"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-19-q1",
+      "type": "quiz",
+      "prompt": "Who wrote 'Romeo and Juliet'?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mark Twain",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "William Shakespeare",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Charles Dickens",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Jane Austen",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Written in the 1590s.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q2",
+      "type": "true_false",
+      "prompt": "Dr. Seuss wrote 'The Cat in the Hat'.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Published in 1957.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q3",
+      "type": "type_answer",
+      "prompt": "What is the name of the pig in 'Charlotte's Web'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Some pig.",
+      "acceptedAnswers": [
+        "wilbur"
+      ]
+    },
+    {
+      "id": "gb-19-q4",
+      "type": "quiz",
+      "prompt": "Who wrote 'The Adventures of Tom Sawyer'?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "John Steinbeck",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Louisa May Alcott",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Jack London",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Mark Twain",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mark Twain was a pen name.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL novels by Jane Austen:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jane Eyre",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Emma",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Persuasion",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Wuthering Heights",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Those two are by the Bronte sisters.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q6",
+      "type": "quiz",
+      "prompt": "Which detective lives at 221B Baker Street?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sam Spade",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Hercule Poirot",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Philip Marlowe",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Sherlock Holmes",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Created by Arthur Conan Doyle.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q7",
+      "type": "true_false",
+      "prompt": "'Frankenstein' is the name of the monster in Mary Shelley's novel.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Victor Frankenstein is the creator.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q8",
+      "type": "type_answer",
+      "prompt": "Which boy refuses to grow up and lives in Neverland?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Second star to the right.",
+      "acceptedAnswers": [
+        "peter pan"
+      ]
+    },
+    {
+      "id": "gb-19-q9",
+      "type": "poll",
+      "prompt": "How do you read?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Paper books",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "E-reader",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Audiobooks",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Movie version counts",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It all counts here.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q10",
+      "type": "quiz",
+      "prompt": "Who wrote 'The Hobbit'?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "J.R.R. Tolkien",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "C.S. Lewis",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Roald Dahl",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "George R.R. Martin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Published in 1937.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q11",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which book begins with 'Call me Ishmael'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Treasure Island",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Old Man and the Sea",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Robinson Crusoe",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Moby-Dick",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "By Herman Melville.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q12",
+      "type": "type_answer",
+      "prompt": "Which girl follows a white rabbit into Wonderland?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Down the rabbit hole.",
+      "acceptedAnswers": [
+        "alice"
+      ]
+    },
+    {
+      "id": "gb-19-q13",
+      "type": "multi_select",
+      "prompt": "Select ALL books by Roald Dahl:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Witches",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "The BFG",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Matilda",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Coraline",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Coraline is by Neil Gaiman.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q14",
+      "type": "true_false",
+      "prompt": "George Orwell wrote '1984'.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Published in 1949.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q15",
+      "type": "quiz",
+      "prompt": "In 'The Lion, the Witch and the Wardrobe', what is the lion's name?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Simba",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Caspian",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Aslan",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Leo",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "From Narnia.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q16",
+      "type": "quiz",
+      "prompt": "Who wrote 'Pride and Prejudice'?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "George Eliot",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Virginia Woolf",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Emily Bronte",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Jane Austen",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Published in 1813.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q17",
+      "type": "type_answer",
+      "prompt": "DOUBLE POINTS: Who wrote the 'Harry Potter' series? (last name)",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "The first book came out in 1997.",
+      "acceptedAnswers": [
+        "rowling",
+        "j.k. rowling",
+        "jk rowling"
+      ]
+    },
+    {
+      "id": "gb-19-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which author wrote 'To Kill a Mockingbird'?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Toni Morrison",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Flannery O'Connor",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Truman Capote",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Harper Lee",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "It won the Pulitzer Prize.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-19-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: In 'Treasure Island', what is the name of the one-legged pirate?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "He keeps a parrot.",
+      "acceptedAnswers": [
+        "long john silver",
+        "john silver",
+        "silver"
+      ]
+    },
+    {
+      "id": "gb-19-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL of the Three Musketeers:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "D'Artagnan",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Athos",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Porthos",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Aramis",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "D'Artagnan joins them but is not one of the original three.",
+      "acceptedAnswers": []
+    }
+  ]
+}

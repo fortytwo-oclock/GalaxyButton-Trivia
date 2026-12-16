@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What is the capital of Michigan?,Ann Arbor,Detroit,Grand Rapids,Lansing,4,20,1,Lansing became the capital in 1847.
+true_false,Michigan's Lower Peninsula is often described as shaped like a mitten.,True,False,,,1,15,1,Locals point at their hand to show where they live.
+quiz,Which city is known as the Motor City?,Flint,Detroit,Toledo,Kalamazoo,2,20,1,Home of the Big Three automakers' roots.
+multi_select,Select ALL of the Great Lakes:,Erie,Great Salt Lake,Lake Champlain,Ontario,"1,4",25,1,"The five are Huron, Ontario, Michigan, Erie and Superior."
+type_answer,Which Great Lake is the largest by surface area?,,,,,superior|lake superior,25,1,It holds more water than the others combined.
+quiz,DOUBLE POINTS: Which record label made Detroit famous for soul music?,Stax,Def Jam,Sun Records,Motown,4,25,2,Founded by Berry Gordy.
+true_false,Private cars are generally banned on Mackinac Island.,True,False,,,1,15,1,"People get around by foot, bike and horse."
+poll,Best Michigan summer activity?,Beach day,Camping,Lighthouse tour,Cherry picking,,15,0,Bring sunscreen for all of them.
+quiz,Traverse City is famous for which fruit?,Cranberries,Cherries,Peaches,Oranges,2,20,1,It hosts the National Cherry Festival.
+quiz,BONUS ROUND: Sleeping Bear Dunes sit along which lake?,Lake Michigan,Lake Huron,Lake Superior,Lake Erie,1,25,2,On the northwest Lower Peninsula.

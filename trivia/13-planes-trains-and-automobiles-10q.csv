@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who flew the first successful powered airplane?,Howard Hughes,The Wright brothers,Amelia Earhart,Charles Lindbergh,2,20,1,"Kitty Hawk, 1903."
+true_false,The Model T was built by Ford.,True,False,,,1,15,1,Production ran from 1908 to 1927.
+quiz,What color is an airliner's 'black box' usually painted?,Green,Orange,Black,White,2,20,1,Bright orange makes it easier to find.
+type_answer,How many wheels does a unicycle have?,,,,,1|one,25,1,The name gives it away.
+multi_select,Select ALL electric car makers that only sell electric vehicles:,Toyota,Lucid,Rivian,Tesla,"2,3,4",25,1,Toyota sells many gasoline and hybrid models.
+quiz,DOUBLE POINTS: Which country is home to the first Shinkansen bullet train?,France,Japan,China,Germany,2,25,2,It opened in 1964.
+true_false,The left side of a ship is called starboard.,True,False,,,2,15,1,Left is port; right is starboard.
+poll,Road trip role?,Driver,Navigator,DJ,Snack manager,,15,0,Every crew needs all four.
+quiz,What does a red octagon road sign mean in the US?,Railroad crossing,Stop,Yield,No entry,2,20,1,The shape is recognizable even from behind.
+quiz,BONUS ROUND: Who was the first woman to fly solo across the Atlantic?,Bessie Coleman,Sally Ride,Amelia Earhart,Harriet Quimby,3,25,2,She did it in 1932.

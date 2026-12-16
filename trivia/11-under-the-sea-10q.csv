@@ -1,0 +1,11 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Which ocean is the largest?,Pacific,Atlantic,Indian,Arctic,1,20,1,The Pacific covers more area than all the land on Earth.
+true_false,Sharks have skeletons made mostly of bone.,True,False,,,2,15,1,Their skeletons are made of cartilage.
+quiz,Which animal carries its babies in the male's pouch?,Dolphin,Seahorse,Octopus,Sea otter,2,20,1,The male seahorse becomes pregnant.
+type_answer,How many arms does a typical common starfish have?,,,,,5|five,25,1,"Most have five, though some species have many more."
+multi_select,Select ALL the mammals:,Dolphin,Manta ray,Tuna,Manatee,"1,4",25,1,Mammals breathe air and nurse their young.
+quiz,DOUBLE POINTS: What is the largest fish in the ocean?,Ocean sunfish,Blue marlin,Whale shark,Great white shark,3,25,2,Whale sharks filter tiny food from the water.
+true_false,Jellyfish have no brain.,True,False,,,1,15,1,They use a simple nerve net.
+poll,Which would you rather see in the wild?,Humpback whale,Sea turtle,Manta ray,Octopus,,15,0,All excellent choices.
+quiz,What do sea otters often do to avoid drifting apart while sleeping?,Tie tails,Swim in circles,Hold paws,Sleep on the sand,3,20,1,They also wrap themselves in kelp.
+type_answer,"BONUS ROUND: Riddle: I have eight arms, three hearts and can squirt ink. What am I?",,,,,octopus|an octopus,30,2,A master of disguise.

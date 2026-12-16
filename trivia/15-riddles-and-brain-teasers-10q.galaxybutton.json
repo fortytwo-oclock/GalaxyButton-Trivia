@@ -1,0 +1,247 @@
+{
+  "id": "gb-trivia-15-riddles-and-brain-teasers-10q",
+  "title": "Riddles & Brain Teasers",
+  "description": "Think twice before you press.",
+  "category": "Fun",
+  "tags": [
+    "Riddles",
+    "Puzzles"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-15-q1",
+      "type": "type_answer",
+      "prompt": "Riddle: What gets wetter the more it dries?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Think bathroom.",
+      "acceptedAnswers": [
+        "towel",
+        "a towel"
+      ]
+    },
+    {
+      "id": "gb-15-q2",
+      "type": "quiz",
+      "prompt": "A farmer has 17 sheep and all but 9 run away. How many are left?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "8",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "17",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "9",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "0",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "All BUT nine ran away.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q3",
+      "type": "true_false",
+      "prompt": "A pound of feathers weighs the same as a pound of bricks.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A pound is a pound.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q4",
+      "type": "type_answer",
+      "prompt": "Riddle: What has hands but cannot clap?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Tick tock.",
+      "acceptedAnswers": [
+        "clock",
+        "a clock",
+        "watch",
+        "a watch"
+      ]
+    },
+    {
+      "id": "gb-15-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL the months that have at least 28 days:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "October",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "January",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "February",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "June",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Every month has at least 28 days.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What comes next: 1, 1, 2, 3, 5, 8, ?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "16",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "13",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "11",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "12",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Each number is the sum of the two before it.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q7",
+      "type": "type_answer",
+      "prompt": "Unscramble this planet: TRAHE",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Home sweet home.",
+      "acceptedAnswers": [
+        "earth"
+      ]
+    },
+    {
+      "id": "gb-15-q8",
+      "type": "poll",
+      "prompt": "How are your riddle skills?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Genius",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Pretty good",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Lucky guesser",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "I blame the timer",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "No judgment.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q9",
+      "type": "quiz",
+      "prompt": "If you overtake the person in second place, what place are you in?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "First",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Third",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Second",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Last",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "You took their spot, not first.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-15-q10",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: The more you take, the more you leave behind. What are they?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Look behind you.",
+      "acceptedAnswers": [
+        "footsteps",
+        "steps",
+        "footprints"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,In which town do The Simpsons live?,Springfield,Bikini Bottom,Quahog,South Park,1,20,1,"Springfield, state unspecified."
+true_false,SpongeBob SquarePants lives in a pineapple.,True,False,,,1,15,1,Under the sea.
+type_answer,What is the name of Mickey Mouse's pet dog?,,,,,pluto,25,1,"Goofy is a friend, not a pet."
+quiz,What kind of animal is Scooby-Doo?,Beagle,Bulldog,Poodle,Great Dane,4,20,1,Ruh-roh.
+multi_select,Select ALL of the Teenage Mutant Ninja Turtles:,Splinter,Leonardo,Picasso,Donatello,"2,4",25,1,The others are Raphael and Michelangelo.
+quiz,What is the coffee shop in 'Friends' called?,The Max,Monk's Cafe,Luke's Diner,Central Perk,4,20,1,Could it be any more famous?
+true_false,'Sesame Street' first aired in the 1960s.,True,False,,,1,15,1,It premiered in 1969.
+type_answer,What color are the Smurfs?,,,,,blue,25,1,Three apples high and blue.
+poll,Binge style?,Whole season at once,One a night,Weekly like the old days,Rewatch my comfort show,,15,0,All valid.
+quiz,Who lives next door to SpongeBob and plays clarinet?,Squidward,Patrick,Plankton,Mr. Krabs,1,20,1,He would like some quiet.
+quiz,DOUBLE POINTS: Which show features the Dunder Mifflin paper company?,The Office,Superstore,30 Rock,Parks and Recreation,1,25,2,Set in Scranton.
+true_false,Tom is the mouse in 'Tom and Jerry'.,True,False,,,2,15,1,Tom is the cat and Jerry is the mouse.
+multi_select,Select ALL characters from Winnie the Pooh:,Tigger,Eeyore,Baloo,Piglet,"1,2,4",25,1,Baloo is from The Jungle Book.
+type_answer,What is the name of the snowman in 'Frozen'?,,,,,olaf,25,1,He likes warm hugs.
+quiz,Which family has a dog named Brian?,The Hills,The Griffins,The Smiths,The Belchers,2,20,1,From Family Guy.
+quiz,DOUBLE POINTS: Which captain commands the Enterprise in 'Star Trek: The Next Generation'?,Sisko,Picard,Janeway,Kirk,2,25,2,Make it so.
+type_answer,"In 'Sesame Street', what food does Cookie Monster love?",,,,,cookies|cookie,25,1,Me want.
+quiz,BONUS ROUND: What is the name of Fred Flintstone's best friend?,Bamm-Bamm,Barney Rubble,Dino,George Slate,2,25,2,Neighbors in Bedrock.
+true_false,BONUS ROUND: Bart Simpson has two sisters.,True,False,,,1,20,2,Lisa and Maggie.
+multi_select,BONUS ROUND: Select ALL of the Powerpuff Girls:,Buttercup,Blossom,Bubbles,Bluebell,"1,2,3",30,2,"Sugar, spice and everything nice."

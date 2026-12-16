@@ -1,0 +1,271 @@
+{
+  "id": "gb-trivia-11-under-the-sea-10q",
+  "title": "Under the Sea",
+  "description": "Creatures and curiosities from the ocean.",
+  "category": "Animals",
+  "tags": [
+    "Ocean",
+    "Marine Life"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-11-q1",
+      "type": "quiz",
+      "prompt": "Which ocean is the largest?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Pacific",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Atlantic",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Indian",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Arctic",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The Pacific covers more area than all the land on Earth.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q2",
+      "type": "true_false",
+      "prompt": "Sharks have skeletons made mostly of bone.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Their skeletons are made of cartilage.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q3",
+      "type": "quiz",
+      "prompt": "Which animal carries its babies in the male's pouch?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dolphin",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Seahorse",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Octopus",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Sea otter",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The male seahorse becomes pregnant.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q4",
+      "type": "type_answer",
+      "prompt": "How many arms does a typical common starfish have?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Most have five, though some species have many more.",
+      "acceptedAnswers": [
+        "5",
+        "five"
+      ]
+    },
+    {
+      "id": "gb-11-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL the mammals:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dolphin",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Manta ray",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Tuna",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Manatee",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mammals breathe air and nurse their young.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is the largest fish in the ocean?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ocean sunfish",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Blue marlin",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Whale shark",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Great white shark",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Whale sharks filter tiny food from the water.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q7",
+      "type": "true_false",
+      "prompt": "Jellyfish have no brain.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "They use a simple nerve net.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q8",
+      "type": "poll",
+      "prompt": "Which would you rather see in the wild?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Humpback whale",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Sea turtle",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Manta ray",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Octopus",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "All excellent choices.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q9",
+      "type": "quiz",
+      "prompt": "What do sea otters often do to avoid drifting apart while sleeping?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tie tails",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Swim in circles",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Hold paws",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Sleep on the sand",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "They also wrap themselves in kelp.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-11-q10",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: I have eight arms, three hearts and can squirt ink. What am I?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "A master of disguise.",
+      "acceptedAnswers": [
+        "octopus",
+        "an octopus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "id": "gb-trivia-14-bright-ideas-inventions-10q",
+  "title": "Bright Ideas: Inventions",
+  "description": "Who made what, and when.",
+  "category": "Technology",
+  "tags": [
+    "Inventions",
+    "Science"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-14-q1",
+      "type": "quiz",
+      "prompt": "Who is credited with patenting the telephone in 1876?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Thomas Edison",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Samuel Morse",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Nikola Tesla",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Alexander Graham Bell",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Elisha Gray filed a related notice the same day.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q2",
+      "type": "true_false",
+      "prompt": "Velcro was inspired by burrs sticking to a dog and clothing.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "George de Mestral took a closer look.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q3",
+      "type": "quiz",
+      "prompt": "Which invention came from a melted candy bar in an engineer's pocket?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Blender",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Microwave oven",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Refrigerator",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Toaster",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Percy Spencer noticed it while working with radar.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q4",
+      "type": "type_answer",
+      "prompt": "What sticky yellow notes were born from a weak adhesive?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Developed at 3M.",
+      "acceptedAnswers": [
+        "post-it",
+        "post-it notes",
+        "post it notes",
+        "postit",
+        "sticky notes"
+      ]
+    },
+    {
+      "id": "gb-14-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL inventions linked to Thomas Edison's lab:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Practical light bulb",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Airplane",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Telephone",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Phonograph",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "His team also worked on motion pictures.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Who invented the World Wide Web?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Vint Cerf",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Steve Jobs",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Tim Berners-Lee",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Bill Gates",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Proposed at CERN in 1989.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q7",
+      "type": "true_false",
+      "prompt": "Paper was invented in ancient China.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Cai Lun is credited with improving it around 105 AD.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q8",
+      "type": "poll",
+      "prompt": "Which invention could you least live without?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Internet",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Refrigerator",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Indoor plumbing",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Coffee maker",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Choose carefully.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q9",
+      "type": "quiz",
+      "prompt": "What did Alexander Fleming discover in 1928?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Penicillin",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Aspirin",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Insulin",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Vaccines",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A mold contaminated one of his dishes.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-14-q10",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: I have keys but open no locks, and space but no rooms. What am I?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "You may be using one now.",
+      "acceptedAnswers": [
+        "keyboard",
+        "a keyboard",
+        "computer keyboard"
+      ]
+    }
+  ]
+}

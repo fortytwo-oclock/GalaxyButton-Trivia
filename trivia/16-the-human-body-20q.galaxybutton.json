@@ -1,0 +1,528 @@
+{
+  "id": "gb-trivia-16-the-human-body-20q",
+  "title": "The Human Body",
+  "description": "What goes on inside you.",
+  "category": "Science",
+  "tags": [
+    "Body",
+    "Health",
+    "Biology"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-16-q1",
+      "type": "quiz",
+      "prompt": "What is the largest organ of the human body?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lungs",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Skin",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Brain",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Liver",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It covers about 2 square meters in adults.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q2",
+      "type": "true_false",
+      "prompt": "Humans use only 10 percent of their brains.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Brain scans show activity throughout.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q3",
+      "type": "type_answer",
+      "prompt": "Which organ pumps blood around the body?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It beats about 100,000 times a day.",
+      "acceptedAnswers": [
+        "heart",
+        "the heart"
+      ]
+    },
+    {
+      "id": "gb-16-q4",
+      "type": "quiz",
+      "prompt": "Where is the smallest bone in the body?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Little toe",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Nose",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wrist",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ear",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The stapes is in the middle ear.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL of the five classic senses:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Smell",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Balance",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Sight",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Hunger",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sight, hearing, smell, taste and touch.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q6",
+      "type": "quiz",
+      "prompt": "Which blood cells carry oxygen?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "White blood cells",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Red blood cells",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Platelets",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Plasma cells",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "They use hemoglobin.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q7",
+      "type": "true_false",
+      "prompt": "Fingernails keep growing after death.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Skin shrinks back, which only makes them look longer.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q8",
+      "type": "type_answer",
+      "prompt": "How many chambers does the human heart have?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Two atria and two ventricles.",
+      "acceptedAnswers": [
+        "4",
+        "four"
+      ]
+    },
+    {
+      "id": "gb-16-q9",
+      "type": "poll",
+      "prompt": "How much sleep did you get last night?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "8 or more",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "6 to 7",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "4 to 5",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "What is sleep?",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Be honest.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q10",
+      "type": "quiz",
+      "prompt": "Which organ makes insulin?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Pancreas",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Kidney",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Spleen",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Liver",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Insulin helps control blood sugar.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q11",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is the longest bone in the human body?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Spine",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Humerus",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Tibia",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Femur",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The thigh bone.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q12",
+      "type": "true_false",
+      "prompt": "Adults typically have 32 teeth including wisdom teeth.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Children have 20 baby teeth.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q13",
+      "type": "multi_select",
+      "prompt": "Select ALL organs that come as a pair:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Liver",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Pancreas",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Kidneys",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Lungs",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "You have one liver and one pancreas.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q14",
+      "type": "quiz",
+      "prompt": "Which vitamin can your skin make in sunlight?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Vitamin C",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Vitamin B12",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Vitamin D",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Vitamin A",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Sunlight triggers its production.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q15",
+      "type": "type_answer",
+      "prompt": "What is the common name for the patella?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It protects the knee joint.",
+      "acceptedAnswers": [
+        "kneecap",
+        "knee cap"
+      ]
+    },
+    {
+      "id": "gb-16-q16",
+      "type": "quiz",
+      "prompt": "Which type of blood is often called the universal donor for red cells?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "A positive",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "O negative",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "B negative",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "AB positive",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "AB positive is the universal recipient.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q17",
+      "type": "true_false",
+      "prompt": "DOUBLE POINTS: Your stomach lining replaces itself regularly.",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "This protects it from its own acid.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which part of the eye gives it its color?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Pupil",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Retina",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Cornea",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Iris",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The pupil is the opening in the middle.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-16-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Riddle: I have a bridge but carry no cars, and I sit in the middle of your face. What am I?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "The bridge of the nose.",
+      "acceptedAnswers": [
+        "nose",
+        "a nose",
+        "your nose",
+        "the nose"
+      ]
+    },
+    {
+      "id": "gb-16-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL parts of the digestive system:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Small intestine",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Stomach",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Esophagus",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Trachea",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The trachea is the windpipe.",
+      "acceptedAnswers": []
+    }
+  ]
+}

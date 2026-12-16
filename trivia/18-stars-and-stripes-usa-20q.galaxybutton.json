@@ -1,0 +1,528 @@
+{
+  "id": "gb-trivia-18-stars-and-stripes-usa-20q",
+  "title": "Stars & Stripes: USA",
+  "description": "States, landmarks and symbols.",
+  "category": "Geography",
+  "tags": [
+    "USA",
+    "States",
+    "Landmarks"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-18-q1",
+      "type": "quiz",
+      "prompt": "Which is the largest US state by area?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Texas",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "California",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Alaska",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Montana",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "More than twice the size of Texas.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q2",
+      "type": "true_false",
+      "prompt": "There are 50 stars on the US flag.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "One for each state.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q3",
+      "type": "type_answer",
+      "prompt": "What is the capital city of the United States?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Not part of any state.",
+      "acceptedAnswers": [
+        "washington dc",
+        "washington d.c.",
+        "washington",
+        "dc"
+      ]
+    },
+    {
+      "id": "gb-18-q4",
+      "type": "quiz",
+      "prompt": "The Grand Canyon is in which state?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Nevada",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Utah",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Colorado",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Arizona",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Carved by the Colorado River.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL states that border the Pacific Ocean:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Oregon",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Nevada",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Hawaii",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Washington",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Nevada is landlocked.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q6",
+      "type": "quiz",
+      "prompt": "Which is the smallest US state by area?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Rhode Island",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "New Jersey",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Delaware",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Connecticut",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "About 48 miles from north to south.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q7",
+      "type": "true_false",
+      "prompt": "New York City is the capital of New York State.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The capital is Albany.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q8",
+      "type": "type_answer",
+      "prompt": "What is the national bird of the United States?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Officially designated in 2024.",
+      "acceptedAnswers": [
+        "bald eagle",
+        "the bald eagle",
+        "eagle"
+      ]
+    },
+    {
+      "id": "gb-18-q9",
+      "type": "poll",
+      "prompt": "Which would you visit first?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Yellowstone",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Grand Canyon",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Yosemite",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Great Smoky Mountains",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Pack layers.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q10",
+      "type": "quiz",
+      "prompt": "Mount Rushmore is in which state?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "North Dakota",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "South Dakota",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Montana",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Wyoming",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In the Black Hills.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q11",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which four states meet at the Four Corners (pick the set)?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "AZ, NV, NM, UT",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "CO, KS, NM, OK",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "CO, UT, WY, NE",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "AZ, CO, NM, UT",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The only such point in the US.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q12",
+      "type": "true_false",
+      "prompt": "The Statue of Liberty was a gift from France.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Dedicated in 1886.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q13",
+      "type": "multi_select",
+      "prompt": "Select ALL presidents on Mount Rushmore:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jefferson",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Washington",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Lincoln",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Franklin Roosevelt",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The fourth is Theodore Roosevelt.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q14",
+      "type": "quiz",
+      "prompt": "Which river forms much of the Texas-Mexico border?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Colorado",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Red River",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Rio Grande",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Pecos",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It is called the Rio Bravo in Mexico.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q15",
+      "type": "type_answer",
+      "prompt": "Which state is known as the Sunshine State?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Sunscreen recommended.",
+      "acceptedAnswers": [
+        "florida"
+      ]
+    },
+    {
+      "id": "gb-18-q16",
+      "type": "quiz",
+      "prompt": "How many stripes are on the US flag?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "15",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "50",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "13",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "One for each original colony.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which was the first state to ratify the Constitution?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Pennsylvania",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Delaware",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Virginia",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Massachusetts",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "December 7, 1787.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q18",
+      "type": "true_false",
+      "prompt": "BONUS ROUND: Hawaii was the last state admitted to the Union.",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It joined in August 1959, after Alaska.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q19",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Which state has the longest coastline?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Florida",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "California",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Maine",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Alaska",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Its coastline exceeds all other states combined.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-18-q20",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: Old Faithful is a geyser in which national park?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Mostly in Wyoming.",
+      "acceptedAnswers": [
+        "yellowstone",
+        "yellowstone national park"
+      ]
+    }
+  ]
+}

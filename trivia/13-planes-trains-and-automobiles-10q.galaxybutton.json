@@ -1,0 +1,289 @@
+{
+  "id": "gb-trivia-13-planes-trains-and-automobiles-10q",
+  "title": "Planes, Trains & Automobiles",
+  "description": "Things that roll, float and fly.",
+  "category": "Transportation",
+  "tags": [
+    "Cars",
+    "Travel"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797461021237,
+  "updatedAt": 1797461021237,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-13-q1",
+      "type": "quiz",
+      "prompt": "Who flew the first successful powered airplane?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Howard Hughes",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Wright brothers",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Amelia Earhart",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Charles Lindbergh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kitty Hawk, 1903.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q2",
+      "type": "true_false",
+      "prompt": "The Model T was built by Ford.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Production ran from 1908 to 1927.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q3",
+      "type": "quiz",
+      "prompt": "What color is an airliner's 'black box' usually painted?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Green",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Orange",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Black",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "White",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Bright orange makes it easier to find.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q4",
+      "type": "type_answer",
+      "prompt": "How many wheels does a unicycle have?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "The name gives it away.",
+      "acceptedAnswers": [
+        "1",
+        "one"
+      ]
+    },
+    {
+      "id": "gb-13-q5",
+      "type": "multi_select",
+      "prompt": "Select ALL electric car makers that only sell electric vehicles:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Toyota",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Lucid",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Rivian",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Tesla",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Toyota sells many gasoline and hybrid models.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q6",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which country is home to the first Shinkansen bullet train?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "France",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Japan",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "China",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Germany",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It opened in 1964.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q7",
+      "type": "true_false",
+      "prompt": "The left side of a ship is called starboard.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Left is port; right is starboard.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q8",
+      "type": "poll",
+      "prompt": "Road trip role?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Driver",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Navigator",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "DJ",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Snack manager",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Every crew needs all four.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q9",
+      "type": "quiz",
+      "prompt": "What does a red octagon road sign mean in the US?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Railroad crossing",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Stop",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Yield",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "No entry",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The shape is recognizable even from behind.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-13-q10",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Who was the first woman to fly solo across the Atlantic?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Bessie Coleman",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Sally Ride",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Amelia Earhart",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Harriet Quimby",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "She did it in 1932.",
+      "acceptedAnswers": []
+    }
+  ]
+}

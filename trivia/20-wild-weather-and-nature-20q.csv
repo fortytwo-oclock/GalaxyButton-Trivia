@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What instrument measures air pressure?,Anemometer,Thermometer,Barometer,Hygrometer,3,20,1,Falling pressure often means a storm.
+true_false,Lightning can strike the same place twice.,True,False,,,1,15,1,Tall buildings are hit many times a year.
+type_answer,At what temperature in Celsius does pure water freeze at sea level?,,,,,0|zero,25,1,That is 32 degrees Fahrenheit.
+quiz,Which scale rates tornado damage in the US?,Beaufort,Saffir-Simpson,Richter,Enhanced Fujita,4,20,1,Ratings run from EF0 to EF5.
+multi_select,Select ALL types of clouds:,Cirrus,Cumulus,Stratus,Magma,"1,2,3",25,1,Magma is molten rock underground.
+quiz,What is the world's tallest type of tree?,Giant sequoia,Douglas fir,Oak,Coast redwood,4,20,1,Some exceed 115 meters.
+true_false,No two seasons occur at once anywhere on Earth.,True,False,,,2,15,1,Northern and Southern Hemispheres have opposite seasons.
+type_answer,What do you call a scientist who studies weather?,,,,,meteorologist|a meteorologist,25,1,Not to be confused with meteors.
+poll,Favorite season?,Spring,Summer,Fall,Winter,,15,0,"Michigan offers all four, sometimes in a day."
+quiz,A hurricane in the northwest Pacific is usually called a what?,Blizzard,Tornado,Monsoon,Typhoon,4,20,1,"Same kind of storm, different name."
+quiz,DOUBLE POINTS: Which gas do trees release during photosynthesis?,Oxygen,Helium,Nitrogen,Methane,1,25,2,Thank a tree.
+true_false,Mount Everest is the highest peak above sea level.,True,False,,,1,15,1,"About 8,849 meters."
+multi_select,Select ALL deciduous trees:,Birch,Maple,Oak,Spruce,"1,2,3",25,1,Spruce keeps its needles all year.
+type_answer,What colorful arc appears when sunlight passes through raindrops?,,,,,rainbow|a rainbow,25,1,Look opposite the sun.
+quiz,What causes ocean tides mainly?,Earthquakes,Ocean currents,Wind,The Moon's gravity,4,20,1,The Sun contributes too.
+quiz,DOUBLE POINTS: Which layer of the atmosphere do we live in?,Stratosphere,Mesosphere,Troposphere,Thermosphere,3,25,2,Most weather happens here.
+true_false,Snowflakes typically have six sides.,True,False,,,1,15,1,It comes from how water molecules bond.
+quiz,BONUS ROUND: Which wind scale runs from 0 to 12?,Kelvin,Mercalli,Fujita,Beaufort,4,25,2,Developed for sailors.
+type_answer,BONUS ROUND: What is molten rock called once it reaches the surface?,,,,,lava,30,2,Below ground it is magma.
+multi_select,BONUS ROUND: Select ALL natural disasters that begin underground or on the seafloor:,Hail,Volcanic eruption,Earthquake,Blizzard,"2,3",30,2,Blizzards and hail are weather.
