@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { Button } from "@heroui/react";
-import { Sparkles, Plus, LogIn, Orbit, Sun, Moon, Coffee } from "lucide-react";
+import { Sparkles, Plus, LogIn, Orbit, Sun, Moon, Coffee, Github } from "lucide-react";
 
 export const DONATE_URL = "https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03";
+export const GITHUB_REPO_URL = "https://github.com/fortytwo-oclock/GalaxyButton-Trivia";
 import type { Quiz } from "../shared/types";
 import { useTheme } from "./lib/useTheme";
 import { HomePage } from "./components/HomePage";
@@ -296,7 +297,15 @@ export function App() {
               <span>•</span>
               <span>Open-source live trivia &amp; party games</span>
             </div>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-3 flex-wrap justify-center">
+              <a
+                href={GITHUB_REPO_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--muted)] hover:text-[var(--foreground)] no-underline transition-colors"
+              >
+                <Github size={15} /> Open Source on GitHub
+              </a>
               <button
                 type="button"
                 onClick={() => navigate({ view: "admin" }, "/admin")}

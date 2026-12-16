@@ -272,9 +272,16 @@ export function HomePage({
       <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
         <div className="lg:col-span-7 space-y-5 order-2 lg:order-1">
           <div className="flex flex-wrap gap-2">
-            <Chip color="warning" variant="soft" className="font-bold">
-              🪐 Galaxy Button • Open-Source
-            </Chip>
+            <a
+              href="https://github.com/fortytwo-oclock/GalaxyButton-Trivia"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="no-underline"
+            >
+              <Chip color="warning" variant="soft" className="font-bold cursor-pointer hover:opacity-85">
+                🪐 Galaxy Button • Open-Source on GitHub ↗
+              </Chip>
+            </a>
             <Chip color="accent" variant="soft" className="font-semibold">
               Free • No Accounts Needed
             </Chip>
