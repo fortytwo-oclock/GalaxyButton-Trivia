@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Galaxy Button — Trivia &amp; Party Games From Across the Galaxy</title>
+    <meta
+      name="description"
+      content="Ask any question in the galaxy and share the button press with friends. Free, open-source live multiplayer trivia & party games."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://galaxybutton.com/" />
+    <meta property="og:title" content="Galaxy Button — Ask Anything in the Galaxy" />
+    <meta
+      property="og:description"
+      content="Live multiplayer trivia & Jackbox-style party games from across the universe. Scan to join on any phone and share the button press!"
+    />
+    <meta property="og:image" content="https://galaxybutton.com/og-image.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Galaxy Button — Live Multiplayer Trivia & Party Games" />
+    <meta name="twitter:description" content="Ask anything in the galaxy. Share the button press." />
+    <meta name="twitter:image" content="https://galaxybutton.com/og-image.svg" />
+    <meta name="theme-color" content="#0d071c" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><radialGradient id='g' cx='35%25' cy='30%25' r='70%25'><stop offset='0%25' stop-color='%23ffd43b'/><stop offset='55%25' stop-color='%23ff6b6b'/><stop offset='100%25' stop-color='%2346178f'/></radialGradient></defs><rect width='64' height='64' rx='18' fill='%231b0b3b'/><ellipse cx='32' cy='34' rx='26' ry='10' fill='none' stroke='%233bc9db' stroke-width='3' transform='rotate(-22 32 34)'/><circle cx='32' cy='32' r='16' fill='url(%23g)'/><circle cx='27' cy='27' r='4' fill='%23ffffff' opacity='0.65'/></svg>"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("galaxybutton_theme");
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+          }
+          document.documentElement.classList.remove("light", "dark");
+          document.documentElement.classList.add(t);
+          document.documentElement.setAttribute("data-theme", t);
+          document.documentElement.style.colorScheme = t;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/client/main.tsx"></script>
+  </body>
+</html>

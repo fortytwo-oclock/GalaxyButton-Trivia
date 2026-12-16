@@ -1,0 +1,312 @@
+@import "tailwindcss";
+@import "@heroui/react/styles";
+
+:root,
+[data-theme="light"] {
+  --accent: oklch(0.55 0.25 282);
+  --tile-red: #e21b3c;
+  --tile-red-dark: #b3122d;
+  --tile-blue: #1368ce;
+  --tile-blue-dark: #0c4d9c;
+  --tile-yellow: #d89e00;
+  --tile-yellow-dark: #a87a00;
+  --tile-green: #26890c;
+  --tile-green-dark: #1b6507;
+}
+
+.dark,
+[data-theme="dark"] {
+  --accent: oklch(0.65 0.24 282);
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+  overflow-x: hidden;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--background);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(103, 44, 245, 0.1) 0%, transparent 40%),
+    radial-gradient(circle at 88% 15%, rgba(14, 165, 233, 0.09) 0%, transparent 38%);
+  background-attachment: fixed;
+  color: var(--foreground);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dark body {
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(132, 84, 255, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 85% 18%, rgba(56, 189, 248, 0.14) 0%, transparent 40%);
+}
+
+/* Native select styled cleanly to match HeroUI inputs */
+.gb-select {
+  height: 40px;
+  padding: 0 0.75rem;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.gb-select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+/* Game-show Answer Tiles (vivid in both Light & Dark modes) */
+.answer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .answer-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+}
+
+.answer-tile {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1.1rem 1.2rem;
+  border-radius: 16px;
+  border: 3px solid transparent;
+  color: #ffffff;
+  font-size: 1.08rem;
+  font-weight: 800;
+  text-align: left;
+  min-height: 76px;
+  word-break: break-word;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: transform 0.1s ease, filter 0.15s ease, opacity 0.2s ease;
+}
+
+.answer-tile:active:not(:disabled) {
+  transform: translateY(3px);
+}
+
+.answer-tile.tile-0 {
+  background: var(--tile-red);
+  box-shadow: 0 5px 0 var(--tile-red-dark);
+}
+.answer-tile.tile-1 {
+  background: var(--tile-blue);
+  box-shadow: 0 5px 0 var(--tile-blue-dark);
+}
+.answer-tile.tile-2 {
+  background: var(--tile-yellow);
+  box-shadow: 0 5px 0 var(--tile-yellow-dark);
+}
+.answer-tile.tile-3 {
+  background: var(--tile-green);
+  box-shadow: 0 5px 0 var(--tile-green-dark);
+}
+
+.answer-tile.selected {
+  border-color: #ffffff;
+  filter: brightness(1.12);
+  transform: scale(1.015);
+}
+
+.tile-shape {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.22);
+  border-radius: 9px;
+  font-size: 1.15rem;
+}
+
+/* Timer Ring */
+.timer-circle {
+  width: 74px;
+  height: 74px;
+  border-radius: 9999px;
+  background: linear-gradient(135deg, #672cf5, #4213b3);
+  border: 4px solid #fbbf24;
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  font-size: 1.75rem;
+  font-weight: 900;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(103, 44, 245, 0.35);
+}
+
+.timer-circle.urgent {
+  border-color: #ff8787;
+  background: linear-gradient(135deg, #e03131, #a61e4d);
+  animation: pulseTimer 0.5s infinite alternate;
+}
+
+/* Bar Chart */
+.chart-bars {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(76px, 1fr));
+  gap: 0.75rem;
+  align-items: end;
+  min-height: 190px;
+  padding: 0.75rem 0;
+}
+
+.chart-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.45rem;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.chart-bar-wrap {
+  width: 100%;
+  height: 140px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.chart-bar {
+  width: 72%;
+  min-height: 12px;
+  border-radius: 10px 10px 4px 4px;
+  transition: height 0.45s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+/* Podium */
+.podium-stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem auto;
+  max-width: 740px;
+}
+
+.podium-place {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: riseUp 0.6s cubic-bezier(0.2, 0.9, 0.2, 1);
+}
+
+.podium-block {
+  width: 100%;
+  border-radius: 18px 18px 6px 6px;
+  padding: 1rem 0.5rem;
+  font-weight: 900;
+  color: #161129;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+}
+
+.podium-1 .podium-block {
+  height: 195px;
+  background: linear-gradient(180deg, #ffd43b, #f08c00);
+}
+.podium-2 .podium-block {
+  height: 150px;
+  background: linear-gradient(180deg, #e9ecef, #adb5bd);
+}
+.podium-3 .podium-block {
+  height: 118px;
+  background: linear-gradient(180deg, #f3b587, #c26d38);
+}
+
+@media (max-width: 640px) {
+  .podium-stage {
+    gap: 0.5rem;
+  }
+  .podium-1 .podium-block {
+    height: 155px;
+  }
+  .podium-2 .podium-block {
+    height: 122px;
+  }
+  .podium-3 .podium-block {
+    height: 98px;
+  }
+}
+
+/* Floating Emoji Reactions */
+.reaction-stage {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 45;
+}
+
+.floating-reaction {
+  position: absolute;
+  bottom: 12%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: rgba(18, 7, 41, 0.85);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-weight: 800;
+  font-size: 1.35rem;
+  animation: floatUp 2.6s ease-out forwards;
+}
+
+.floating-reaction .r-name {
+  font-size: 0.78rem;
+  color: #ffd43b;
+}
+
+@keyframes pulseTimer {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes riseUp {
+  from {
+    opacity: 0;
+    transform: translateY(36px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px) scale(0.8);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-280px) scale(1.1);
+  }
+}
