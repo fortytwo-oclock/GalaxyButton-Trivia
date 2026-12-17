@@ -337,6 +337,12 @@ export function App() {
                 Admin
               </button>
               <a
+                href="/llms.txt"
+                className="text-xs font-semibold text-[var(--muted)] hover:text-[var(--foreground)] no-underline transition-colors"
+              >
+                AI Agent? Read this
+              </a>
+              <a
                 href={DONATE_URL}
                 target="_blank"
                 rel="noopener noreferrer"

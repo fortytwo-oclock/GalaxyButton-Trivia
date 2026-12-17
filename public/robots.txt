@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /host/
+Disallow: /play/
+Disallow: /party/
+Disallow: /cast-receiver
+
+Sitemap: https://galaxybutton.com/sitemap.xml

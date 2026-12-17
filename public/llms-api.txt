@@ -1,0 +1,73 @@
+# Galaxy Button — Public API Reference
+
+> Public HTTP JSON and WebSocket endpoints exposed by Galaxy Button (https://galaxybutton.com).
+
+## Base URL
+
+`https://galaxybutton.com`
+
+All JSON responses include `Cache-Control: no-store`. Requests are rate-limited per client IP; exceeding limits returns `429 Too Many Requests`.
+
+## Service & Stats
+
+### `GET /api/health`
+Returns service status and active room count, plus whether AI generation, Google Cast, and Cloudflare Turnstile are configured.
+
+### `GET /api/stats`
+Returns anonymous usage statistics (`activeRooms`, weekly active users, recurring hosts, rooms hosted by mode, and total players joined).
+
+## Quizzes
+
+### `GET /api/quizzes`
+Lists saved quizzes.
+- **Query parameters (optional):** `search`, `category`, `limit`, `offset`.
+- **Optional header:** `X-Creator-Token` (to include creator-owned metadata).
+
+### `POST /api/quizzes`
+Creates a new quiz. Rate-limited to 30 requests/hour per IP (max 2 MB body).
+- **Body:** JSON quiz object with `title` (non-empty string) and `questions` (non-empty array).
+- **Optional header:** `X-Creator-Token` (minimum 24 characters; if omitted, a new opaque token is generated and returned).
+- **Returns:** `201` with `{ quiz, creatorToken }`.
+
+### `GET /api/quizzes/:id`
+Returns a single quiz by ID (`200` with `{ quiz }`, or `404`).
+
+### `PUT /api/quizzes/:id`
+Updates an existing quiz by ID. Rate-limited to 60 requests/hour per IP.
+- **Header:** `X-Creator-Token` matching the quiz creator.
+
+### `DELETE /api/quizzes/:id`
+Deletes a quiz by ID when permitted by server configuration (`ADMIN_ONLY_DELETE` defaults to `true` on public instances). Rate-limited to 60 requests/hour per IP.
+- **Header:** `X-Creator-Token`.
+
+## Game Rooms
+
+### `POST /api/rooms`
+Creates a live trivia room. Rate-limited to 30 requests/hour per IP.
+- **Body:** `{ quizId?: string, quiz?: Quiz, settings?: Partial<RoomSettings> }` (provide either `quizId` or an inline `quiz` object).
+- **Returns:** `201` with `{ pin, hostToken, quizTitle }`.
+
+### `POST /api/party/rooms`
+Creates a live party game room. Rate-limited to 30 requests/hour per IP.
+- **Body:** `{ mode?: "quip_wars" | "fake_fact" | "sketch_signal", totalRounds?: number, theme?: string, turnstileToken?: string }`.
+- **Note:** Passing a `theme` triggers AI deck generation (subject to Cloudflare Turnstile verification when enabled and AI rate limits).
+- **Returns:** `201` with `{ kind: "party", mode, pin, hostToken, title, aiSource }`.
+
+### `GET /api/rooms/:pin`
+Returns metadata for an active trivia or party room identified by its 6-digit numeric PIN. Rate-limited to 120 requests/minute per IP.
+
+### `POST /api/rooms/:pin/join`
+Joins a player to an active trivia or party room. Rate-limited to 30 requests/minute per IP.
+- **Body:** `{ name?: string, avatar?: string, teamId?: string }`.
+- **Returns:** `201` with player session details including `pin`, `playerId`, and `playerToken`.
+
+### `WS /api/rooms/:pin/ws`
+WebSocket endpoint for live room events (same-origin `Origin` header required; default max 50 concurrent connections per IP; max payload 512 KB).
+- **Query parameters:** `role` (`host`, `player`, or `screen`), `token` (host or player token), and `playerId` (when `role=player`).
+
+## AI Endpoints (Turnstile-Protected)
+
+The following endpoints may require a valid Cloudflare Turnstile `turnstileToken` (check `turnstileSiteKey` from `GET /api/health`) and share a daily global AI budget (`AI_DAILY_LIMIT`):
+
+- **`POST /api/ai/generate`:** Generate a trivia quiz from a `topic` (max 200 chars) and `count` (1–50). Rate-limited to 12 requests/hour per IP.
+- **`POST /api/ai/fact-check`:** Fact-check an array of 1–50 quiz `questions`. Rate-limited to 20 requests/hour per IP.

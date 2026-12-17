@@ -1,0 +1,54 @@
+# Galaxy Button
+
+> Free, open-source Kahoot-style live multiplayer trivia and Jackbox-style party game platform, self-hostable with Node.js, WebSockets, and SQLite.
+
+## Overview
+
+Galaxy Button lets hosts run live multiplayer trivia games and party games on a shared screen (laptop, TV, or Google Cast) while players join on their phones via a 6-digit Game PIN or QR code with no account required. It is built with Node.js 22+, WebSockets, SQLite (`node:sqlite`), React 19, HeroUI v3, and Tailwind CSS v4, and is licensed under MIT.
+
+- **Live Instance:** https://galaxybutton.com/
+- **Source Code:** https://github.com/fortytwo-oclock/GalaxyButton-Trivia
+- **License:** MIT (free and open-source; optional donations supported)
+
+## Features
+
+### Live Trivia (Kahoot-style)
+- Five question types: 4-Choice, True / False, Multi-Select (partial credit), Type Answer, and Live Polls.
+- Host options: Team Mode (2–4 squads), randomize question/answer order, big-screen-only mode, safe-names-only mode, and auto-advance when all players answer.
+- Speed-weighted scoring, 2× Double Points, streak bonuses, answer distribution charts, and podium display.
+- Visual Quiz Editor with image upload or URL, JSON and CSV import/export, and AI Fact-Check.
+
+### Party Modes (Jackbox-style, 2+ Players)
+- **Quip Wars (Quiplash-style):** Answer prompts on your phone, go head-to-head on the big screen, and vote for the funniest answer.
+- **Fake Fact (Fibbage-style):** Invent lies to fill in true trivia facts; score for spotting the truth and fooling other players.
+- **Sketch Signal (Drawful-style):** Draw prompts on your phone, invent fake titles for drawings, and guess the real prompt.
+- Optional AI-generated custom theme packs for any party mode.
+
+### AI Quiz Studio & Fact-Checker
+- Generate trivia quizzes by topic and fact-check existing questions (up to 50 questions at once).
+- Configurable for Gemini API, self-hosted Ollama, or OpenAI-compatible endpoints, with an offline fallback when no AI provider is configured.
+
+### Self-Hosting & Interface
+- Self-host via Docker Compose, Linux VPS with Caddy/Nginx/Traefik, local Wi-Fi LAN, or Cloudflare Tunnel/Containers.
+- Light and dark mode, mobile-first phone controllers, live floating emoji reactions, built-in Web Audio synth music/SFX, and QR-code room join.
+
+## Pricing
+
+Galaxy Button is free and open-source (MIT license). Voluntary support is available via Stripe at https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03.
+
+## Key Pages
+
+- [Home / Browse Quizzes](https://galaxybutton.com/): Enter a 6-digit PIN, browse/search quizzes by category and length, host trivia, or launch a party game.
+- [Join Game](https://galaxybutton.com/join): Join an active trivia or party room with a 6-digit PIN (also supports `/join/<PIN>`).
+- [Quiz Editor](https://galaxybutton.com/editor): Create or edit quizzes visually with CSV/JSON import and export.
+- [AI Studio](https://galaxybutton.com/ai): Generate quizzes on any topic and run AI fact-checking.
+- [TV Screen](https://galaxybutton.com/tv): Dedicated big-screen display view for a room (also supports `/tv/<PIN>`).
+
+## Public API
+
+See the [API & WebSocket Reference](https://galaxybutton.com/llms-api.txt) for documented public HTTP and WebSocket endpoints (health, usage stats, quizzes, rooms, party rooms, and real-time gameplay).
+
+## Contact & Links
+
+- **GitHub:** https://github.com/fortytwo-oclock/GalaxyButton-Trivia
+- **Support / Donate:** https://buy.stripe.com/14AfZi9H45Sq67R6JXenS03

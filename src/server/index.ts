@@ -173,6 +173,9 @@ const MIME_TYPES: Record<string, string> = {
   ".jpg": "image/jpeg",
   ".webp": "image/webp",
   ".ico": "image/x-icon",
+  ".txt": "text/plain; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
 };
 
 const OG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
@@ -202,6 +205,58 @@ const OG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630
   <rect x="382" y="480" width="132" height="58" rx="14" fill="#d89e00"/>
   <rect x="530" y="480" width="132" height="58" rx="14" fill="#26890c"/>
 </svg>`;
+
+const SITE_ORIGIN = "https://galaxybutton.com";
+const ROUTE_SEO: Record<string, { title: string; description: string; noindex?: boolean }> = {
+  "/join": {
+    title: "Join a Game — Galaxy Button",
+    description: "Enter a 6-digit Game PIN to join a live Galaxy Button trivia or party game room on your phone. No account required.",
+  },
+  "/editor": {
+    title: "Quiz Editor — Galaxy Button",
+    description: "Create and edit custom live multiplayer trivia quizzes visually, with JSON and CSV import/export.",
+  },
+  "/ai": {
+    title: "AI Quiz Studio — Galaxy Button",
+    description: "Generate live trivia quizzes on any topic and fact-check existing questions with AI in Galaxy Button.",
+  },
+  "/tv": {
+    title: "TV Big Screen Display — Galaxy Button",
+    description: "Open a dedicated big-screen display for an active Galaxy Button trivia or party game room.",
+  },
+  "/admin": {
+    title: "Admin — Galaxy Button",
+    description: "Galaxy Button administration console.",
+    noindex: true,
+  },
+  "/cast-receiver": {
+    title: "Cast Receiver — Galaxy Button",
+    description: "Google Cast receiver for Galaxy Button.",
+    noindex: true,
+  },
+};
+
+function applyRouteSeo(html: string, reqPath: string): string {
+  const clean = reqPath.replace(/\/+$/, "") || "/";
+  const meta = ROUTE_SEO[clean];
+  if (!meta) return html;
+  const esc = (s: string) =>
+    s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const url = `${SITE_ORIGIN}${clean}`;
+  let out = html
+    .replace(/<title>[\s\S]*?<\/title>/i, `<title>${esc(meta.title)}</title>`)
+    .replace(/<meta\s+name="description"[\s\S]*?\/>/i, `<meta name="description" content="${esc(meta.description)}" />`)
+    .replace(/<link\s+rel="canonical"[\s\S]*?\/>/i, `<link rel="canonical" href="${esc(url)}" />`)
+    .replace(/<meta\s+property="og:url"[\s\S]*?\/>/i, `<meta property="og:url" content="${esc(url)}" />`)
+    .replace(/<meta\s+property="og:title"[\s\S]*?\/>/i, `<meta property="og:title" content="${esc(meta.title)}" />`)
+    .replace(/<meta\s+property="og:description"[\s\S]*?\/>/i, `<meta property="og:description" content="${esc(meta.description)}" />`)
+    .replace(/<meta\s+name="twitter:title"[\s\S]*?\/>/i, `<meta name="twitter:title" content="${esc(meta.title)}" />`)
+    .replace(/<meta\s+name="twitter:description"[\s\S]*?\/>/i, `<meta name="twitter:description" content="${esc(meta.description)}" />`);
+  if (meta.noindex) {
+    out = out.replace("</head>", `    <meta name="robots" content="noindex, nofollow" />\n  </head>`);
+  }
+  return out;
+}
 
 function sendJson(req: IncomingMessage, res: ServerResponse, status: number, data: unknown): void {
   const body = JSON.stringify(data);
@@ -289,6 +344,26 @@ function serveStatic(reqPath: string, req: IncomingMessage, res: ServerResponse)
   const isHtml = ext === ".html";
   const isCastReceiver = decoded === "/cast-receiver" || decoded.startsWith("/cast-receiver/");
 
+  if (isHtml) {
+    fs.readFile(filePath, "utf-8", (err, raw) => {
+      if (err) {
+        if (!res.headersSent) {
+          res.writeHead(404, { ...securityHeaders(req), "Content-Type": "text/plain" });
+          res.end("Not found");
+        }
+        return;
+      }
+      const body = applyRouteSeo(raw, decoded);
+      res.writeHead(200, {
+        ...securityHeaders(req, { isHtml: true, isCastReceiver }),
+        "Content-Type": MIME_TYPES[".html"],
+        "Cache-Control": "no-cache",
+      });
+      res.end(req.method === "HEAD" ? undefined : body);
+    });
+    return;
+  }
+
   const stream = fs.createReadStream(filePath);
   stream.on("error", () => {
     if (!res.headersSent) {
@@ -335,6 +410,48 @@ const server = http.createServer(async (req, res) => {
       "Cache-Control": "public, max-age=86400",
     });
     res.end(OG_SVG);
+    return;
+  }
+
+  if (pathname === "/llms.txt" || pathname === "/llms-api.txt") {
+    const filePath = path.join(path.resolve(CLIENT_DIR), pathname.slice(1));
+    if (!fs.existsSync(filePath)) {
+      res.writeHead(404, { ...securityHeaders(req), "Content-Type": "text/plain; charset=utf-8" });
+      res.end("Not found");
+      return;
+    }
+    res.writeHead(200, {
+      ...securityHeaders(req),
+      "Content-Type": "text/markdown; charset=utf-8",
+      "Cache-Control": "public, max-age=3600",
+    });
+    if (method === "HEAD") {
+      res.end();
+    } else {
+      fs.createReadStream(filePath).pipe(res);
+    }
+    return;
+  }
+
+  if (pathname === "/robots.txt" || pathname === "/sitemap.xml") {
+    const filePath = path.join(path.resolve(CLIENT_DIR), pathname.slice(1));
+    if (!fs.existsSync(filePath)) {
+      res.writeHead(404, { ...securityHeaders(req), "Content-Type": "text/plain; charset=utf-8" });
+      res.end("Not found");
+      return;
+    }
+    const contentType =
+      pathname === "/sitemap.xml" ? "application/xml; charset=utf-8" : "text/plain; charset=utf-8";
+    res.writeHead(200, {
+      ...securityHeaders(req),
+      "Content-Type": contentType,
+      "Cache-Control": "public, max-age=3600",
+    });
+    if (method === "HEAD") {
+      res.end();
+    } else {
+      fs.createReadStream(filePath).pipe(res);
+    }
     return;
   }
 
