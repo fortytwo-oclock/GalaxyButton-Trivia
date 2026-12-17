@@ -28,6 +28,7 @@ import type { Quiz, QuizSummary, RoomSettings } from "../../shared/types";
 import type { PartyMode } from "../../shared/partyTypes";
 import { CSV_TEMPLATE, parseQuizCsv } from "../../shared/csvImport";
 import { createPartyRoom, createRoom, deleteQuiz, getQuiz, listQuizzes, saveQuiz } from "../lib/api";
+import { TurnstileWidget, useTurnstileEnabled } from "./TurnstileWidget";
 
 type LengthFilter = "all" | "quick" | "full";
 type SortMode = "newest" | "popular" | "az" | "shortest" | "longest";
@@ -102,6 +103,10 @@ export function HomePage({
   const [partyTheme, setPartyTheme] = useState("");
   const [partyRounds, setPartyRounds] = useState(2);
   const [launchingParty, setLaunchingParty] = useState(false);
+  const [partyError, setPartyError] = useState<string | null>(null);
+  const turnstileEnabled = useTurnstileEnabled();
+  const [partyTurnstileToken, setPartyTurnstileToken] = useState("");
+  const [partyTurnstileKey, setPartyTurnstileKey] = useState(0);
 
   const [hostSettings, setHostSettings] = useState<Partial<RoomSettings>>({
     teamMode: false,
@@ -176,23 +181,46 @@ export function HomePage({
     onJoinPin(cleaned);
   };
 
+  const hasPartyTheme = partyTheme.trim().length > 0;
+  const partyNeedsTurnstile = hasPartyTheme && turnstileEnabled;
+
+  const closePartyModal = () => {
+    setPartyModalMode(null);
+    setPartyError(null);
+    setPartyTurnstileToken("");
+    setPartyTurnstileKey((k) => k + 1);
+  };
+
   const handleLaunchParty = async () => {
     if (!partyModalMode) return;
+    const trimmedTheme = partyTheme.trim();
+    if (trimmedTheme && turnstileEnabled && !partyTurnstileToken) {
+      setPartyError("Please complete the verification check first.");
+      return;
+    }
     setLaunchingParty(true);
     setError(null);
+    setPartyError(null);
     try {
       const res = await createPartyRoom({
         mode: partyModalMode.mode,
         totalRounds: partyRounds,
-        theme: partyTheme.trim() || undefined,
+        theme: trimmedTheme || undefined,
+        turnstileToken: trimmedTheme && partyTurnstileToken ? partyTurnstileToken : undefined,
       });
       setPartyModalMode(null);
       setPartyTheme("");
       onPartyHostCreated(res.pin, res.hostToken);
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Could not start party room");
+      const msg = err instanceof Error ? err.message : "Could not start party room";
+      setError(msg);
+      setPartyError(msg);
     } finally {
       setLaunchingParty(false);
+      if (trimmedTheme) {
+        setPartyTurnstileToken("");
+        setPartyTurnstileKey((k) => k + 1);
+      }
     }
   };
 
@@ -416,6 +444,9 @@ export function HomePage({
                     setPartyModalMode(pm);
                     setPartyRounds(pm.defaultRounds);
                     setPartyTheme("");
+                    setPartyError(null);
+                    setPartyTurnstileToken("");
+                    setPartyTurnstileKey((k) => k + 1);
                   }}
                 >
                   <Play size={16} /> Host {pm.name}
@@ -635,7 +666,7 @@ export function HomePage({
       {/* Party Launch Modal */}
       <Modal.Backdrop
         isOpen={Boolean(partyModalMode)}
-        onOpenChange={(open) => !open && !launchingParty && setPartyModalMode(null)}
+        onOpenChange={(open) => !open && !launchingParty && closePartyModal()}
         variant="blur"
       >
         <Modal.Container>
@@ -669,24 +700,42 @@ export function HomePage({
                       fullWidth
                       placeholder="Leave blank for classic deck, or e.g. '90s Movies'..."
                       value={partyTheme}
-                      onChange={(e) => setPartyTheme(e.target.value)}
+                      onChange={(e) => {
+                        const next = e.target.value;
+                        setPartyTheme(next);
+                        if (!next.trim()) {
+                          setPartyTurnstileToken("");
+                        }
+                      }}
                     />
                     <p className="text-xs text-[var(--muted)]">
                       Uses Galaxy Button AI to generate a custom prompt pack (~15s).
                     </p>
                   </div>
+                  {hasPartyTheme && (
+                    <TurnstileWidget
+                      key={partyTurnstileKey}
+                      onToken={setPartyTurnstileToken}
+                      className="flex justify-center pt-1"
+                    />
+                  )}
+                  {partyError && (
+                    <div className="p-2.5 rounded-xl bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 text-xs font-semibold">
+                      {partyError}
+                    </div>
+                  )}
                 </Modal.Body>
                 <Modal.Footer className="gap-2">
                   <Button
                     variant="secondary"
                     isDisabled={launchingParty}
-                    onPress={() => setPartyModalMode(null)}
+                    onPress={closePartyModal}
                   >
                     Cancel
                   </Button>
                   <Button
                     variant="primary"
-                    isDisabled={launchingParty}
+                    isDisabled={launchingParty || (partyNeedsTurnstile && !partyTurnstileToken)}
                     onPress={handleLaunchParty}
                     className="font-bold"
                   >

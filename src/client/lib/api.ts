@@ -70,6 +70,7 @@ export async function generateAIQuiz(input: {
   count: number;
   questionTypes: QuestionType[];
   authorName?: string;
+  turnstileToken?: string;
 }): Promise<{ quiz: Quiz; source: string; note?: string }> {
   return apiFetch("/api/ai/generate", {
     method: "POST",
@@ -78,11 +79,12 @@ export async function generateAIQuiz(input: {
 }
 
 export async function factCheckQuiz(
-  questions: Question[]
+  questions: Question[],
+  turnstileToken?: string
 ): Promise<{ results: FactCheckItem[]; source: string }> {
   return apiFetch("/api/ai/fact-check", {
     method: "POST",
-    body: JSON.stringify({ questions }),
+    body: JSON.stringify(turnstileToken ? { questions, turnstileToken } : { questions }),
   });
 }
 
@@ -145,6 +147,7 @@ export async function createPartyRoom(input: {
   mode: PartyMode;
   totalRounds?: number;
   theme?: string;
+  turnstileToken?: string;
 }): Promise<{ kind: "party"; mode: PartyMode; pin: string; hostToken: string; title: string; aiSource: string }> {
   return apiFetch("/api/party/rooms", {
     method: "POST",

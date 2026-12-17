@@ -12,7 +12,13 @@ import {
   generateQuizWithAI,
   type GenerateQuizInput,
 } from "./ai.js";
-import { getClientIp, isTrustedProxy, RateLimiter, verifyTurnstileToken } from "./rateLimit.js";
+import {
+  getClientIp,
+  getTurnstileSiteKey,
+  isTrustedProxy,
+  RateLimiter,
+  verifyTurnstileToken,
+} from "./rateLimit.js";
 import { DEFAULT_GEMINI_MODEL, generateOpaqueToken, HttpError } from "./security.js";
 import type { Question, Quiz, RoomSettings } from "../shared/types.js";
 import type { PartyMode } from "../shared/partyTypes.js";
@@ -60,7 +66,8 @@ function securityHeaders(
   if (opts?.isHtml) {
     const directives = [
       "default-src 'self'",
-      "script-src 'self' https://www.gstatic.com",
+      "script-src 'self' https://www.gstatic.com https://challenges.cloudflare.com",
+      "frame-src https://challenges.cloudflare.com",
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https: blob:",
       "connect-src 'self' ws: wss:",
@@ -354,6 +361,7 @@ const server = http.createServer(async (req, res) => {
               ? "openai"
               : "none",
         castAppId: process.env.CAST_APP_ID?.trim() || null,
+        turnstileSiteKey: getTurnstileSiteKey(),
       });
     }
 

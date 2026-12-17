@@ -3,6 +3,7 @@ import { Button, Card, Chip, Input } from "@heroui/react";
 import { Sparkles, ArrowLeft } from "lucide-react";
 import type { QuestionType, Quiz } from "../../shared/types";
 import { generateAIQuiz } from "../lib/api";
+import { TurnstileWidget, useTurnstileEnabled } from "./TurnstileWidget";
 
 const ALL_TYPES: Array<{ id: QuestionType; label: string }> = [
   { id: "quiz", label: "4-Choice" },
@@ -25,6 +26,9 @@ export function AIGeneratorPage({ onGenerated, onBack }: AIGeneratorPageProps) {
   const [authorName, setAuthorName] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const turnstileEnabled = useTurnstileEnabled();
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileKey, setTurnstileKey] = useState(0);
 
   const toggleType = (t: QuestionType) => {
     setTypes((prev) => {
@@ -39,6 +43,10 @@ export function AIGeneratorPage({ onGenerated, onBack }: AIGeneratorPageProps) {
       setError("Enter a topic, theme, or event name.");
       return;
     }
+    if (turnstileEnabled && !turnstileToken) {
+      setError("Please complete the verification check first.");
+      return;
+    }
     setLoading(true);
     setError(null);
     try {
@@ -48,12 +56,15 @@ export function AIGeneratorPage({ onGenerated, onBack }: AIGeneratorPageProps) {
         count,
         questionTypes: types,
         authorName: authorName.trim() || undefined,
+        turnstileToken: turnstileToken || undefined,
       });
       onGenerated(res.quiz, res.note);
     } catch (err) {
       setError(err instanceof Error ? err.message : "AI generation failed.");
     } finally {
       setLoading(false);
+      setTurnstileToken("");
+      setTurnstileKey((k) => k + 1);
     }
   };
 
@@ -149,12 +160,18 @@ export function AIGeneratorPage({ onGenerated, onBack }: AIGeneratorPageProps) {
               </div>
             </div>
 
+            <TurnstileWidget
+              key={turnstileKey}
+              onToken={setTurnstileToken}
+              className="flex justify-center"
+            />
+
             <Button
               type="submit"
               size="lg"
               variant="primary"
               fullWidth
-              isDisabled={loading}
+              isDisabled={loading || (turnstileEnabled && !turnstileToken)}
               className="font-black text-base"
             >
               <Sparkles size={20} /> {loading ? "Generating your quiz..." : "Generate Quiz"}

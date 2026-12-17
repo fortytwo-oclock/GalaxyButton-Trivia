@@ -131,6 +131,12 @@ export class RateLimiter {
   }
 }
 
+export function getTurnstileSiteKey(): string | null {
+  const siteKey = process.env.TURNSTILE_SITE_KEY?.trim();
+  const secretKey = process.env.TURNSTILE_SECRET_KEY?.trim();
+  return siteKey && secretKey ? siteKey : null;
+}
+
 export async function verifyTurnstileToken(token: string | undefined, remoteIp: string): Promise<boolean> {
   const secret = process.env.TURNSTILE_SECRET_KEY?.trim();
   const requireTurnstile = process.env.REQUIRE_TURNSTILE === "true";

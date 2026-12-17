@@ -1,6 +1,6 @@
 import type { IncomingMessage } from "node:http";
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { getClientIp, isTrustedProxy, verifyTurnstileToken } from "./rateLimit.js";
+import { getClientIp, getTurnstileSiteKey, isTrustedProxy, verifyTurnstileToken } from "./rateLimit.js";
 
 const request = (remoteAddress: string, headers: Record<string, string>) =>
   ({ headers, socket: { remoteAddress } }) as unknown as IncomingMessage;
@@ -68,5 +68,29 @@ describe("verifyTurnstileToken", () => {
   it("rejects missing token when secret is configured", async () => {
     vi.stubEnv("TURNSTILE_SECRET_KEY", "test-secret");
     expect(await verifyTurnstileToken(undefined, "127.0.0.1")).toBe(false);
+  });
+});
+
+describe("getTurnstileSiteKey", () => {
+  afterEach(() => vi.unstubAllEnvs());
+
+  it("returns null unless both site key and secret key are set", () => {
+    vi.stubEnv("TURNSTILE_SITE_KEY", "");
+    vi.stubEnv("TURNSTILE_SECRET_KEY", "");
+    expect(getTurnstileSiteKey()).toBeNull();
+
+    vi.stubEnv("TURNSTILE_SITE_KEY", "0x-test-site-key");
+    vi.stubEnv("TURNSTILE_SECRET_KEY", "   ");
+    expect(getTurnstileSiteKey()).toBeNull();
+
+    vi.stubEnv("TURNSTILE_SITE_KEY", "   ");
+    vi.stubEnv("TURNSTILE_SECRET_KEY", "test-secret");
+    expect(getTurnstileSiteKey()).toBeNull();
+  });
+
+  it("returns trimmed site key when both keys are configured", () => {
+    vi.stubEnv("TURNSTILE_SITE_KEY", "  0x-test-site-key  ");
+    vi.stubEnv("TURNSTILE_SECRET_KEY", "  test-secret  ");
+    expect(getTurnstileSiteKey()).toBe("0x-test-site-key");
   });
 });

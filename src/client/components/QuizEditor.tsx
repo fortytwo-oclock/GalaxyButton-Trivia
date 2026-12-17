@@ -17,6 +17,7 @@ import {
 import type { FactCheckItem, Question, QuestionType, Quiz } from "../../shared/types";
 import { normalizeTextAnswer } from "../../shared/scoring";
 import { compressImageFile, createRoom, factCheckQuiz, getQuiz, saveQuiz } from "../lib/api";
+import { TurnstileWidget, useTurnstileEnabled } from "./TurnstileWidget";
 
 const CATEGORIES = [
   "General Knowledge",
@@ -113,6 +114,9 @@ export function QuizEditor({
   const [factChecks, setFactChecks] = useState<Record<string, FactCheckItem>>({});
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(initialNotice ?? null);
+  const turnstileEnabled = useTurnstileEnabled();
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const [turnstileKey, setTurnstileKey] = useState(0);
 
   useEffect(() => {
     if (!quizId || initialQuiz) return;
@@ -183,9 +187,13 @@ export function QuizEditor({
   const handleFactCheck = async () => {
     setError(null);
     setNotice(null);
+    if (turnstileEnabled && !turnstileToken) {
+      setError("Please complete the verification check before fact-checking.");
+      return;
+    }
     setChecking(true);
     try {
-      const report = await factCheckQuiz(quiz.questions);
+      const report = await factCheckQuiz(quiz.questions, turnstileToken || undefined);
       const map: Record<string, FactCheckItem> = {};
       let flaggedCount = 0;
       let verifiedCount = 0;
@@ -206,6 +214,8 @@ export function QuizEditor({
       setError(err instanceof Error ? err.message : "Fact-check failed.");
     } finally {
       setChecking(false);
+      setTurnstileToken("");
+      setTurnstileKey((k) => k + 1);
     }
   };
 
@@ -324,7 +334,7 @@ export function QuizEditor({
           </Button>
           <Button
             variant="secondary"
-            isDisabled={checking || saving}
+            isDisabled={checking || saving || (turnstileEnabled && !turnstileToken)}
             onPress={handleFactCheck}
             className="font-bold"
           >
@@ -343,6 +353,13 @@ export function QuizEditor({
           </Button>
         </div>
       </div>
+
+      {turnstileEnabled && (
+        <div className="flex flex-wrap items-center justify-end gap-3">
+          <span className="text-xs text-[var(--muted)]">Complete check to enable AI Fact-Check</span>
+          <TurnstileWidget key={turnstileKey} onToken={setTurnstileToken} />
+        </div>
+      )}
 
       {error && (
         <div className="p-3 rounded-xl bg-red-500/15 border border-red-500/40 text-red-600 dark:text-red-300 text-sm font-semibold">
