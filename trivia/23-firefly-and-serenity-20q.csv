@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What is the name of the crew's ship?,Valkyrie,Harmony,Firefly,Serenity,4,20,1,A Firefly-class transport.
+type_answer,What is the captain's last name?,,,,,reynolds|captain reynolds|mal reynolds|malcolm reynolds,25,1,Malcolm Reynolds.
+quiz,Who created the series?,Joss Whedon,Chris Carter,Ronald D. Moore,J.J. Abrams,1,20,1,Also known for Buffy.
+true_false,Firefly originally aired on Fox.,True,False,,,1,15,1,It premiered in 2002.
+quiz,Who pilots the ship?,Jayne,Simon,Book,Wash,4,20,1,"Hoban Washburne, played by Alan Tudyk."
+multi_select,Select ALL members of the crew or passengers:,Kaylee,Starbuck,Inara,Zoe,"1,3,4",25,1,Starbuck is from Battlestar Galactica.
+type_answer,What is the nickname of those who fought for the Independents?,,,,,browncoats|browncoat|brown coats,25,1,Fans use the name too.
+quiz,Who keeps the engine running?,Zoe,Inara,Kaylee,River,3,20,1,Kaylee Frye is a natural mechanic.
+true_false,Simon Tam is a doctor.,True,False,,,1,15,1,He gave up his career to rescue his sister.
+poll,Which job would you take on Serenity?,Captain,Pilot,Mechanic,Muscle,,15,0,Pay is irregular.
+quiz,Who plays Captain Mal Reynolds?,Sean Maher,Alan Tudyk,Nathan Fillion,Adam Baldwin,3,20,1,He later starred in Castle.
+quiz,DOUBLE POINTS: What is Jayne Cobb's favorite gun called?,Lucille,Vera,Betty,Bessie,2,25,2,He is very attached to her.
+type_answer,What is the name of Simon's gifted sister?,,,,,river|river tam,25,1,Played by Summer Glau.
+quiz,In what year did the movie Serenity reach theaters?,2003,2010,2007,2005,4,20,1,Three years after the show.
+multi_select,Select ALL true statements about Zoe:,She is married to Wash,She is the first mate,She served with Mal in the war,She is a Companion,"1,2,3",25,1,Inara is the Companion.
+true_false,Fox aired every episode in the intended order.,True,False,,,2,15,1,The two-hour pilot aired last.
+quiz,DOUBLE POINTS: Which feared raiders roam the edge of space?,Reavers,Cylons,Raiders,Wraith,1,25,2,Best avoided.
+quiz,BONUS ROUND: What is the name of the battle where the Independents were crushed?,Ariel Heights,Persephone Pass,Serenity Valley,Miranda Ridge,3,25,2,Mal named his ship after it.
+type_answer,BONUS ROUND: What is the name of the lost planet whose secret drives the movie?,,,,,miranda,30,2,The truth about the Reavers.
+quiz,BONUS ROUND: In which episode do townspeople sing about Jayne as a folk hero?,Trash,Out of Gas,Safe,Jaynestown,4,25,2,The Hero of Canton.

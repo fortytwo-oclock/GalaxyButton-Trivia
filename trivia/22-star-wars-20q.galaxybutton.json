@@ -1,0 +1,540 @@
+{
+  "id": "gb-trivia-22-star-wars-20q",
+  "title": "Star Wars",
+  "description": "A galaxy far, far away.",
+  "category": "Pop Culture",
+  "tags": [
+    "Star Wars",
+    "Sci-Fi",
+    "Movies"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469406569,
+  "updatedAt": 1797469406569,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-22-q1",
+      "type": "quiz",
+      "prompt": "In what year was the original Star Wars film released?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "1980",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "1975",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "1977",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "1983",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Later subtitled A New Hope.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q2",
+      "type": "type_answer",
+      "prompt": "What is the name of Han Solo's ship?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "A fast hunk of junk.",
+      "acceptedAnswers": [
+        "millennium falcon",
+        "the millennium falcon",
+        "falcon"
+      ]
+    },
+    {
+      "id": "gb-22-q3",
+      "type": "quiz",
+      "prompt": "What species is Chewbacca?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jawa",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Wookiee",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Ewok",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Gungan",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "From the planet Kashyyyk.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q4",
+      "type": "true_false",
+      "prompt": "Darth Vader is revealed as Luke's father in The Empire Strikes Back.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "One of film's most famous twists.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q5",
+      "type": "quiz",
+      "prompt": "On which swamp planet does Luke train with Yoda?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Naboo",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Dagobah",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Hoth",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Endor",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Watch for snakes.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q6",
+      "type": "multi_select",
+      "prompt": "Select ALL droids:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "C-3PO",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "BB-8",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "R2-D2",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Lando",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lando Calrissian is very much human.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q7",
+      "type": "quiz",
+      "prompt": "Who composed the music for the films?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Danny Elfman",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "James Horner",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "John Williams",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Hans Zimmer",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Instantly recognizable.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q8",
+      "type": "type_answer",
+      "prompt": "What is Luke's home planet?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Two suns.",
+      "acceptedAnswers": [
+        "tatooine"
+      ]
+    },
+    {
+      "id": "gb-22-q9",
+      "type": "true_false",
+      "prompt": "Ewoks live on the forest moon of Endor.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Small but fierce.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q10",
+      "type": "poll",
+      "prompt": "Pick your lightsaber color:",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Blue",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Green",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Red",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Purple",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Choose your side wisely.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q11",
+      "type": "quiz",
+      "prompt": "What color is Mace Windu's lightsaber?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Yellow",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Green",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Blue",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Purple",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A rare choice.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Han Solo boasts the Falcon made the Kessel Run in less than how many parsecs?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "10",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "14",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "12",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "20",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A parsec is a unit of distance.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q13",
+      "type": "type_answer",
+      "prompt": "What is the name of the small green child in The Mandalorian?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Fans first called him Baby Yoda.",
+      "acceptedAnswers": [
+        "grogu",
+        "baby yoda"
+      ]
+    },
+    {
+      "id": "gb-22-q14",
+      "type": "multi_select",
+      "prompt": "Select ALL planets or moons featured in the original trilogy:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoth",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Naboo",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Endor",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Tatooine",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Naboo takes center stage in the prequels.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q15",
+      "type": "quiz",
+      "prompt": "Who runs Cloud City when Han and Leia arrive?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lando Calrissian",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Wedge Antilles",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Boba Fett",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Jabba the Hutt",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "An old friend of Han.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q16",
+      "type": "true_false",
+      "prompt": "Kylo Ren was born Ben Solo.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Son of Han and Leia.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which Sith wields a double-bladed lightsaber in The Phantom Menace?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Darth Maul",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Darth Sidious",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Count Dooku",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Darth Vader",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Red and black and very quick.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Who provided the voice of Darth Vader in the original trilogy?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Frank Oz",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "James Earl Jones",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "David Prowse",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Alec Guinness",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Prowse wore the suit.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-22-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What giant four-legged walkers attack the Rebels on Hoth?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "All Terrain Armored Transports.",
+      "acceptedAnswers": [
+        "at-at",
+        "atat",
+        "at at",
+        "at-ats",
+        "imperial walkers",
+        "walkers"
+      ]
+    },
+    {
+      "id": "gb-22-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL characters who appear in The Phantom Menace:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Darth Maul",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Jar Jar Binks",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Lando Calrissian",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Qui-Gon Jinn",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Lando first appears in The Empire Strikes Back.",
+      "acceptedAnswers": []
+    }
+  ]
+}

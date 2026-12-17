@@ -1,0 +1,534 @@
+{
+  "id": "gb-trivia-25-the-lord-of-the-rings-20q",
+  "title": "The Lord of the Rings",
+  "description": "One quiz to rule them all.",
+  "category": "Pop Culture",
+  "tags": [
+    "Lord of the Rings",
+    "Fantasy",
+    "Tolkien"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469406569,
+  "updatedAt": 1797469406569,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-25-q1",
+      "type": "quiz",
+      "prompt": "Who wrote The Lord of the Rings?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "C.S. Lewis",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "J.R.R. Tolkien",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Terry Brooks",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ursula K. Le Guin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Published in 1954 and 1955.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q2",
+      "type": "type_answer",
+      "prompt": "What is the name of the hobbits' homeland?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Green hills and round doors.",
+      "acceptedAnswers": [
+        "shire",
+        "the shire"
+      ]
+    },
+    {
+      "id": "gb-25-q3",
+      "type": "quiz",
+      "prompt": "Who directed the film trilogy?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Chris Columbus",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Ridley Scott",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Guillermo del Toro",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Peter Jackson",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Filmed in his home country.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q4",
+      "type": "true_false",
+      "prompt": "The trilogy was filmed in New Zealand.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Middle-earth tourism boomed.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q5",
+      "type": "quiz",
+      "prompt": "Where must the One Ring be destroyed?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mount Doom",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Rivendell",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Helm's Deep",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Isengard",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Where it was forged.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q6",
+      "type": "multi_select",
+      "prompt": "Select ALL hobbits in the Fellowship:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Frodo",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Sam",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Gimli",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Merry",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Pippin is the fourth; Gimli is a dwarf.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q7",
+      "type": "type_answer",
+      "prompt": "What was Gollum's original name?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Before the Ring took hold.",
+      "acceptedAnswers": [
+        "smeagol"
+      ]
+    },
+    {
+      "id": "gb-25-q8",
+      "type": "quiz",
+      "prompt": "How many members are in the Fellowship of the Ring?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "4",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "12",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "9",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "7",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "To match the nine Ringwraiths.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q9",
+      "type": "true_false",
+      "prompt": "Legolas is a dwarf.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "He is an elf.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q10",
+      "type": "poll",
+      "prompt": "Which realm would you move to?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Shire",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Rivendell",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Rohan",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Gondor",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Second breakfast is a factor.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q11",
+      "type": "quiz",
+      "prompt": "By what name is Aragorn first known in Bree?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Greyhame",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Thorongil",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Shadowfax",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Strider",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A mysterious Ranger.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What creature does Gandalf face in Moria?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Dragon",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Watcher",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Balrog",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cave troll king",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A demon of shadow and flame.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q13",
+      "type": "type_answer",
+      "prompt": "What is the name of Frodo's sword?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "It glows when orcs are near.",
+      "acceptedAnswers": [
+        "sting"
+      ]
+    },
+    {
+      "id": "gb-25-q14",
+      "type": "quiz",
+      "prompt": "Who is the giant spider that attacks Frodo?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Arachne",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Aragog",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Shelob",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Ungoliant",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Aragog belongs to another series.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q15",
+      "type": "multi_select",
+      "prompt": "Select ALL characters who are elves:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Eowyn",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Galadriel",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Arwen",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Elrond",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Eowyn is a woman of Rohan. Elrond is half-elven and chose the elven life.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q16",
+      "type": "true_false",
+      "prompt": "The Return of the King won 11 Academy Awards.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It won every category it was nominated in.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Who plays Gollum through motion capture and voice?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Andy Serkis",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Brad Dourif",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Ian Holm",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "John Rhys-Davies",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A landmark performance.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Who defeats the Witch-king of Angmar?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Theoden",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Eowyn",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Gandalf",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Aragorn",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "With help from Merry.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-25-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the name of Saruman's tower?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "It stands in Isengard.",
+      "acceptedAnswers": [
+        "orthanc",
+        "tower of orthanc"
+      ]
+    },
+    {
+      "id": "gb-25-q20",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What birthday is Bilbo celebrating at the start of the story?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "50th",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "90th",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "111th",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "100th",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "His eleventy-first.",
+      "acceptedAnswers": []
+    }
+  ]
+}

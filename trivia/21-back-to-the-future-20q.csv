@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What car does Doc Brown turn into a time machine?,DeLorean,Corvette,Mustang,Camaro,1,20,1,A DMC DeLorean with gull-wing doors.
+type_answer,"How fast, in miles per hour, must the car go to travel through time?",,,,,88|eighty-eight|eighty eight|88 mph,25,1,The most famous number on any speedometer.
+quiz,How many gigawatts does the time machine need?,8.8,1.21,2.21,1.85,2,20,1,1.21 gigawatts.
+true_false,Doc Brown's dog in the first film is named Einstein.,True,False,,,1,15,1,He is the first time traveler.
+quiz,To which year does Marty first travel?,1965,1955,1945,1885,2,20,1,"November 5, 1955."
+type_answer,What is the name of the device that makes time travel possible?,,,,,flux capacitor|the flux capacitor,25,1,Doc sketched it after hitting his head.
+multi_select,Select ALL actors who appear in the first film:,Matthew Broderick,Lea Thompson,Michael J. Fox,Christopher Lloyd,"2,3,4",25,1,Matthew Broderick is not in it.
+quiz,"What name do people in 1955 call Marty, thanks to his underwear?",Calvin Klein,Levi Strauss,Tommy Hilfiger,Ralph Lauren,1,20,1,Lorraine reads the label.
+true_false,Lightning strikes the clock tower at 10:04 p.m.,True,False,,,1,15,1,Marty knows thanks to a flyer.
+poll,Which time period would you take the DeLorean to?,1885,1955,1985,2015,,15,0,Mind the space-time continuum.
+quiz,What song does Marty play at the Enchantment Under the Sea dance finale?,Rock Around the Clock,Tutti Frutti,Great Balls of Fire,Johnny B. Goode,4,20,1,A little early for that audience.
+quiz,DOUBLE POINTS: What year does Marty visit in Part II to help his future kids?,2050,2015,2005,2025,2,25,2,"October 21, 2015."
+type_answer,What is the name of the bully who torments the McFlys?,,,,,biff|biff tannen,25,1,Make like a tree.
+quiz,Who directed the trilogy?,Robert Zemeckis,Steven Spielberg,John Hughes,Ron Howard,1,20,1,Spielberg was an executive producer.
+true_false,Part III is set mostly in the Old West.,True,False,,,1,15,1,Hill Valley in 1885.
+quiz,DOUBLE POINTS: What is the schoolteacher Doc falls for in Part III?,Lorraine Baines,Jennifer Parker,Clara Clayton,Stella Baines,3,25,2,Played by Mary Steenburgen.
+multi_select,Select ALL things seen in the 2015 of Part II:,Self-lacing shoes,Hoverboards,Flying cars,Teleporters,"1,2,3",25,1,Still waiting on most of these.
+quiz,BONUS ROUND: What is the mall called after Marty flattens a tree in 1955?,Twin Pines Mall,Hill Valley Mall,Lone Pine Mall,Pine Ridge Mall,3,25,2,It started out as Twin Pines Mall.
+type_answer,BONUS ROUND: What book does old Biff take back to 1955 to get rich? (two words is enough),,,,,sports almanac|grays sports almanac|gray's sports almanac|almanac,30,2,Grays Sports Almanac.
+quiz,BONUS ROUND: What alias does Marty use in 1885?,John Wayne,Jesse James,Wyatt Earp,Clint Eastwood,4,25,2,He borrows the name of a western star.

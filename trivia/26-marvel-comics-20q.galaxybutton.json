@@ -1,0 +1,536 @@
+{
+  "id": "gb-trivia-26-marvel-comics-20q",
+  "title": "Marvel Universe",
+  "description": "Heroes and villains from comics and film.",
+  "category": "Pop Culture",
+  "tags": [
+    "Marvel",
+    "Comics",
+    "Superheroes"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469466100,
+  "updatedAt": 1797469466100,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-26-q1",
+      "type": "quiz",
+      "prompt": "What is Spider-Man's real name?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Harry Osborn",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Peter Parker",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Eddie Brock",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Miles Warren",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A kid from Queens.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q2",
+      "type": "type_answer",
+      "prompt": "What is the first name of Iron Man, Mr. Stark?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Genius, billionaire, inventor.",
+      "acceptedAnswers": [
+        "tony",
+        "anthony"
+      ]
+    },
+    {
+      "id": "gb-26-q3",
+      "type": "quiz",
+      "prompt": "Which writer co-created Spider-Man with artist Steve Ditko?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Frank Miller",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Stan Lee",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Bob Kane",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Alan Moore",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He had cameos in many Marvel films.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q4",
+      "type": "true_false",
+      "prompt": "Wolverine's skeleton is bonded with adamantium.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "His healing factor keeps him alive through it.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q5",
+      "type": "quiz",
+      "prompt": "What is the Hulk's alter ego?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hank Pym",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Bruce Banner",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Stephen Strange",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Reed Richards",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Do not make him angry.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q6",
+      "type": "multi_select",
+      "prompt": "Select ALL members of the Fantastic Four:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Mister Fantastic",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Iceman",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Human Torch",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Invisible Woman",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Thing is the fourth; Iceman is an X-Man.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q7",
+      "type": "type_answer",
+      "prompt": "How many Infinity Stones are there?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Power, Space, Reality, Soul, Time and Mind.",
+      "acceptedAnswers": [
+        "6",
+        "six"
+      ]
+    },
+    {
+      "id": "gb-26-q8",
+      "type": "quiz",
+      "prompt": "Which newspaper does J. Jonah Jameson run?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Daily Bugle",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "The Pulse Times",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Gotham Gazette",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Daily Planet",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He wants pictures of Spider-Man.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q9",
+      "type": "true_false",
+      "prompt": "Daredevil is blind.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "His other senses are heightened.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q10",
+      "type": "poll",
+      "prompt": "Which power would you pick?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Flight",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Telepathy",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Super strength",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Healing factor",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "No take-backs.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q11",
+      "type": "quiz",
+      "prompt": "What is the name of Thor's adopted brother?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hela",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Loki",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Heimdall",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Balder",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "God of mischief.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which film launched the Marvel Cinematic Universe in 2008?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Captain America",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Thor",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Iron Man",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "The Incredible Hulk",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Robert Downey Jr. suited up.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q13",
+      "type": "type_answer",
+      "prompt": "What is the name of the tree-like member of the Guardians of the Galaxy?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "He has a limited vocabulary.",
+      "acceptedAnswers": [
+        "groot"
+      ]
+    },
+    {
+      "id": "gb-26-q14",
+      "type": "quiz",
+      "prompt": "Who leads and founded the X-Men?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Professor X",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Nick Fury",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Cyclops",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Magneto",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Charles Xavier.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q15",
+      "type": "multi_select",
+      "prompt": "Select ALL of the original six Avengers from the 2012 film:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Thor",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Black Widow",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Hawkeye",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Black Panther",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The others are Iron Man, Captain America and Hulk.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q16",
+      "type": "true_false",
+      "prompt": "Captain America's real name is Steve Rogers.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A kid from Brooklyn.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is Black Panther's real name?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "N'Jadaka",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "M'Baku",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "W'Kabi",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "T'Challa",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "King of Wakanda.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: In which 1962 comic did Spider-Man first appear?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tales of Suspense #39",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Fantastic Four #1",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Incredible Hulk #1",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Amazing Fantasy #15",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "One of the most valuable comics around.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-26-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the name of Captain America's friend who became the Winter Soldier? (nickname)",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "James Buchanan Barnes.",
+      "acceptedAnswers": [
+        "bucky",
+        "bucky barnes",
+        "james barnes"
+      ]
+    },
+    {
+      "id": "gb-26-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL villains who are usually Spider-Man foes:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Red Skull",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Venom",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Doctor Octopus",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Green Goblin",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Red Skull is Captain America's nemesis.",
+      "acceptedAnswers": []
+    }
+  ]
+}

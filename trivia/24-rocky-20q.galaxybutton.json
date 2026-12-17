@@ -1,0 +1,536 @@
+{
+  "id": "gb-trivia-24-rocky-20q",
+  "title": "Rocky",
+  "description": "Go the distance with the Italian Stallion.",
+  "category": "Pop Culture",
+  "tags": [
+    "Rocky",
+    "Boxing",
+    "Movies"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469406569,
+  "updatedAt": 1797469406569,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-24-q1",
+      "type": "quiz",
+      "prompt": "In which city does Rocky live?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Boston",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "New York",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Philadelphia",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Chicago",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "The city is practically a co-star.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q2",
+      "type": "true_false",
+      "prompt": "Sylvester Stallone wrote the screenplay for the first Rocky.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "And held out to play the lead.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q3",
+      "type": "type_answer",
+      "prompt": "What is Rocky's boxing nickname?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Written on his robe.",
+      "acceptedAnswers": [
+        "italian stallion",
+        "the italian stallion"
+      ]
+    },
+    {
+      "id": "gb-24-q4",
+      "type": "quiz",
+      "prompt": "Who is Rocky's first opponent for the heavyweight title?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tommy Gunn",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Ivan Drago",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Clubber Lang",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Apollo Creed",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Played by Carl Weathers.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q5",
+      "type": "type_answer",
+      "prompt": "What is the name of Rocky's wife?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Yo!",
+      "acceptedAnswers": [
+        "adrian",
+        "adrian pennino",
+        "adrian balboa"
+      ]
+    },
+    {
+      "id": "gb-24-q6",
+      "type": "quiz",
+      "prompt": "Who plays trainer Mickey Goldmill?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tony Burton",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Joe Spinell",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Burt Young",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Burgess Meredith",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Gravel voice and all.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q7",
+      "type": "true_false",
+      "prompt": "Rocky wins the title fight at the end of the first film.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Apollo wins by split decision.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q8",
+      "type": "multi_select",
+      "prompt": "Select ALL opponents Rocky fights in the films:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ivan Drago",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Apollo Creed",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Viktor Drago",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Clubber Lang",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Viktor Drago fights Adonis in Creed II.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q9",
+      "type": "quiz",
+      "prompt": "Who plays Clubber Lang in Rocky III?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Hulk Hogan",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Mr. T",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Dolph Lundgren",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Carl Weathers",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He pitied the fool.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q10",
+      "type": "poll",
+      "prompt": "Best training montage move?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Running the steps",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Punching meat",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Chopping wood",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Chasing chickens",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Cue the trumpets.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q11",
+      "type": "quiz",
+      "prompt": "What does Rocky punch in the meat locker?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sides of beef",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Tractor tires",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Frozen fish",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Sacks of flour",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Unusual but effective.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which song by Survivor became the anthem of Rocky III?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Burning Heart",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "No Easy Way Out",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Gonna Fly Now",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Eye of the Tiger",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Burning Heart came with Rocky IV.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q13",
+      "type": "true_false",
+      "prompt": "Rocky won the Academy Award for Best Picture.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It won for the films of 1976.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q14",
+      "type": "quiz",
+      "prompt": "In which country does Rocky fight Ivan Drago?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "United States",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "East Germany",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Soviet Union",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Cuba",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "In Moscow, on Christmas Day.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q15",
+      "type": "type_answer",
+      "prompt": "What is the last name of Adonis, Apollo's son?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Played by Michael B. Jordan.",
+      "acceptedAnswers": [
+        "creed",
+        "johnson"
+      ]
+    },
+    {
+      "id": "gb-24-q16",
+      "type": "quiz",
+      "prompt": "Which wrestler plays Thunderlips in Rocky III?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Roddy Piper",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Andre the Giant",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Hulk Hogan",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Randy Savage",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A charity match gone wild.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Who is Adrian's brother?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Paulie",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Duke",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Gazzo",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Spider",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Played by Burt Young.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What is the theme music of the first film called?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "The Final Bell",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Going the Distance",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Gonna Fly Now",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Hearts on Fire",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Composed by Bill Conti.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-24-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the name of Rocky's dog?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Butkus was Stallone's own dog.",
+      "acceptedAnswers": [
+        "butkus"
+      ]
+    },
+    {
+      "id": "gb-24-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL the names of Rocky's pet turtles:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Judy",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Cuff",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Punch",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Link",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Cuff and Link.",
+      "acceptedAnswers": []
+    }
+  ]
+}

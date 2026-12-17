@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,In what year was the original Star Wars film released?,1980,1975,1977,1983,3,20,1,Later subtitled A New Hope.
+type_answer,What is the name of Han Solo's ship?,,,,,millennium falcon|the millennium falcon|falcon,25,1,A fast hunk of junk.
+quiz,What species is Chewbacca?,Jawa,Wookiee,Ewok,Gungan,2,20,1,From the planet Kashyyyk.
+true_false,Darth Vader is revealed as Luke's father in The Empire Strikes Back.,True,False,,,1,15,1,One of film's most famous twists.
+quiz,On which swamp planet does Luke train with Yoda?,Naboo,Dagobah,Hoth,Endor,2,20,1,Watch for snakes.
+multi_select,Select ALL droids:,C-3PO,BB-8,R2-D2,Lando,"1,2,3",25,1,Lando Calrissian is very much human.
+quiz,Who composed the music for the films?,Danny Elfman,James Horner,John Williams,Hans Zimmer,3,20,1,Instantly recognizable.
+type_answer,What is Luke's home planet?,,,,,tatooine,25,1,Two suns.
+true_false,Ewoks live on the forest moon of Endor.,True,False,,,1,15,1,Small but fierce.
+poll,Pick your lightsaber color:,Blue,Green,Red,Purple,,15,0,Choose your side wisely.
+quiz,What color is Mace Windu's lightsaber?,Yellow,Green,Blue,Purple,4,20,1,A rare choice.
+quiz,DOUBLE POINTS: Han Solo boasts the Falcon made the Kessel Run in less than how many parsecs?,10,14,12,20,3,25,2,A parsec is a unit of distance.
+type_answer,What is the name of the small green child in The Mandalorian?,,,,,grogu|baby yoda,25,1,Fans first called him Baby Yoda.
+multi_select,Select ALL planets or moons featured in the original trilogy:,Hoth,Naboo,Endor,Tatooine,"1,3,4",25,1,Naboo takes center stage in the prequels.
+quiz,Who runs Cloud City when Han and Leia arrive?,Lando Calrissian,Wedge Antilles,Boba Fett,Jabba the Hutt,1,20,1,An old friend of Han.
+true_false,Kylo Ren was born Ben Solo.,True,False,,,1,15,1,Son of Han and Leia.
+quiz,DOUBLE POINTS: Which Sith wields a double-bladed lightsaber in The Phantom Menace?,Darth Maul,Darth Sidious,Count Dooku,Darth Vader,1,25,2,Red and black and very quick.
+quiz,BONUS ROUND: Who provided the voice of Darth Vader in the original trilogy?,Frank Oz,James Earl Jones,David Prowse,Alec Guinness,2,25,2,Prowse wore the suit.
+type_answer,BONUS ROUND: What giant four-legged walkers attack the Rebels on Hoth?,,,,,at-at|atat|at at|at-ats|imperial walkers|walkers,30,2,All Terrain Armored Transports.
+multi_select,BONUS ROUND: Select ALL characters who appear in The Phantom Menace:,Darth Maul,Jar Jar Binks,Lando Calrissian,Qui-Gon Jinn,"1,2,4",30,2,Lando first appears in The Empire Strikes Back.

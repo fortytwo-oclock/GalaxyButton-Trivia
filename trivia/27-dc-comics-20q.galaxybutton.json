@@ -1,0 +1,537 @@
+{
+  "id": "gb-trivia-27-dc-comics-20q",
+  "title": "DC Universe",
+  "description": "From Gotham to Metropolis.",
+  "category": "Pop Culture",
+  "tags": [
+    "DC",
+    "Comics",
+    "Superheroes"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469466100,
+  "updatedAt": 1797469466100,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-27-q1",
+      "type": "quiz",
+      "prompt": "What is Superman's home planet?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Krypton",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Mars",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Apokolips",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Thanagar",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It was destroyed soon after he left.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q2",
+      "type": "type_answer",
+      "prompt": "What is the name of Batman's city?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Keep an eye on the signal.",
+      "acceptedAnswers": [
+        "gotham",
+        "gotham city"
+      ]
+    },
+    {
+      "id": "gb-27-q3",
+      "type": "quiz",
+      "prompt": "Who is the Wayne family's loyal butler?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lucius Fox",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Alfred Pennyworth",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "James Gordon",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Harvey Bullock",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Much more than a butler.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q4",
+      "type": "true_false",
+      "prompt": "Kryptonite weakens Superman.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Green is the classic kind.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q5",
+      "type": "quiz",
+      "prompt": "Where does Clark Kent work as a reporter?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Star Labs",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "LexCorp",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Daily Bugle",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Daily Planet",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Alongside Lois Lane.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q6",
+      "type": "multi_select",
+      "prompt": "Select ALL characters who have been Robin:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Tim Drake",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Dick Grayson",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Jason Todd",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Wally West",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Wally West is a Flash.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q7",
+      "type": "type_answer",
+      "prompt": "What is the name of Wonder Woman's golden lasso? (lasso of ...)",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "No fibbing.",
+      "acceptedAnswers": [
+        "truth",
+        "lasso of truth",
+        "the lasso of truth"
+      ]
+    },
+    {
+      "id": "gb-27-q8",
+      "type": "quiz",
+      "prompt": "What is the Flash's civilian name in his Silver Age debut?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jay Garrick",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Hal Jordan",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Oliver Queen",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Barry Allen",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A police scientist.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q9",
+      "type": "true_false",
+      "prompt": "Aquaman's civilian name is Arthur Curry.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "King of Atlantis.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q10",
+      "type": "poll",
+      "prompt": "Who wins?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Batman",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Superman",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Wonder Woman",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Depends on prep time",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Argue politely.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q11",
+      "type": "quiz",
+      "prompt": "Which villain is known as the Clown Prince of Crime?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Scarecrow",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Joker",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "The Penguin",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "The Riddler",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Why so serious?",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: In which 1938 comic did Superman debut?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Superman #1",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "More Fun Comics #1",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Detective Comics #27",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Action Comics #1",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The start of the superhero era.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q13",
+      "type": "type_answer",
+      "prompt": "What is Catwoman's first name?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Selina Kyle.",
+      "acceptedAnswers": [
+        "selina",
+        "selina kyle"
+      ]
+    },
+    {
+      "id": "gb-27-q14",
+      "type": "quiz",
+      "prompt": "Which actor played Superman in the 1978 film?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "George Reeves",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Christopher Reeve",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Dean Cain",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Brandon Routh",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "You will believe a man can fly.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q15",
+      "type": "multi_select",
+      "prompt": "Select ALL Batman villains:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sinestro",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "The Riddler",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Two-Face",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Poison Ivy",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Sinestro is a Green Lantern foe.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q16",
+      "type": "true_false",
+      "prompt": "Harley Quinn first appeared in Batman: The Animated Series.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "She moved into the comics afterwards.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is Wonder Woman's island home?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Santa Prisca",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Nanda Parbat",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Atlantis",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Themyscira",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Home of the Amazons.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: Who won an Oscar for playing the Joker in The Dark Knight?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jared Leto",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Jack Nicholson",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Cesar Romero",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Heath Ledger",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Awarded after his death.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-27-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What word does Billy Batson shout to transform?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Lightning follows.",
+      "acceptedAnswers": [
+        "shazam",
+        "shazam!"
+      ]
+    },
+    {
+      "id": "gb-27-q20",
+      "type": "multi_select",
+      "prompt": "BONUS ROUND: Select ALL heroes usually counted among the Justice League:",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Cyborg",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Wolverine",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Martian Manhunter",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Green Lantern",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Wolverine is Marvel.",
+      "acceptedAnswers": []
+    }
+  ]
+}

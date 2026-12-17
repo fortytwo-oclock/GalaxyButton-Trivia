@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,Who wrote The Lord of the Rings?,C.S. Lewis,J.R.R. Tolkien,Terry Brooks,Ursula K. Le Guin,2,20,1,Published in 1954 and 1955.
+type_answer,What is the name of the hobbits' homeland?,,,,,shire|the shire,25,1,Green hills and round doors.
+quiz,Who directed the film trilogy?,Chris Columbus,Ridley Scott,Guillermo del Toro,Peter Jackson,4,20,1,Filmed in his home country.
+true_false,The trilogy was filmed in New Zealand.,True,False,,,1,15,1,Middle-earth tourism boomed.
+quiz,Where must the One Ring be destroyed?,Mount Doom,Rivendell,Helm's Deep,Isengard,1,20,1,Where it was forged.
+multi_select,Select ALL hobbits in the Fellowship:,Frodo,Sam,Gimli,Merry,"1,2,4",25,1,Pippin is the fourth; Gimli is a dwarf.
+type_answer,What was Gollum's original name?,,,,,smeagol,25,1,Before the Ring took hold.
+quiz,How many members are in the Fellowship of the Ring?,4,12,9,7,3,20,1,To match the nine Ringwraiths.
+true_false,Legolas is a dwarf.,True,False,,,2,15,1,He is an elf.
+poll,Which realm would you move to?,The Shire,Rivendell,Rohan,Gondor,,15,0,Second breakfast is a factor.
+quiz,By what name is Aragorn first known in Bree?,Greyhame,Thorongil,Shadowfax,Strider,4,20,1,A mysterious Ranger.
+quiz,DOUBLE POINTS: What creature does Gandalf face in Moria?,Dragon,Watcher,Balrog,Cave troll king,3,25,2,A demon of shadow and flame.
+type_answer,What is the name of Frodo's sword?,,,,,sting,25,1,It glows when orcs are near.
+quiz,Who is the giant spider that attacks Frodo?,Arachne,Aragog,Shelob,Ungoliant,3,20,1,Aragog belongs to another series.
+multi_select,Select ALL characters who are elves:,Eowyn,Galadriel,Arwen,Elrond,"2,3,4",25,1,Eowyn is a woman of Rohan. Elrond is half-elven and chose the elven life.
+true_false,The Return of the King won 11 Academy Awards.,True,False,,,1,15,1,It won every category it was nominated in.
+quiz,DOUBLE POINTS: Who plays Gollum through motion capture and voice?,Andy Serkis,Brad Dourif,Ian Holm,John Rhys-Davies,1,25,2,A landmark performance.
+quiz,BONUS ROUND: Who defeats the Witch-king of Angmar?,Theoden,Eowyn,Gandalf,Aragorn,2,25,2,With help from Merry.
+type_answer,BONUS ROUND: What is the name of Saruman's tower?,,,,,orthanc|tower of orthanc,30,2,It stands in Isengard.
+quiz,BONUS ROUND: What birthday is Bilbo celebrating at the start of the story?,50th,90th,111th,100th,3,25,2,His eleventy-first.

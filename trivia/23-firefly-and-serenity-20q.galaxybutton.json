@@ -1,0 +1,538 @@
+{
+  "id": "gb-trivia-23-firefly-and-serenity-20q",
+  "title": "Firefly & Serenity",
+  "description": "Shiny trivia for Browncoats.",
+  "category": "Pop Culture",
+  "tags": [
+    "Firefly",
+    "Serenity",
+    "Sci-Fi"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469406569,
+  "updatedAt": 1797469406569,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-23-q1",
+      "type": "quiz",
+      "prompt": "What is the name of the crew's ship?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Valkyrie",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Harmony",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Firefly",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Serenity",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A Firefly-class transport.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q2",
+      "type": "type_answer",
+      "prompt": "What is the captain's last name?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Malcolm Reynolds.",
+      "acceptedAnswers": [
+        "reynolds",
+        "captain reynolds",
+        "mal reynolds",
+        "malcolm reynolds"
+      ]
+    },
+    {
+      "id": "gb-23-q3",
+      "type": "quiz",
+      "prompt": "Who created the series?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Joss Whedon",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Chris Carter",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Ronald D. Moore",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "J.J. Abrams",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Also known for Buffy.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q4",
+      "type": "true_false",
+      "prompt": "Firefly originally aired on Fox.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It premiered in 2002.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q5",
+      "type": "quiz",
+      "prompt": "Who pilots the ship?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Jayne",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Simon",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Book",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Wash",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Hoban Washburne, played by Alan Tudyk.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q6",
+      "type": "multi_select",
+      "prompt": "Select ALL members of the crew or passengers:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Kaylee",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Starbuck",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Inara",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Zoe",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Starbuck is from Battlestar Galactica.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q7",
+      "type": "type_answer",
+      "prompt": "What is the nickname of those who fought for the Independents?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Fans use the name too.",
+      "acceptedAnswers": [
+        "browncoats",
+        "browncoat",
+        "brown coats"
+      ]
+    },
+    {
+      "id": "gb-23-q8",
+      "type": "quiz",
+      "prompt": "Who keeps the engine running?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Zoe",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Inara",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Kaylee",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "River",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Kaylee Frye is a natural mechanic.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q9",
+      "type": "true_false",
+      "prompt": "Simon Tam is a doctor.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He gave up his career to rescue his sister.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q10",
+      "type": "poll",
+      "prompt": "Which job would you take on Serenity?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "Captain",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Pilot",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Mechanic",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Muscle",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Pay is irregular.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q11",
+      "type": "quiz",
+      "prompt": "Who plays Captain Mal Reynolds?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Sean Maher",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Alan Tudyk",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Nathan Fillion",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Adam Baldwin",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He later starred in Castle.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is Jayne Cobb's favorite gun called?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lucille",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Vera",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Betty",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Bessie",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He is very attached to her.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q13",
+      "type": "type_answer",
+      "prompt": "What is the name of Simon's gifted sister?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Played by Summer Glau.",
+      "acceptedAnswers": [
+        "river",
+        "river tam"
+      ]
+    },
+    {
+      "id": "gb-23-q14",
+      "type": "quiz",
+      "prompt": "In what year did the movie Serenity reach theaters?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "2003",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "2010",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "2007",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "2005",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Three years after the show.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q15",
+      "type": "multi_select",
+      "prompt": "Select ALL true statements about Zoe:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "She is married to Wash",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "She is the first mate",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "She served with Mal in the war",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "She is a Companion",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Inara is the Companion.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q16",
+      "type": "true_false",
+      "prompt": "Fox aired every episode in the intended order.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": false
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The two-hour pilot aired last.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q17",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: Which feared raiders roam the edge of space?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Reavers",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Cylons",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Raiders",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Wraith",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Best avoided.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What is the name of the battle where the Independents were crushed?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Ariel Heights",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Persephone Pass",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Serenity Valley",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Miranda Ridge",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Mal named his ship after it.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-23-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What is the name of the lost planet whose secret drives the movie?",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "The truth about the Reavers.",
+      "acceptedAnswers": [
+        "miranda"
+      ]
+    },
+    {
+      "id": "gb-23-q20",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: In which episode do townspeople sing about Jayne as a folk hero?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Trash",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Out of Gas",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Safe",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Jaynestown",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "The Hero of Canton.",
+      "acceptedAnswers": []
+    }
+  ]
+}

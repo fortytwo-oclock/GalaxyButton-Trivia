@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,In which city does Rocky live?,Boston,New York,Philadelphia,Chicago,3,20,1,The city is practically a co-star.
+true_false,Sylvester Stallone wrote the screenplay for the first Rocky.,True,False,,,1,15,1,And held out to play the lead.
+type_answer,What is Rocky's boxing nickname?,,,,,italian stallion|the italian stallion,25,1,Written on his robe.
+quiz,Who is Rocky's first opponent for the heavyweight title?,Tommy Gunn,Ivan Drago,Clubber Lang,Apollo Creed,4,20,1,Played by Carl Weathers.
+type_answer,What is the name of Rocky's wife?,,,,,adrian|adrian pennino|adrian balboa,25,1,Yo!
+quiz,Who plays trainer Mickey Goldmill?,Tony Burton,Joe Spinell,Burt Young,Burgess Meredith,4,20,1,Gravel voice and all.
+true_false,Rocky wins the title fight at the end of the first film.,True,False,,,2,15,1,Apollo wins by split decision.
+multi_select,Select ALL opponents Rocky fights in the films:,Ivan Drago,Apollo Creed,Viktor Drago,Clubber Lang,"1,2,4",25,1,Viktor Drago fights Adonis in Creed II.
+quiz,Who plays Clubber Lang in Rocky III?,Hulk Hogan,Mr. T,Dolph Lundgren,Carl Weathers,2,20,1,He pitied the fool.
+poll,Best training montage move?,Running the steps,Punching meat,Chopping wood,Chasing chickens,,15,0,Cue the trumpets.
+quiz,What does Rocky punch in the meat locker?,Sides of beef,Tractor tires,Frozen fish,Sacks of flour,1,20,1,Unusual but effective.
+quiz,DOUBLE POINTS: Which song by Survivor became the anthem of Rocky III?,Burning Heart,No Easy Way Out,Gonna Fly Now,Eye of the Tiger,4,25,2,Burning Heart came with Rocky IV.
+true_false,Rocky won the Academy Award for Best Picture.,True,False,,,1,15,1,It won for the films of 1976.
+quiz,In which country does Rocky fight Ivan Drago?,United States,East Germany,Soviet Union,Cuba,3,20,1,"In Moscow, on Christmas Day."
+type_answer,"What is the last name of Adonis, Apollo's son?",,,,,creed|johnson,25,1,Played by Michael B. Jordan.
+quiz,Which wrestler plays Thunderlips in Rocky III?,Roddy Piper,Andre the Giant,Hulk Hogan,Randy Savage,3,20,1,A charity match gone wild.
+quiz,DOUBLE POINTS: Who is Adrian's brother?,Paulie,Duke,Gazzo,Spider,1,25,2,Played by Burt Young.
+quiz,BONUS ROUND: What is the theme music of the first film called?,The Final Bell,Going the Distance,Gonna Fly Now,Hearts on Fire,3,25,2,Composed by Bill Conti.
+type_answer,BONUS ROUND: What is the name of Rocky's dog?,,,,,butkus,30,2,Butkus was Stallone's own dog.
+multi_select,BONUS ROUND: Select ALL the names of Rocky's pet turtles:,Judy,Cuff,Punch,Link,"2,4",30,2,Cuff and Link.

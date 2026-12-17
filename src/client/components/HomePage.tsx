@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import {
   Button,
   Card,
@@ -29,18 +29,8 @@ import type { PartyMode } from "../../shared/partyTypes";
 import { CSV_TEMPLATE, parseQuizCsv } from "../../shared/csvImport";
 import { createPartyRoom, createRoom, deleteQuiz, getQuiz, listQuizzes, saveQuiz } from "../lib/api";
 
-const CATEGORIES = [
-  "All",
-  "General Knowledge",
-  "Pop Culture",
-  "Science",
-  "History",
-  "Sports",
-  "Geography",
-  "Food & Drink",
-  "Music",
-  "Tech",
-];
+type LengthFilter = "all" | "quick" | "full";
+type SortMode = "newest" | "popular" | "az" | "shortest" | "longest";
 
 const PARTY_MODES: Array<{
   mode: PartyMode;
@@ -99,10 +89,12 @@ export function HomePage({
   onOpenAI,
 }: HomePageProps) {
   const [pinInput, setPinInput] = useState("");
-  const [quizzes, setQuizzes] = useState<QuizSummary[]>([]);
+  const [allQuizzes, setAllQuizzes] = useState<QuizSummary[]>([]);
   const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState("");
   const [category, setCategory] = useState("All");
+  const [lengthFilter, setLengthFilter] = useState<LengthFilter>("all");
+  const [sortBy, setSortBy] = useState<SortMode>("newest");
   const [error, setError] = useState<string | null>(null);
   const [hostingId, setHostingId] = useState<string | null>(null);
   const [hostModalQuiz, setHostModalQuiz] = useState<QuizSummary | null>(null);
@@ -121,12 +113,12 @@ export function HomePage({
     autoAdvanceOnAllAnswered: true,
   });
 
-  const load = async (s = search, c = category) => {
+  const load = async () => {
     setLoading(true);
     setError(null);
     try {
-      const list = await listQuizzes(s, c);
-      setQuizzes(list);
+      const list = await listQuizzes();
+      setAllQuizzes(list);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Failed to load quizzes");
     } finally {
@@ -135,11 +127,44 @@ export function HomePage({
   };
 
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      load(search, category);
-    }, 150);
-    return () => window.clearTimeout(timer);
-  }, [search, category]);
+    load();
+  }, []);
+
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const q of allQuizzes) {
+      const cat = (q.category || "General Knowledge").trim() || "General Knowledge";
+      counts.set(cat, (counts.get(cat) ?? 0) + 1);
+    }
+    const sorted = Array.from(counts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    return [["All", allQuizzes.length] as [string, number], ...sorted];
+  }, [allQuizzes]);
+
+  const quizzes = useMemo(() => {
+    const needle = search.trim().toLowerCase();
+    const filtered = allQuizzes.filter((q) => {
+      if (category !== "All" && (q.category || "").toLowerCase() !== category.toLowerCase()) {
+        return false;
+      }
+      if (lengthFilter === "quick" && q.questionCount > 10) return false;
+      if (lengthFilter === "full" && q.questionCount < 15) return false;
+      if (needle) {
+        const hay = `${q.title} ${q.description} ${q.category} ${q.tags.join(" ")}`.toLowerCase();
+        if (!hay.includes(needle)) return false;
+      }
+      return true;
+    });
+
+    return [...filtered].sort((a, b) => {
+      if (sortBy === "popular") return b.playCount - a.playCount || b.updatedAt - a.updatedAt;
+      if (sortBy === "az") return a.title.localeCompare(b.title);
+      if (sortBy === "shortest") return a.questionCount - b.questionCount || a.title.localeCompare(b.title);
+      if (sortBy === "longest") return b.questionCount - a.questionCount || a.title.localeCompare(b.title);
+      return b.updatedAt - a.updatedAt;
+    });
+  }, [allQuizzes, search, category, lengthFilter, sortBy]);
+
+  const hasActiveFilter = Boolean(search.trim()) || category !== "All" || lengthFilter !== "all";
 
   const handleJoinSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -406,7 +431,16 @@ export function HomePage({
       {/* Trivia Quiz Library */}
       <section className="space-y-4">
         <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3">
-          <h2 className="text-2xl sm:text-3xl font-black tracking-tight">🧠 Trivia Library</h2>
+          <div className="flex items-center gap-2.5 flex-wrap">
+            <h2 className="text-2xl sm:text-3xl font-black tracking-tight">🧠 Trivia Library</h2>
+            {!loading && (
+              <Chip size="sm" variant="soft" className="font-bold">
+                {quizzes.length === allQuizzes.length
+                  ? `${allQuizzes.length} games`
+                  : `${quizzes.length} of ${allQuizzes.length}`}
+              </Chip>
+            )}
+          </div>
 
           <div className="flex flex-wrap items-center gap-2">
             <div className="relative w-full sm:w-56">
@@ -416,23 +450,33 @@ export function HomePage({
               />
               <Input
                 fullWidth
-                placeholder="Search quizzes..."
+                placeholder="Search title, topic, tag..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
                 className="pl-9"
               />
             </div>
             <select
-              aria-label="Filter by category"
-              className="gb-select w-full sm:w-44"
-              value={category}
-              onChange={(e) => setCategory(e.target.value)}
+              aria-label="Filter by quiz length"
+              className="gb-select w-[calc(50%-0.25rem)] sm:w-36"
+              value={lengthFilter}
+              onChange={(e) => setLengthFilter(e.target.value as LengthFilter)}
             >
-              {CATEGORIES.map((c) => (
-                <option key={c} value={c}>
-                  {c}
-                </option>
-              ))}
+              <option value="all">Any Length</option>
+              <option value="quick">Quick (≤ 10 Qs)</option>
+              <option value="full">Full (15+ Qs)</option>
+            </select>
+            <select
+              aria-label="Sort quizzes"
+              className="gb-select w-[calc(50%-0.25rem)] sm:w-36"
+              value={sortBy}
+              onChange={(e) => setSortBy(e.target.value as SortMode)}
+            >
+              <option value="newest">Sort: Newest</option>
+              <option value="popular">Most Played</option>
+              <option value="az">A → Z</option>
+              <option value="shortest">Shortest First</option>
+              <option value="longest">Longest First</option>
             </select>
             <label className="inline-flex items-center gap-1.5 px-3 h-9 rounded-full bg-[var(--surface-secondary)] hover:opacity-90 text-sm font-semibold cursor-pointer">
               <Upload size={15} /> JSON
@@ -447,6 +491,49 @@ export function HomePage({
             </Button>
           </div>
         </div>
+
+        {/* Dynamic Category Pills */}
+        {!loading && categoryCounts.length > 1 && (
+          <div className="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter by category">
+            {categoryCounts.map(([cat, count]) => {
+              const active = category === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setCategory(cat)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all cursor-pointer border ${
+                    active
+                      ? "bg-[var(--accent)] text-[var(--accent-foreground)] border-transparent shadow-sm"
+                      : "bg-[var(--surface-secondary)] text-[var(--foreground)] border-[var(--border)] hover:border-[var(--accent)]/60"
+                  }`}
+                >
+                  <span>{cat}</span>
+                  <span
+                    className={`text-[11px] px-1.5 py-0.2 rounded-full ${
+                      active ? "bg-black/20" : "bg-black/10 dark:bg-white/10 text-[var(--muted)]"
+                    }`}
+                  >
+                    {count}
+                  </span>
+                </button>
+              );
+            })}
+            {hasActiveFilter && (
+              <button
+                type="button"
+                onClick={() => {
+                  setSearch("");
+                  setCategory("All");
+                  setLengthFilter("all");
+                }}
+                className="px-2.5 py-1.5 rounded-full text-xs font-bold text-[var(--muted)] hover:text-[var(--foreground)] bg-transparent border-0 cursor-pointer underline"
+              >
+                Clear filters
+              </button>
+            )}
+          </div>
+        )}
 
         {loading ? (
           <Card className="p-10 items-center justify-center">

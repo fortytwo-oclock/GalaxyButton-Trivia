@@ -1,0 +1,540 @@
+{
+  "id": "gb-trivia-21-back-to-the-future-20q",
+  "title": "Back to the Future",
+  "description": "Great Scott! How well do you know Hill Valley?",
+  "category": "Pop Culture",
+  "tags": [
+    "Back to the Future",
+    "Movies",
+    "80s"
+  ],
+  "isPublic": true,
+  "authorName": "Galaxy Button",
+  "createdAt": 1797469406569,
+  "updatedAt": 1797469406569,
+  "playCount": 0,
+  "questions": [
+    {
+      "id": "gb-21-q1",
+      "type": "quiz",
+      "prompt": "What car does Doc Brown turn into a time machine?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "DeLorean",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Corvette",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Mustang",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Camaro",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "A DMC DeLorean with gull-wing doors.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q2",
+      "type": "type_answer",
+      "prompt": "How fast, in miles per hour, must the car go to travel through time?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "The most famous number on any speedometer.",
+      "acceptedAnswers": [
+        "88",
+        "eighty-eight",
+        "eighty eight",
+        "88 mph"
+      ]
+    },
+    {
+      "id": "gb-21-q3",
+      "type": "quiz",
+      "prompt": "How many gigawatts does the time machine need?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "8.8",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "1.21",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "2.21",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "1.85",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "1.21 gigawatts.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q4",
+      "type": "true_false",
+      "prompt": "Doc Brown's dog in the first film is named Einstein.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "He is the first time traveler.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q5",
+      "type": "quiz",
+      "prompt": "To which year does Marty first travel?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "1965",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "1955",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "1945",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "1885",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "November 5, 1955.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q6",
+      "type": "type_answer",
+      "prompt": "What is the name of the device that makes time travel possible?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Doc sketched it after hitting his head.",
+      "acceptedAnswers": [
+        "flux capacitor",
+        "the flux capacitor"
+      ]
+    },
+    {
+      "id": "gb-21-q7",
+      "type": "multi_select",
+      "prompt": "Select ALL actors who appear in the first film:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Matthew Broderick",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Lea Thompson",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Michael J. Fox",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Christopher Lloyd",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Matthew Broderick is not in it.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q8",
+      "type": "quiz",
+      "prompt": "What name do people in 1955 call Marty, thanks to his underwear?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Calvin Klein",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Levi Strauss",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Tommy Hilfiger",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ralph Lauren",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Lorraine reads the label.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q9",
+      "type": "true_false",
+      "prompt": "Lightning strikes the clock tower at 10:04 p.m.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Marty knows thanks to a flyer.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q10",
+      "type": "poll",
+      "prompt": "Which time period would you take the DeLorean to?",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 0,
+      "options": [
+        {
+          "id": "a",
+          "text": "1885",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "1955",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "1985",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "2015",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "Mind the space-time continuum.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q11",
+      "type": "quiz",
+      "prompt": "What song does Marty play at the Enchantment Under the Sea dance finale?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Rock Around the Clock",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Tutti Frutti",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Great Balls of Fire",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Johnny B. Goode",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "A little early for that audience.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q12",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What year does Marty visit in Part II to help his future kids?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "2050",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "2015",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "2005",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "2025",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "October 21, 2015.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q13",
+      "type": "type_answer",
+      "prompt": "What is the name of the bully who torments the McFlys?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [],
+      "explanation": "Make like a tree.",
+      "acceptedAnswers": [
+        "biff",
+        "biff tannen"
+      ]
+    },
+    {
+      "id": "gb-21-q14",
+      "type": "quiz",
+      "prompt": "Who directed the trilogy?",
+      "timeLimitSec": 20,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Robert Zemeckis",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Steven Spielberg",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "John Hughes",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Ron Howard",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Spielberg was an executive producer.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q15",
+      "type": "true_false",
+      "prompt": "Part III is set mostly in the Old West.",
+      "timeLimitSec": 15,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "true",
+          "text": "True",
+          "isCorrect": true
+        },
+        {
+          "id": "false",
+          "text": "False",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Hill Valley in 1885.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q16",
+      "type": "quiz",
+      "prompt": "DOUBLE POINTS: What is the schoolteacher Doc falls for in Part III?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Lorraine Baines",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Jennifer Parker",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Clara Clayton",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Stella Baines",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Played by Mary Steenburgen.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q17",
+      "type": "multi_select",
+      "prompt": "Select ALL things seen in the 2015 of Part II:",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 1,
+      "options": [
+        {
+          "id": "a",
+          "text": "Self-lacing shoes",
+          "isCorrect": true
+        },
+        {
+          "id": "b",
+          "text": "Hoverboards",
+          "isCorrect": true
+        },
+        {
+          "id": "c",
+          "text": "Flying cars",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Teleporters",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "Still waiting on most of these.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q18",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What is the mall called after Marty flattens a tree in 1955?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "Twin Pines Mall",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Hill Valley Mall",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Lone Pine Mall",
+          "isCorrect": true
+        },
+        {
+          "id": "d",
+          "text": "Pine Ridge Mall",
+          "isCorrect": false
+        }
+      ],
+      "explanation": "It started out as Twin Pines Mall.",
+      "acceptedAnswers": []
+    },
+    {
+      "id": "gb-21-q19",
+      "type": "type_answer",
+      "prompt": "BONUS ROUND: What book does old Biff take back to 1955 to get rich? (two words is enough)",
+      "timeLimitSec": 30,
+      "pointsMultiplier": 2,
+      "options": [],
+      "explanation": "Grays Sports Almanac.",
+      "acceptedAnswers": [
+        "sports almanac",
+        "grays sports almanac",
+        "gray's sports almanac",
+        "almanac"
+      ]
+    },
+    {
+      "id": "gb-21-q20",
+      "type": "quiz",
+      "prompt": "BONUS ROUND: What alias does Marty use in 1885?",
+      "timeLimitSec": 25,
+      "pointsMultiplier": 2,
+      "options": [
+        {
+          "id": "a",
+          "text": "John Wayne",
+          "isCorrect": false
+        },
+        {
+          "id": "b",
+          "text": "Jesse James",
+          "isCorrect": false
+        },
+        {
+          "id": "c",
+          "text": "Wyatt Earp",
+          "isCorrect": false
+        },
+        {
+          "id": "d",
+          "text": "Clint Eastwood",
+          "isCorrect": true
+        }
+      ],
+      "explanation": "He borrows the name of a western star.",
+      "acceptedAnswers": []
+    }
+  ]
+}

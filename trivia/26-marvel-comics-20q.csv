@@ -1,0 +1,21 @@
+Type,Prompt,Option1,Option2,Option3,Option4,Correct,Time,Points,Explanation
+quiz,What is Spider-Man's real name?,Harry Osborn,Peter Parker,Eddie Brock,Miles Warren,2,20,1,A kid from Queens.
+type_answer,"What is the first name of Iron Man, Mr. Stark?",,,,,tony|anthony,25,1,"Genius, billionaire, inventor."
+quiz,Which writer co-created Spider-Man with artist Steve Ditko?,Frank Miller,Stan Lee,Bob Kane,Alan Moore,2,20,1,He had cameos in many Marvel films.
+true_false,Wolverine's skeleton is bonded with adamantium.,True,False,,,1,15,1,His healing factor keeps him alive through it.
+quiz,What is the Hulk's alter ego?,Hank Pym,Bruce Banner,Stephen Strange,Reed Richards,2,20,1,Do not make him angry.
+multi_select,Select ALL members of the Fantastic Four:,Mister Fantastic,Iceman,Human Torch,Invisible Woman,"1,3,4",25,1,The Thing is the fourth; Iceman is an X-Man.
+type_answer,How many Infinity Stones are there?,,,,,6|six,25,1,"Power, Space, Reality, Soul, Time and Mind."
+quiz,Which newspaper does J. Jonah Jameson run?,Daily Bugle,The Pulse Times,Gotham Gazette,Daily Planet,1,20,1,He wants pictures of Spider-Man.
+true_false,Daredevil is blind.,True,False,,,1,15,1,His other senses are heightened.
+poll,Which power would you pick?,Flight,Telepathy,Super strength,Healing factor,,15,0,No take-backs.
+quiz,What is the name of Thor's adopted brother?,Hela,Loki,Heimdall,Balder,2,20,1,God of mischief.
+quiz,DOUBLE POINTS: Which film launched the Marvel Cinematic Universe in 2008?,Captain America,Thor,Iron Man,The Incredible Hulk,3,25,2,Robert Downey Jr. suited up.
+type_answer,What is the name of the tree-like member of the Guardians of the Galaxy?,,,,,groot,25,1,He has a limited vocabulary.
+quiz,Who leads and founded the X-Men?,Professor X,Nick Fury,Cyclops,Magneto,1,20,1,Charles Xavier.
+multi_select,Select ALL of the original six Avengers from the 2012 film:,Thor,Black Widow,Hawkeye,Black Panther,"1,2,3",25,1,"The others are Iron Man, Captain America and Hulk."
+true_false,Captain America's real name is Steve Rogers.,True,False,,,1,15,1,A kid from Brooklyn.
+quiz,DOUBLE POINTS: What is Black Panther's real name?,N'Jadaka,M'Baku,W'Kabi,T'Challa,4,25,2,King of Wakanda.
+quiz,BONUS ROUND: In which 1962 comic did Spider-Man first appear?,Tales of Suspense #39,Fantastic Four #1,Incredible Hulk #1,Amazing Fantasy #15,4,25,2,One of the most valuable comics around.
+type_answer,BONUS ROUND: What is the name of Captain America's friend who became the Winter Soldier? (nickname),,,,,bucky|bucky barnes|james barnes,30,2,James Buchanan Barnes.
+multi_select,BONUS ROUND: Select ALL villains who are usually Spider-Man foes:,Red Skull,Venom,Doctor Octopus,Green Goblin,"2,3,4",30,2,Red Skull is Captain America's nemesis.
