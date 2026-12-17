@@ -224,7 +224,7 @@ export function AdminPage({ onBack }: AdminPageProps) {
               <KeyRound size={22} /> Set Your Admin Password
             </Card.Title>
             <Card.Description>
-              Change the default password before accessing Platform Admin controls.
+              Change the temporary password before accessing Platform Admin controls.
             </Card.Description>
           </Card.Header>
           <Card.Content>

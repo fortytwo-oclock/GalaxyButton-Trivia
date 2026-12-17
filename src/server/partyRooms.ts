@@ -17,6 +17,12 @@ import type {
 import { FAKE_FACT_PROMPTS, QUIP_PROMPTS, SKETCH_PROMPTS } from "../shared/partyDecks.js";
 import { normalizeTextAnswer } from "../shared/scoring.js";
 import { containsProfanity, generateSafeName } from "./rateLimit.js";
+import { HttpError, safeEqual } from "./security.js";
+
+const MAX_PARTY_PLAYERS = Math.max(2, Number(process.env.MAX_PARTY_PLAYERS || 24));
+const WS_MSG_WINDOW_MS = 10_000;
+const WS_MSG_MAX_PER_WINDOW = 60;
+const SAFE_SKETCH_DATA_URL = /^data:image\/(png|jpeg|jpg|webp);base64,/;
 
 const AVATARS = [
   "🦊", "🐼", "🦁", "🐸", "🐙", "🦄", "🦖", "🐝",
@@ -155,12 +161,13 @@ export class PartyRoom {
 
   joinPlayer(rawName: string, preferredAvatar?: string) {
     this.lastActivityAt = Date.now();
-    if (this.locked) throw new Error("This party room is locked by the host.");
-    if (this.phase !== "lobby") throw new Error("This party game has already started.");
+    if (this.locked) throw new HttpError(403, "This party room is locked by the host.");
+    if (this.phase !== "lobby") throw new HttpError(400, "This party game has already started.");
+    if (this.players.size >= MAX_PARTY_PLAYERS) throw new HttpError(400, "This party room is full.");
 
     let name = rawName.trim().slice(0, 20) || generateSafeName();
     if (containsProfanity(name)) {
-      throw new Error("Please choose a family-friendly nickname.");
+      throw new HttpError(400, "Please choose a family-friendly nickname.");
     }
 
     const existing = new Set(Array.from(this.players.values()).map((p) => p.name.toLowerCase()));
@@ -194,10 +201,10 @@ export class PartyRoom {
   attachSocket(ws: WebSocket, role: "host" | "player" | "screen", token: string, playerId?: string): boolean {
     this.lastActivityAt = Date.now();
     if (role === "host") {
-      if (token !== this.hostToken) return false;
+      if (!safeEqual(token, this.hostToken)) return false;
     } else if (role === "player" && playerId) {
       const p = this.players.get(playerId);
-      if (!p || p.token !== token) return false;
+      if (!p || !safeEqual(p.token, token)) return false;
       p.connected = true;
     } else if (role === "screen") {
       // Read-only big-screen / Chromecast display: no secret token required, cannot mutate state
@@ -211,8 +218,19 @@ export class PartyRoom {
     this.sendTo(ws, { type: "party_state", state: this.buildSnapshot(playerId) });
     if (role === "player") this.broadcastState();
 
+    let msgWindowStart = Date.now();
+    let msgCount = 0;
+
     ws.on("message", (data) => {
-      this.lastActivityAt = Date.now();
+      const now = Date.now();
+      if (now - msgWindowStart > WS_MSG_WINDOW_MS) {
+        msgWindowStart = now;
+        msgCount = 0;
+      }
+      if (++msgCount > WS_MSG_MAX_PER_WINDOW) {
+        return;
+      }
+      this.lastActivityAt = now;
       // A malformed message (bad JSON, "null", wrong field types) must not crash the server
       try {
         const msg = JSON.parse(String(data)) as PartyClientMessage;
@@ -371,7 +389,7 @@ export class PartyRoom {
         const prompt = this.sketchAssignments.get(playerId);
         if (!prompt) return;
         const img = String(msg.imageDataUrl || "");
-        if (!img.startsWith("data:image/")) return;
+        if (!SAFE_SKETCH_DATA_URL.test(img)) return;
         if (!this.sketchSubmissions.some((s) => s.artistId === playerId)) {
           this.sketchSubmissions.push({
             artistId: playerId,

@@ -40,7 +40,7 @@ cp .env.example .env
 docker compose up -d --build
 ```
 
-The app listens on port `3000`. Put **Caddy**, **Nginx**, **Traefik**, or a **Cloudflare Tunnel** in front of `localhost:3000` for public HTTPS (required for WebSockets over `wss://` on public domains).
+The app binds to `127.0.0.1:3000` on the host. Put **Caddy**, **Nginx**, **Traefik**, or a **Cloudflare Tunnel** in front of `localhost:3000` for public HTTPS (required for WebSockets over `wss://` on public domains), and set `TRUST_PROXY=private` (or `cloudflare`) in `.env` so per-IP rate limits see real visitor IPs.
 
 ### Option 2: Ubuntu / Linux VPS + Caddy (Auto-HTTPS)
 
@@ -90,22 +90,29 @@ Find your computer's LAN IP (e.g., `192.168.1.50`), open `http://192.168.1.50:30
 |---|---|---|
 | `PORT` | `3000` | HTTP + WebSocket port |
 | `HOST` | `127.0.0.1` | Bind address (`0.0.0.0` for Docker or LAN Wi-Fi) |
-| `TRUST_PROXY` | *(blank)* | Visitor IP used for rate limits. Blank trusts `X-Forwarded-For` only from a local/private-network proxy; `cloudflare` uses `CF-Connecting-IP` (only if Cloudflare is the sole way in); `none` ignores headers |
+| `TRUST_PROXY` | *(blank)* | Visitor IP used for rate limits. Blank trusts `X-Forwarded-For` only from loopback (`127.x`, `::1`); `private` also trusts RFC1918/ULA peers (Docker/LAN proxy); `cloudflare` uses `CF-Connecting-IP` (only if Cloudflare is the sole ingress); `none` ignores all headers; or provide a comma-separated list of proxy IPs |
 | `DB_PATH` | `./data/galaxybutton.db` | SQLite database file path |
 | `GEMINI_API_KEY` | *(optional)* | Free/paid Gemini API key for AI generation & Fact-Check |
 | `GEMINI_MODEL` | `gemini-4-hydrogen` | Gemini model ID |
+| `GEMINI_USE_SEARCH` | `false` | Set `true` to enable Google Search grounding on Gemini requests |
 | `OLLAMA_BASE_URL` | *(optional)* | Self-hosted Ollama URL (fallback or primary) |
 | `OLLAMA_API_KEY` | *(optional)* | Bearer token if your Ollama proxy requires auth |
 | `OLLAMA_MODEL` | `qwen3:14b` | Ollama model name |
+| `AI_DAILY_LIMIT` | `200` | Global daily cap across all AI-backed endpoints |
 | `TURNSTILE_SECRET_KEY` | *(optional)* | Cloudflare Turnstile secret for AI rate protection |
+| `REQUIRE_TURNSTILE` | `false` | Set `true` to reject AI requests when `TURNSTILE_SECRET_KEY` is unset |
+| `WS_MAX_PER_IP` | `50` | Maximum concurrent WebSocket connections per client IP |
+| `MAX_PLAYERS_PER_ROOM` | `100` | Maximum players per trivia room |
+| `MAX_PARTY_PLAYERS` | `24` | Maximum players per party room |
 | `ADMIN_ONLY_DELETE` | `true` | When `true`, only the Platform Admin can delete saved quizzes |
-| `ADMIN_USERNAME` | `admin` | Initial admin username (optional) |
-| `ADMIN_PASSWORD` | `galaxyadmin` | Initial admin password (if left unset, first login at `/admin` requires changing it) |
+| `ADMIN_USERNAME` | `admin` | Initial admin username (applied only on first startup) |
+| `ADMIN_PASSWORD` | *(generated)* | Initial admin password (applied only on first startup; if unset, a random one-time password is generated and logged, and must be changed on first login at `/admin`) |
+| `CAST_APP_ID` | *(optional)* | Google Cast Custom Receiver Application ID |
 
 ## Platform Admin & Usage Stats
 
 Visit `/admin` to sign in as Platform Admin, view weekly & recurring usage analytics, and moderate/delete saved trivia games.
-- **First-time login:** Default credentials are `admin` / `galaxyadmin` — you will be forced to set a new password (8+ characters) before accessing admin controls.
+- **First-time login:** Set `ADMIN_PASSWORD` in `.env` before first launch, or leave it blank to generate a random one-time password printed to the server log on startup (you will be forced to set a new 8+ character password before accessing admin controls). Changing credentials automatically revokes all other active admin sessions.
 - **Delete protection:** Enabled by default (`ADMIN_ONLY_DELETE=true`) so guests can create and host quizzes freely without being able to delete saved games. Set `ADMIN_ONLY_DELETE=false` in `.env` if you want creators to delete their own quizzes.
 - **JSON stats endpoint:** `GET /api/stats` returns anonymous weekly active users, recurring hosts (2+ distinct days in 30 days), rooms hosted by mode, and total players joined (hashed IPs only, no cookies or personal data).
 

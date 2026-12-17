@@ -50,10 +50,13 @@ export async function getQuiz(id: string): Promise<Quiz> {
 }
 
 export async function saveQuiz(quiz: Quiz): Promise<Quiz> {
-  const data = await apiFetch<{ quiz: Quiz }>("/api/quizzes", {
+  const data = await apiFetch<{ quiz: Quiz; creatorToken?: string }>("/api/quizzes", {
     method: "POST",
     body: JSON.stringify(quiz),
   });
+  if (data.creatorToken) {
+    localStorage.setItem(CREATOR_TOKEN_KEY, data.creatorToken);
+  }
   return data.quiz;
 }
 

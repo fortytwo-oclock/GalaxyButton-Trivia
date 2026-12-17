@@ -18,6 +18,11 @@ import {
 } from "../shared/types.js";
 import { gradeAnswer, normalizeTextAnswer } from "../shared/scoring.js";
 import { containsProfanity, generateSafeName } from "./rateLimit.js";
+import { HttpError, safeEqual } from "./security.js";
+
+const MAX_PLAYERS_PER_ROOM = Math.max(2, Number(process.env.MAX_PLAYERS_PER_ROOM || 100));
+const WS_MSG_WINDOW_MS = 10_000;
+const WS_MSG_MAX_PER_WINDOW = 60;
 
 const AVATARS = [
   "🦊", "🐼", "🦁", "🐸", "🐙", "🦄", "🦖", "🐝",
@@ -136,10 +141,13 @@ export class GameRoom {
   ): { playerId: string; playerToken: string; name: string; avatar: string; teamId?: string } {
     this.lastActivityAt = Date.now();
     if (this.settings.locked) {
-      throw new Error("This room is locked by the host.");
+      throw new HttpError(403, "This room is locked by the host.");
     }
     if (this.phase === "podium") {
-      throw new Error("This game has already finished.");
+      throw new HttpError(400, "This game has already finished.");
+    }
+    if (this.players.size >= MAX_PLAYERS_PER_ROOM) {
+      throw new HttpError(400, "This room is full.");
     }
 
     let name = this.settings.safeNamesOnly
@@ -149,7 +157,7 @@ export class GameRoom {
     if (!name) {
       name = generateSafeName();
     } else if (containsProfanity(name)) {
-      throw new Error("Please choose a family-friendly nickname.");
+      throw new HttpError(400, "Please choose a family-friendly nickname.");
     }
 
     const existingNames = new Set(Array.from(this.players.values()).map((p) => p.name.toLowerCase()));
@@ -207,10 +215,10 @@ export class GameRoom {
   attachSocket(ws: WebSocket, role: "host" | "player" | "screen", token: string, playerId?: string): boolean {
     this.lastActivityAt = Date.now();
     if (role === "host") {
-      if (token !== this.hostToken) return false;
+      if (!safeEqual(token, this.hostToken)) return false;
     } else if (role === "player" && playerId) {
       const player = this.players.get(playerId);
-      if (!player || player.token !== token) return false;
+      if (!player || !safeEqual(player.token, token)) return false;
       player.connected = true;
     } else if (role === "screen") {
       // Read-only big-screen / Chromecast display: no secret token required, cannot mutate state
@@ -227,8 +235,20 @@ export class GameRoom {
       this.broadcastState();
     }
 
+    let msgWindowStart = Date.now();
+    let msgCount = 0;
+
     ws.on("message", (data) => {
-      this.lastActivityAt = Date.now();
+      const now = Date.now();
+      if (now - msgWindowStart > WS_MSG_WINDOW_MS) {
+        msgWindowStart = now;
+        msgCount = 0;
+      }
+      if (++msgCount > WS_MSG_MAX_PER_WINDOW) {
+        this.sendTo(ws, { type: "error", message: "Too many messages. Slow down." });
+        return;
+      }
+      this.lastActivityAt = now;
       // A malformed message (bad JSON, "null", wrong field types) must not crash the server
       try {
         const msg = JSON.parse(String(data)) as ClientMessage;

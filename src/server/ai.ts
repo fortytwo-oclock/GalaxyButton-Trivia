@@ -3,6 +3,7 @@ import { GoogleGenAI } from "@google/genai";
 import type { FactCheckItem, Question, QuestionType, Quiz } from "../shared/types.js";
 import type { FakeFactPrompt, PartyMode, QuipPrompt, SketchPrompt } from "../shared/partyTypes.js";
 import { normalizeTextAnswer } from "../shared/scoring.js";
+import { DEFAULT_GEMINI_MODEL } from "./security.js";
 
 export interface GenerateQuizInput {
   topic: string;
@@ -38,7 +39,7 @@ async function callGeminiGrounded(
 ): Promise<Record<string, unknown> | null> {
   const client = getGeminiClient();
   if (!client) return null;
-  const model = process.env.GEMINI_MODEL || "gemini-4-hydrogen";
+  const model = process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL;
   const useSearch = process.env.GEMINI_USE_SEARCH === "true";
 
   const makeCall = async (withSearch: boolean) =>
